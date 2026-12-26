@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Moitié-moitié</title>
+<meta name="description" content="L’actualité à parts égales : autant de bonnes que de mauvaises nouvelles, sans faits divers.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png"><link rel="icon" type="image/png" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Moitié-moitié"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#1b0f1d" media="(prefers-color-scheme:dark)">
+<style>
+@font-face{font-family:Gabarito;font-weight:400 900;font-display:swap;src:url(fonts/gabarito-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Gabarito;font-weight:400 900;font-display:swap;src:url(fonts/gabarito-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Figtree;font-weight:400 900;font-display:swap;src:url(fonts/figtree-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+1E00-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Figtree;font-weight:400 900;font-display:swap;src:url(fonts/figtree-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0f1d);--ink:light-dark(#241026,#f8eef6);--pos:light-dark(#ffd035,#e9b91c);--posink:#241026;--neg:light-dark(#4a2150,#371a3c);--negink:#fbeffa;--hot:light-dark(#d6336c,#ff7ba8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+header,nav,footer{padding:20px max(20px,calc(50vw - 600px))}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+h1{font-size:clamp(34px,6vw,52px);font-weight:800}
+header p{margin:4px 0 0}
+select,nav button{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;border-radius:22px;border:2px solid var(--ink);background:none;color:var(--ink);padding:0 16px;cursor:pointer}
+select{background:var(--bg)}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding-top:0}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.row{display:grid;grid-template-columns:1fr 1fr}
+.pos{background:var(--pos);color:var(--posink)}.neg{background:var(--neg);color:var(--negink)}
+.row>*{padding:22px 28px}
+.row>.pos{padding-left:max(20px,calc(50vw - 600px))}.row>.neg{padding-right:max(20px,calc(50vw - 600px))}
+.row+.row article{border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.heads h2{font-size:24px}
+article h3{font-size:clamp(20px,2.4vw,26px);font-weight:700}
+article a{color:inherit;text-decoration:none}article a:hover{text-decoration:underline;text-underline-offset:4px}
+article p{margin:8px 0 0;max-width:60ch}article small{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+article.read h3{opacity:.65}
+header{padding-top:max(20px,env(safe-area-inset-top))}footer{padding-bottom:max(20px,env(safe-area-inset-bottom))}
+#hint{margin:0 max(20px,calc(50vw - 600px)) 20px;padding:14px 18px;border-radius:14px;background:var(--pos);color:var(--posink);display:flex;gap:12px;align-items:center;justify-content:space-between}#hint[hidden]{display:none}#hint button{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer;flex:none}
+#msg{padding:48px max(20px,calc(50vw - 600px));font-size:18px}
+footer p{margin:0 0 8px;max-width:68ch}
+@media(max-width:619px){.heads{position:static}.row:not(.heads){grid-template-columns:1fr}.row:not(.heads)>*{padding:20px}.heads h2{font-size:19px}.heads>*{padding:14px 20px}.row+.row article{border:0}}
+</style></head><body>
+<header><div><h1>Moitié-moitié</h1><p id="sub">L’actualité à parts égales</p></div><label>Édition <select id="day" disabled><option>…</option></select></label><label>Près de <select id="loc"></select></label></header>
+<nav id="topics" aria-label="Rubriques à afficher"></nav>
+<div id="hint" hidden><span>Pour l’installer sur iPhone : touchez Partager, puis « Sur l’écran d’accueil ».</span><button type="button" id="hintx">Compris</button></div>
+<main><div class="row heads"><div class="pos"><h2>Ce qui va mieux</h2></div><div class="neg"><h2>Ce qui va mal</h2></div></div><div id="list"></div><div id="msg" role="status">Chargement de l’édition…</div></main>
+<footer><p id="end"></p><p id="med"></p><p>Aucun fait divers, people ni sport-spectacle. Le classement positif ou négatif est fait par Claude&nbsp;: il reste une appréciation. Le titre ouvre l’article d’origine.</p><p>Les titres vont du plus proche au plus lointain. En mode automatique, la page déduit votre pays du fuseau horaire de votre appareil ; rien n’est transmis. Les sujets mondiaux se placent entre les nouvelles proches et lointaines.</p></footer>
+<script type="module">
+const $=i=>document.getElementById(i);
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let off=new Set(load('mm-off',[])),read=new Set(load('mm-read',[])),eds=[],cur='';
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const fmt=d=>{const[y,m,j]=d.split('-').map(Number);return new Date(y,m-1,j).toLocaleDateString('fr-CH',{weekday:'long',day:'numeric',month:'long'})};
+// Position du lecteur : [nom, pays, latitude, longitude]
+const PLACES=[['Suisse','CH',46.9,7.4],['Genève','CH',46.2,6.15],['Lausanne','CH',46.52,6.63],['Fribourg','CH',46.8,7.15],['Neuchâtel','CH',46.99,6.93],['Sion','CH',46.23,7.36],['Delémont','CH',47.36,7.34],['Zurich','CH',47.37,8.54],['Lugano','CH',46,8.95],['Paris','FR',48.86,2.35],['Lyon','FR',45.76,4.84],['Marseille','FR',43.3,5.37],['Bruxelles','BE',50.85,4.35],['Luxembourg','LU',49.61,6.13],['Montréal','CA',45.5,-73.57],['Rome','IT',41.9,12.5],['Madrid','ES',40.42,-3.7],['Lisbonne','PT',38.72,-9.14],['Berlin','DE',52.52,13.4],['Vienne','AT',48.2,16.37],['Londres','GB',51.5,-0.13],['Dublin','IE',53.35,-6.26],['Amsterdam','NL',52.37,4.9],['Stockholm','SE',59.33,18.07],['Oslo','NO',59.91,10.75],['Copenhague','DK',55.68,12.57],['Helsinki','FI',60.17,24.94],['Varsovie','PL',52.23,21],['Prague','CZ',50.08,14.44],['Budapest','HU',47.5,19.04],['Athènes','GR',37.98,23.73],['Istanbul','TR',41,28.98],['Kiev','UA',50.45,30.52],['Casablanca','MA',33.57,-7.59],['Alger','DZ',36.75,3.06],['Tunis','TN',36.8,10.18],['Le Caire','EG',30.04,31.24],['Dakar','SN',14.7,-17.45],['Abidjan','CI',5.35,-4],['Lagos','NG',6.5,3.4],['Kinshasa','CD',-4.3,15.3],['Nairobi','KE',-1.29,36.82],['Johannesburg','ZA',-26.2,28.05],['Beyrouth','LB',33.89,35.5],['Dubaï','AE',25.2,55.27],['Delhi','IN',28.6,77.2],['Bangkok','TH',13.75,100.5],['Singapour','SG',1.35,103.8],['Shanghai','CN',31.2,121.5],['Tokyo','JP',35.7,139.7],['Sydney','AU',-33.87,151.2],['New York','US',40.7,-74],['Chicago','US',41.9,-87.6],['Los Angeles','US',34.05,-118.24],['Mexico','MX',19.4,-99.1],['São Paulo','BR',-23.5,-46.6],['Buenos Aires','AR',-34.6,-58.4]];
+const ZONES={Zurich:'Suisse',Busingen:'Suisse',Paris:'Paris',Brussels:'Bruxelles',Toronto:'Montréal',Lisbon:'Lisbonne',Vienna:'Vienne',London:'Londres',Copenhagen:'Copenhague',Warsaw:'Varsovie',Athens:'Athènes',Kyiv:'Kiev',Algiers:'Alger',Cairo:'Le Caire',Beirut:'Beyrouth',Dubai:'Dubaï',Kolkata:'Delhi',Calcutta:'Delhi',Singapore:'Singapour',New_York:'New York',Los_Angeles:'Los Angeles',Mexico_City:'Mexico',Sao_Paulo:'São Paulo',Buenos_Aires:'Buenos Aires'};
+const byName=n=>PLACES.find(p=>p[0]===n);
+const autoPlace=()=>{let z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone.split('/').pop()}catch{}
+  const cc=(navigator.language||'').split('-')[1];
+  return byName(ZONES[z]||z)||PLACES.find(p=>p[1]===cc)||PLACES[0]};
+let loc=load('mm-loc','auto');if(loc!=='auto'&&!byName(loc))loc='auto';
+const MONDE=2500; // km : rang donné aux sujets mondiaux ou sans lieu
+function dist(n){
+  const [,cc,a,o]=loc==='auto'?autoPlace():byName(loc),g=n.geo;
+  if(!Array.isArray(g)||g.length!==2||!g.every(Number.isFinite))return MONDE;
+  const R=Math.PI/180,h=Math.sin((g[0]-a)*R/2)**2+Math.cos(a*R)*Math.cos(g[0]*R)*Math.sin((g[1]-o)*R/2)**2;
+  const km=12742*Math.asin(Math.min(1,Math.sqrt(h)));
+  return n.pays===cc?km/1e5:km+1} // son propre pays passe toujours en premier
+const near=l=>l.map(n=>[dist(n),n]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+$('loc').append(new Option('Automatique ('+autoPlace()[0]+')','auto'),...PLACES.map(p=>new Option(p[0],p[0])));$('loc').value=loc;
+$('loc').onchange=()=>{loc=$('loc').value;save('mm-loc',loc);draw()};
+function card(n){
+  const a=el('article',(n.tone==='pos'?'pos':'neg')+(read.has(n.url)?' read':''));
+  a.append(el('small','',[n.lieu,n.topic===n.lieu?'':n.topic,n.source,n.when].filter(Boolean).join(' · ')));
+  const h=el('h3');
+  if(/^https:\/\//.test(n.url)){const l=el('a','',n.title);l.href=n.url;l.target='_blank';l.rel='noopener';l.onclick=()=>{read.add(n.url);save('mm-read',[...read].slice(-400));a.classList.add('read')};h.append(l)}else h.textContent=n.title;
+  a.append(h);if(n.why)a.append(el('p','',n.why));return a}
+function draw(){
+  const e=eds.find(x=>x.id===cur);if(!e)return;
+  const all=e.items,topics=[...new Set(all.map(n=>n.topic))].sort((a,b)=>a.localeCompare(b,'fr'));
+  $('topics').replaceChildren(...topics.map(t=>{const b=el('button','',t);b.type='button';b.setAttribute('aria-pressed',!off.has(t));b.onclick=()=>{off.has(t)?off.delete(t):off.add(t);save('mm-off',[...off]);b.setAttribute('aria-pressed',!off.has(t));list(all)};return b}));
+  $('sub').textContent='L’actualité à parts égales, '+fmt(cur);$('med').textContent=Array.isArray(e.medias)?`${e.medias.length} médias consultés : ${e.medias.join(', ')}.`:'';list(all)}
+function list(all){
+  const v=all.filter(n=>!off.has(n.topic)),p=near(v.filter(n=>n.tone==='pos')),g=near(v.filter(n=>n.tone==='neg')),k=Math.min(p.length,g.length);
+  $('list').replaceChildren(...Array.from({length:k},(_,i)=>{const r=el('div','row');r.append(card(p[i]),card(g[i]));return r}));
+  $('msg').hidden=k>0;$('msg').textContent=k?'':'Pas assez de titres pour garder l’équilibre avec ces rubriques. Réactivez-en une.';
+  const rest=v.length-2*k;
+  $('end').textContent=k?`C’est tout : ${k} bonne${k>1?'s':''} et ${k} mauvaise${k>1?'s':''} nouvelle${k>1?'s':''}.`+(rest?` ${rest} titre${rest>1?'s':''} en surplus écarté${rest>1?'s':''} pour garder l’équilibre.`:''):''}
+function show(rows){
+  const was=cur,latest=eds[0]?.id;
+  eds=rows.filter(e=>/^\d{4}-\d\d-\d\d$/.test(e.id)&&Array.isArray(e.items)).sort((a,b)=>b.id.localeCompare(a.id));
+  if(!eds.length){$('msg').hidden=false;$('msg').textContent='La première édition n’est pas encore prête.';return}
+  cur=was&&was!==latest&&eds.some(e=>e.id===was)?was:eds[0].id;
+  $('day').replaceChildren(...eds.map(e=>{const o=el('option','',fmt(e.id));o.value=e.id;return o}));$('day').value=cur;$('day').disabled=false;draw()}
+$('day').onchange=()=>{cur=$('day').value;draw()};
+const bad=()=>{if(!eds.length)$('msg').textContent='Impossible de charger les titres. Vérifiez votre connexion internet, puis rouvrez l’app.'};
+let busy=false;
+async function refresh(){
+  if(busy)return;busy=true;
+  try{
+    const get=async u=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw Error(u+' '+r.status);return r.json()};
+    const days=(await get('editions/index.json')).slice(0,14);
+    const got=await Promise.allSettled(days.map(async d=>({...await get(`editions/${d}.json`),id:d})));
+    const rows=got.filter(x=>x.status==='fulfilled').map(x=>x.value);
+    if(rows.length||!days.length)show(rows);else bad();
+  }catch(e){console.warn(e);bad()}finally{busy=false}}
+refresh();
+let last=Date.now();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>6e5){last=Date.now();refresh()}});
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(console.warn);
+const ios=/iPhone|iPad|iPod/.test(navigator.userAgent),solo=navigator.standalone||matchMedia('(display-mode:standalone)').matches;
+$('hint').hidden=!ios||solo||load('mm-hint',false);
+$('hintx').onclick=()=>{$('hint').hidden=true;save('mm-hint',true)};
+</script></body></html>

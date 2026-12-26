@@ -1,0 +1,610 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "source": "Le Temps",
+   "title": "En Chypre du Nord, les partis pro-réunification s’accordent pour former un gouvernement",
+   "tone": "pos",
+   "topic": "Monde",
+   "url": "https://www.letemps.ch/monde/en-chypre-du-nord-les-partis-pro-reunification-s-accordent-pour-former-un-gouvernement",
+   "when": "25 déc.",
+   "why": "L’accord ravive l’espoir d’une reprise des discussions sur l’avenir de l’île, divisée depuis 1974.",
+   "lieu": "Chypre du Nord",
+   "pays": "CY",
+   "geo": [
+    35.2,
+    33.4
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Des pluies diluviennes font au moins 115 morts dans la capitale Kinshasa",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.rts.ch/info/monde/2026/article/kinshasa-des-pluies-diluviennes-font-au-moins-115-morts-29459253.html",
+   "when": "25 déc.",
+   "why": "Douze personnes sont portées disparues dans une ville où les inondations sont souvent meurtrières.",
+   "lieu": "Kinshasa",
+   "pays": "CD",
+   "geo": [
+    -4.3,
+    15.3
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Le Bhoutan devient le 48e pays à éliminer le paludisme",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+   "when": "25 déc.",
+   "why": "L’OMS a certifié le royaume himalayen après six décennies d’efforts.",
+   "lieu": "Bhoutan",
+   "pays": "BT",
+   "geo": [
+    27.5,
+    89.6
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "La vague de Covid-19 et de grippe s'intensifie en Suisse à l'approche des fêtes de Noël",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.rts.ch/info/sante/2026/article/suisse-nette-hausse-des-cas-de-covid-19-et-de-grippe-29457898.html",
+   "when": "23 déc.",
+   "why": "Par endroits, les hôpitaux sont mis à rude épreuve.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.9,
+    7.4
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "Un fonds solidaire pour reverser la 13e rente des retraités aisés aux jeunes pénalisés par l'IA sur le marché du travail",
+   "tone": "pos",
+   "topic": "Suisse",
+   "url": "https://www.letemps.ch/economie/un-fonds-solidaire-pour-reverser-la-13e-rente-des-retraites-aises-aux-jeunes-penalises-par-l-ia-sur-le-marche-du-travail",
+   "when": "24 déc.",
+   "why": "Patronat et syndicats jugent que l’initiative a du sens.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.9,
+    7.4
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Monika Maire-Hefti de Caritas: \"Le monde politique ne se préoccupe pas suffisamment des familles\"",
+   "tone": "neg",
+   "topic": "Suisse",
+   "url": "https://www.rts.ch/info/suisse/2026/article/precarite-en-suisse-caritas-alerte-sur-le-sort-des-familles-29457390.html",
+   "when": "23 déc.",
+   "why": "Une part toujours plus importante de la population vit dans la précarité en Suisse, alerte la présidente de Caritas.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.9,
+    7.4
+   ]
+  },
+  {
+   "source": "Vert",
+   "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
+   "when": "25 déc.",
+   "why": "Le média récapitule les avancées d’une année souvent défavorable à l’environnement.",
+   "lieu": "France",
+   "pays": "FR",
+   "geo": [
+    48.9,
+    2.35
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Accablé par la chaleur, le Brésil enregistre un record de 36,6 degrés à São Paulo pour Noël",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.rts.ch/info/monde/2026/article/bresil-36-6-c-a-sao-paulo-record-historique-pour-noel-29459301.html",
+   "when": "26 déc.",
+   "why": "C’est un record pour un 25 décembre depuis le début des relevés, il y a 83 ans.",
+   "lieu": "São Paulo",
+   "pays": "BR",
+   "geo": [
+    -23.5,
+    -46.6
+   ]
+  },
+  {
+   "source": "Euronews",
+   "title": "Les États-Unis et la Chine prolongent la trêve commerciale jusqu'en juillet 2027",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://fr.euronews.com/2026/12/24/les-etats-unis-et-la-chine-prolongent-la-treve-commerciale-jusquen-juillet-2027",
+   "when": "24 déc.",
+   "why": "Six mois de stabilité temporaire pour les marchés mondiaux.",
+   "lieu": "États-Unis et Chine",
+   "pays": "US",
+   "geo": [
+    38.9,
+    -77
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "La Chine met en garde contre un chaos économique mondial après la loi américaine sur les puces",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+   "when": "25 déc.",
+   "why": "Donald Trump reconnaît lui-même que le texte provoquerait probablement une guerre commerciale de grande ampleur.",
+   "lieu": "Chine",
+   "pays": "CN",
+   "geo": [
+    39.9,
+    116.4
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+   "tone": "pos",
+   "topic": "Technologie",
+   "url": "https://www.rts.ch/info/sciences-tech/2026/article/lunettes-meta-les-pays-bas-interdisent-leur-vente-29458919.html",
+   "when": "25 déc.",
+   "why": "Un juge fait primer la vie privée : ces lunettes permettent trop facilement de filmer des gens à leur insu.",
+   "lieu": "Pays-Bas",
+   "pays": "NL",
+   "geo": [
+    52.4,
+    4.9
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "Après les frigos des supermarchés, l'agence européenne de cybersécurité prévient : l'électroménager pourrait suivre",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.futura-sciences.com/tech/actualites/cybersecurite-apres-frigos-supermarches-agence-europeenne-cybersecurite-previent-electromenager-pourrait-suivre-k8p9-140440/",
+   "when": "25 déc.",
+   "why": "Des réfrigérateurs de supermarchés ont été piratés dans 12 pays européens et des banques de sang paralysées.",
+   "lieu": "Europe",
+   "pays": "EU",
+   "geo": [
+    50.8,
+    4.4
+   ]
+  },
+  {
+   "source": "DW (titre traduit)",
+   "title": "La Libye rouvre l’aéroport de Tripoli après douze ans de fermeture",
+   "tone": "pos",
+   "topic": "Monde",
+   "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705",
+   "when": "25 déc.",
+   "why": "L’ancienne plaque tournante aérienne du pays avait été détruite pendant le conflit armé, en 2014.",
+   "lieu": "Tripoli",
+   "pays": "LY",
+   "geo": [
+    32.9,
+    13.2
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Fin de la trêve de Noël entre la Russie et l’Ukraine, des explosions entendues à Kiev",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://ici.radio-canada.ca/article/info/2309566/attaque-russe-deux-moscou-kiev-treve",
+   "when": "26 déc.",
+   "why": "C’était la première des trois trêves prévues pour les Fêtes.",
+   "lieu": "Kiev",
+   "pays": "UA",
+   "geo": [
+    50.45,
+    30.5
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "Cancer de l'endomètre : un nouveau médicament « missile » réduit de 32 % le risque de décès dans un grand essai",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.futura-sciences.com/sante/actualites/cancer-cancer-endometre-nouveau-medicament-missile-reduit-32-risque-deces-grand-essai-k8p9-140425/",
+   "when": "24 déc.",
+   "why": "Résultat d’un essai de phase 3 publié dans The Lancet, en comparaison avec la chimiothérapie classique.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "The Conversation",
+   "title": "Des contaminants ont été retrouvés dans du gin, du rhum et d’autres spiritueux : faut-il s’en inquiéter ?",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://theconversation.com/des-contaminants-ont-ete-retrouves-dans-du-gin-du-rhum-et-dautres-spiritueux-faut-il-sen-inquieter-299214",
+   "when": "24 déc.",
+   "why": "Le risque potentiel lié aux mélanges de contaminants doit encore être évalué.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "24 heures",
+   "title": "Un site internet veut inciter les gens à organiser des rencontres chez eux",
+   "tone": "pos",
+   "topic": "Suisse",
+   "url": "https://www.24heures.ch/chezlesgens-ch-un-site-pour-lutter-contre-lisolement-799503060986",
+   "when": "25 déc.",
+   "why": "Créé par un Fribourgeois, chezlesgens.ch veut lutter contre la solitude et l’isolement.",
+   "lieu": "Fribourg",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    7.15
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Le canton du Jura reconnaît du retard avec l'intégration de Moutier",
+   "tone": "neg",
+   "topic": "Suisse",
+   "url": "https://www.rts.ch/info/regions/jura/2026/article/moutier-le-jura-reconnait-des-retards-dans-l-integration-29459102.html",
+   "when": "25 déc.",
+   "why": "Le bilan est mitigé, bientôt un an après l’arrivée de la ville dans le canton.",
+   "lieu": "Moutier",
+   "pays": "CH",
+   "geo": [
+    47.28,
+    7.37
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "À Séoul, les loutres reviennent dans le fleuve Han après 30 ans d’absence",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+   "when": "24 déc.",
+   "why": "Un seul individu avait été repéré en 2016. Les scientifiques observent depuis un retour progressif.",
+   "lieu": "Séoul",
+   "pays": "KR",
+   "geo": [
+    37.6,
+    127
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "Cette pratique agricole ancestrale a déjà privé les sols de 23 milliards de tonnes de carbone, et ses effets sur le climat sont loin d’être terminés",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.futura-sciences.com/planete/actualites/agriculture-cette-pratique-agricole-ancestrale-deja-prive-sols-23-milliards-tonnes-carbone-effets-climat-sont-loin-etre-termines-140274/",
+   "when": "24 déc.",
+   "why": "Une étude internationale montre des conséquences jusqu’ici sous-estimées.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Des start-up romandes bousculent les géants du négoce",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.tdg.ch/negoce-des-start-up-romandes-bousculent-les-geants-du-secteur-884342297686",
+   "when": "25 déc.",
+   "why": "Une cinquantaine de jeunes pousses innovent dans la traçabilité, la décarbonation ou l’intelligence artificielle.",
+   "lieu": "Suisse romande",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    6.15
+   ]
+  },
+  {
+   "source": "Euronews",
+   "title": "Hongrie : les retraités précarisés de plus en plus nombreux à l'aide alimentaire de Noël",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://fr.euronews.com/2026/12/25/hongrie-les-retraites-precarises-de-plus-en-plus-nombreux-a-laide-alimentaire-de-noel",
+   "when": "25 déc.",
+   "why": "Chômeurs et familles nombreuses font aussi la queue pour un repas chaud.",
+   "lieu": "Hongrie",
+   "pays": "HU",
+   "geo": [
+    47.5,
+    19
+   ]
+  },
+  {
+   "source": "BBC Afrique",
+   "title": "Des peintures rupestres les plus anciennes du monde à Artemis II : les succès scientifiques de 2026",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://www.bbc.com/afrique/articles/c6m229ykg00mo",
+   "when": "24 déc.",
+   "why": "Des particules minuscules aux épaves antiques, le tour des découvertes de l’année.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "BBC Afrique",
+   "title": "Pourquoi l'océan devient-il plus sombre ?",
+   "tone": "neg",
+   "topic": "Science",
+   "url": "https://www.bbc.com/afrique/articles/cpd45jv2w3yo",
+   "when": "25 déc.",
+   "why": "Un cinquième de l’océan mondial est plus sombre qu’il y a vingt ans, selon une étude.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "RTS",
+   "title": "Le Rasonque, médicament innovant contre le cancer du pancréas, bientôt disponible en France",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.rts.ch/info/sante/2026/article/cancer-du-pancreas-la-france-accelere-l-acces-au-rasonque-29459136.html",
+   "when": "25 déc.",
+   "why": "Le laboratoire s’est engagé à accélérer les démarches pour une mise à disposition dès janvier.",
+   "lieu": "France",
+   "pays": "FR",
+   "geo": [
+    48.9,
+    2.35
+   ]
+  },
+  {
+   "source": "Euronews",
+   "title": "Quatre pétroliers incendiés par des mines marines dans le détroit d'Ormuz",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://fr.euronews.com/2026/12/24/des-petroliers-incendies-par-des-mines-dans-le-detroit-dormuz-des-attaques-bloquent-le-pet",
+   "when": "24 déc.",
+   "why": "Selon l’Institut pour l’étude de la guerre, l’Iran menace de poursuivre ses attaques contre les navires transportant du pétrole irakien.",
+   "lieu": "Détroit d’Ormuz",
+   "pays": "",
+   "geo": [
+    26.5,
+    56.5
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Un projet pilote de détection précoce du surendettement voit le jour dans le Jura",
+   "tone": "pos",
+   "topic": "Suisse",
+   "url": "https://www.rts.ch/info/regions/jura/2026/article/surendettement-le-jura-lance-un-projet-de-detection-precoce-29459060.html",
+   "when": "25 déc.",
+   "why": "Le canton et Caritas ont déjà formé une dizaine de « sentinelles » pour repérer les personnes à risque.",
+   "lieu": "Jura",
+   "pays": "CH",
+   "geo": [
+    47.36,
+    7.34
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Face aux cyberattaques, Berne recommande de constituer des réserves d'argent liquide",
+   "tone": "neg",
+   "topic": "Suisse",
+   "url": "https://www.rts.ch/info/suisse/2026/article/cyberattaques-l-ofae-recommande-une-reserve-d-argent-liquide-29457931.html",
+   "when": "24 déc.",
+   "why": "Des établissements financiers sont visés. Il est conseillé d’avoir de quoi tenir une semaine.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.9,
+    7.4
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Après l'explosion d'une usine en Serbie, un vaste élan de solidarité s'organise",
+   "tone": "pos",
+   "topic": "Monde",
+   "url": "https://www.rts.ch/info/monde/2026/article/explosion-en-serbie-un-vaste-elan-de-solidarite-s-organise-29458733.html",
+   "when": "24 déc.",
+   "why": "Des bénévoles aident les habitants de Barić à remettre leurs maisons en état.",
+   "lieu": "Serbie",
+   "pays": "RS",
+   "geo": [
+    44.65,
+    20.25
+   ]
+  },
+  {
+   "source": "RTBF",
+   "title": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba, la Chine appelle à \"cesser les menaces\"",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.rtbf.be/article/trump-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba-la-chine-appelle-a-cesser-les-menaces-11834676",
+   "when": "25 déc.",
+   "why": "Les tensions entre Washington et La Havane s’intensifient.",
+   "lieu": "Cuba",
+   "pays": "CU",
+   "geo": [
+    23.1,
+    -82.4
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "MahamaCares : après les coupes de l’aide américaine, le Ghana compte sur ses propres forces",
+   "tone": "pos",
+   "topic": "Monde",
+   "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within",
+   "when": "26 déc.",
+   "why": "Le président Mahama appelle les pays africains à mieux financer eux-mêmes leur santé.",
+   "lieu": "Ghana",
+   "pays": "GH",
+   "geo": [
+    5.6,
+    -0.2
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "L'engin volant abattu mercredi en Finlande était \"probablement\" un missile russe",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.rts.ch/info/monde/2026/article/finlande-le-missile-abattu-etait-probablement-russe-29459112.html",
+   "when": "25 déc.",
+   "why": "Il transportait des explosifs. Rien n’indique à ce stade un acte délibéré, selon le président finlandais.",
+   "lieu": "Finlande",
+   "pays": "FI",
+   "geo": [
+    62.5,
+    26
+   ]
+  },
+  {
+   "tone": "pos",
+   "topic": "Santé",
+   "source": "AllAfrica (titre traduit)",
+   "when": "24 déc.",
+   "title": "Le Kenya met fin à son épidémie d’Ebola",
+   "why": "Elle a été contenue à neuf cas confirmés, sans propagation plus large, salue l’Africa CDC.",
+   "url": "https://allafrica.com/stories/202612240181.html",
+   "lieu": "Kenya",
+   "pays": "KE",
+   "geo": [
+    -1.3,
+    36.8
+   ]
+  },
+  {
+   "tone": "neg",
+   "topic": "Santé",
+   "source": "AllAfrica",
+   "when": "25 déc.",
+   "title": "Congo-Kinshasa : au moins 30 décès en un mois sur l’île de Kisanga, liés à une maladie non identifiée",
+   "why": "Les autorités sanitaires peinent à effectuer des prélèvements.",
+   "url": "https://fr.allafrica.com/stories/202612250175.html",
+   "lieu": "Kisangani",
+   "pays": "CD",
+   "geo": [
+    0.5,
+    25.2
+   ]
+  },
+  {
+   "tone": "pos",
+   "topic": "Climat",
+   "source": "El País (titre traduit)",
+   "when": "24 déc.",
+   "title": "La voiture électrique dépasse la voiture à essence en Europe",
+   "why": "En octobre, un tiers des véhicules vendus sur le continent étaient zéro émission.",
+   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-24/el-coche-electrico-doblega-al-de-gasolina-en-europa-y-rompe-su-techo-de-cristal-con-cifras-disparadas-en-todo-el-mundo.html",
+   "lieu": "Europe",
+   "pays": "EU",
+   "geo": [
+    50.8,
+    4.4
+   ]
+  },
+  {
+   "tone": "neg",
+   "topic": "Monde",
+   "source": "El País (titre traduit)",
+   "when": "25 déc.",
+   "title": "L’Ukraine vit son année la plus sanglante depuis 2022 malgré la trêve de Noël",
+   "why": "Au moins 3305 civils ukrainiens ont été tués par les attaques russes entre janvier et novembre.",
+   "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
+   "lieu": "Ukraine",
+   "pays": "UA",
+   "geo": [
+    50.45,
+    30.5
+   ]
+  },
+  {
+   "tone": "pos",
+   "topic": "Monde",
+   "source": "AllAfrica",
+   "when": "25 déc.",
+   "title": "L’Éthiopie et le Japon signent un accord de 405 millions de yens pour le déminage",
+   "why": "Cette subvention, environ 2,5 millions de dollars, doit aider à détecter et retirer les mines et munitions non explosées.",
+   "url": "https://fr.allafrica.com/stories/202612250146.html",
+   "lieu": "Éthiopie",
+   "pays": "ET",
+   "geo": [
+    9,
+    38.7
+   ]
+  },
+  {
+   "tone": "neg",
+   "topic": "Technologie",
+   "source": "The Japan Times (titre traduit)",
+   "when": "25 déc.",
+   "title": "Japon : les données de 300 000 comptes « My Number » peut-être divulguées dans une cyberattaque",
+   "why": "Le gouvernement a suspendu le portail en ligne et vise un rétablissement en début d’année.",
+   "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
+   "lieu": "Japon",
+   "pays": "JP",
+   "geo": [
+    35.7,
+    139.7
+   ]
+  },
+  {
+   "tone": "pos",
+   "topic": "Monde",
+   "source": "The Japan Times (titre traduit)",
+   "when": "25 déc.",
+   "title": "Au Japon, un nouveau sentier de 320 km fait revivre la campagne d’Ibaraki",
+   "why": "Ouvert en septembre, il est présenté comme la plus longue boucle de randonnée du pays.",
+   "url": "https://www.japantimes.co.jp/life/2026/12/26/travel/mcelhinney-hitachi-no-kuni-long-trail-hiking-ibaraki-route-rural-life/",
+   "lieu": "Ibaraki",
+   "pays": "JP",
+   "geo": [
+    36.3,
+    140.4
+   ]
+  },
+  {
+   "tone": "neg",
+   "topic": "Économie",
+   "source": "AllAfrica",
+   "when": "25 déc.",
+   "title": "Congo-Kinshasa : près de 90 % des entreprises minières de Luiza exerceraient illégalement",
+   "why": "Une commission d’enquête provinciale dénonce aussi la destruction de champs.",
+   "url": "https://fr.allafrica.com/stories/202612250176.html",
+   "lieu": "Kasaï-Central",
+   "pays": "CD",
+   "geo": [
+    -7.2,
+    22.4
+   ]
+  }
+ ],
+ "medias": [
+  "RTS",
+  "Le Temps",
+  "Heidi.news",
+  "Tribune de Genève",
+  "24 heures",
+  "Watson",
+  "France 24",
+  "Euronews",
+  "RTBF",
+  "Radio-Canada",
+  "Le Devoir",
+  "ONU Info",
+  "Vert",
+  "Futura",
+  "The Conversation",
+  "BBC",
+  "BBC Afrique",
+  "DW",
+  "Al Jazeera",
+  "Good News Network",
+  "El País",
+  "The Japan Times",
+  "AllAfrica"
+ ]
+}
