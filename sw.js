@@ -1,6 +1,6 @@
 // Réseau d'abord, cache en secours : la dernière édition reste lisible hors ligne.
-const CACHE='moitie-v1';
-const BASE=['./','manifest.webmanifest','editions/index.json','icons/icon-180.png','icons/icon-192.png',
+const CACHE='moitie-v2';
+const BASE=['./','manifest.webmanifest','editions/index.json','citations.json','icons/icon-180.png','icons/icon-192.png',
   ...['gabarito','figtree'].flatMap(f=>[`fonts/${f}-latin-wght-normal.woff2`,`fonts/${f}-latin-ext-wght-normal.woff2`])];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const c=await caches.open(CACHE);await c.addAll(BASE);

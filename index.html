@@ -41,6 +41,7 @@ article.read h3{opacity:.65}
 header{padding-top:max(20px,env(safe-area-inset-top))}footer{padding-bottom:max(20px,env(safe-area-inset-bottom))}
 #hint{margin:0 max(20px,calc(50vw - 600px)) 20px;padding:14px 18px;border-radius:14px;background:var(--pos);color:var(--posink);display:flex;gap:12px;align-items:center;justify-content:space-between}#hint[hidden]{display:none}#hint button{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer;flex:none}
 #msg{padding:48px max(20px,calc(50vw - 600px));font-size:18px}
+#cit{margin:0;padding:44px max(20px,calc(50vw - 600px)) 24px}#cit blockquote{margin:0;font:700 clamp(26px,4vw,40px)/1.15 Gabarito,system-ui,sans-serif;max-width:24ch;text-wrap:balance}#cit figcaption{margin-top:12px}
 footer p{margin:0 0 8px;max-width:68ch}
 @media(max-width:619px){nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav button{flex:none}header{gap:10px 16px;padding-bottom:14px}.heads{position:static}.row:not(.heads){grid-template-columns:1fr}.row:not(.heads)>*{padding:20px}.heads h2{font-size:19px}.heads>*{padding:14px 20px}.row+.row article{border:0}}
 </style></head><body>
@@ -48,14 +49,15 @@ footer p{margin:0 0 8px;max-width:68ch}
 <nav id="tone" aria-label="Nouvelles à afficher"><button type="button" data-t="" aria-pressed="true">Les deux</button><button type="button" data-t="pos" aria-pressed="false">Bonnes</button><button type="button" data-t="neg" aria-pressed="false">Mauvaises</button></nav>
 <nav id="topics" aria-label="Rubriques à afficher"></nav>
 <div id="hint" hidden><span>Pour l’installer sur iPhone : touchez Partager, puis « Sur l’écran d’accueil ».</span><button type="button" id="hintx">Compris</button></div>
-<main><div class="row heads" id="heads"><div class="pos"><h2>Ce qui va mieux</h2></div><div class="neg"><h2>Ce qui va mal</h2></div></div><div id="list"></div><div id="msg" role="status">Chargement de l’édition…</div></main>
+<main><div class="row heads" id="heads"><div class="pos"><h2>Ce qui va mieux</h2></div><div class="neg"><h2>Ce qui va mal</h2></div></div><div id="list"></div><div id="msg" role="status">Chargement de l’édition…</div><figure id="cit" hidden><blockquote></blockquote><figcaption></figcaption></figure></main>
 <footer><p id="end"></p><p id="med"></p><p>Aucun fait divers, people ni sport-spectacle. Le classement positif ou négatif est fait par Claude&nbsp;: il reste une appréciation. Le titre ouvre l’article d’origine.</p><p>Les titres vont du plus proche au plus lointain. En mode automatique, la page déduit votre pays du fuseau horaire de votre appareil ; rien n’est transmis. Les sujets mondiaux se placent entre les nouvelles proches et lointaines.</p></footer>
 <script type="module">
 const $=i=>document.getElementById(i);
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let off=new Set(load('mm-off',[])),read=new Set(load('mm-read',[])),eds=[],cur='';
-const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const nb=s=>String(s).replace(/ (?=[;:!?»%])/g,'\u00a0').replace(/« /g,'«\u00a0'); // pas de ponctuation seule en début de ligne
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=nb(x);return e};
 const fmt=d=>{const[y,m,j]=d.split('-').map(Number);return new Date(y,m-1,j).toLocaleDateString('fr-CH',{weekday:'long',day:'numeric',month:'long'})};
 // Position du lecteur : [nom, pays, latitude, longitude]
 const PLACES=[['Suisse','CH',46.9,7.4],['Genève','CH',46.2,6.15],['Lausanne','CH',46.52,6.63],['Fribourg','CH',46.8,7.15],['Neuchâtel','CH',46.99,6.93],['Sion','CH',46.23,7.36],['Delémont','CH',47.36,7.34],['Zurich','CH',47.37,8.54],['Lugano','CH',46,8.95],['Paris','FR',48.86,2.35],['Lyon','FR',45.76,4.84],['Marseille','FR',43.3,5.37],['Bruxelles','BE',50.85,4.35],['Luxembourg','LU',49.61,6.13],['Montréal','CA',45.5,-73.57],['Rome','IT',41.9,12.5],['Madrid','ES',40.42,-3.7],['Lisbonne','PT',38.72,-9.14],['Berlin','DE',52.52,13.4],['Vienne','AT',48.2,16.37],['Londres','GB',51.5,-0.13],['Dublin','IE',53.35,-6.26],['Amsterdam','NL',52.37,4.9],['Stockholm','SE',59.33,18.07],['Oslo','NO',59.91,10.75],['Copenhague','DK',55.68,12.57],['Helsinki','FI',60.17,24.94],['Varsovie','PL',52.23,21],['Prague','CZ',50.08,14.44],['Budapest','HU',47.5,19.04],['Athènes','GR',37.98,23.73],['Istanbul','TR',41,28.98],['Kiev','UA',50.45,30.52],['Casablanca','MA',33.57,-7.59],['Alger','DZ',36.75,3.06],['Tunis','TN',36.8,10.18],['Le Caire','EG',30.04,31.24],['Dakar','SN',14.7,-17.45],['Abidjan','CI',5.35,-4],['Lagos','NG',6.5,3.4],['Kinshasa','CD',-4.3,15.3],['Nairobi','KE',-1.29,36.82],['Johannesburg','ZA',-26.2,28.05],['Beyrouth','LB',33.89,35.5],['Dubaï','AE',25.2,55.27],['Delhi','IN',28.6,77.2],['Bangkok','TH',13.75,100.5],['Singapour','SG',1.35,103.8],['Shanghai','CN',31.2,121.5],['Tokyo','JP',35.7,139.7],['Sydney','AU',-33.87,151.2],['New York','US',40.7,-74],['Chicago','US',41.9,-87.6],['Los Angeles','US',34.05,-118.24],['Mexico','MX',19.4,-99.1],['São Paulo','BR',-23.5,-46.6],['Buenos Aires','AR',-34.6,-58.4]];
@@ -79,13 +81,19 @@ function card(n){
   const a=el('article',(n.tone==='pos'?'pos':'neg')+(read.has(n.url)?' read':''));
   a.append(el('small','',[n.lieu,n.topic===n.lieu?'':n.topic,n.source,n.when].filter(Boolean).join(' · ')));
   const h=el('h3');
-  if(/^https:\/\//.test(n.url)){const l=el('a','',n.title);l.href=n.url;l.target='_blank';l.rel='noopener';l.onclick=()=>{read.add(n.url);save('mm-read',[...read].slice(-400));a.classList.add('read')};h.append(l)}else h.textContent=n.title;
+  if(/^https:\/\//.test(n.url)){const l=el('a','',n.title);l.href=n.url;l.target='_blank';l.rel='noopener';l.onclick=()=>{read.add(n.url);save('mm-read',[...read].slice(-400));a.classList.add('read')};h.append(l)}else h.textContent=nb(n.title);
   a.append(h);if(n.why)a.append(el('p','',n.why));return a}
 function draw(){
   const e=eds.find(x=>x.id===cur);if(!e)return;
   const all=e.items,topics=[...new Set(all.map(n=>n.topic))].sort((a,b)=>a.localeCompare(b,'fr'));
   $('topics').replaceChildren(...topics.map(t=>{const b=el('button','',t);b.type='button';b.setAttribute('aria-pressed',!off.has(t));b.onclick=()=>{off.has(t)?off.delete(t):off.add(t);save('mm-off',[...off]);b.setAttribute('aria-pressed',!off.has(t));list(all)};return b}));
-  $('sub').textContent='L’actualité à parts égales, '+fmt(cur);$('med').textContent=Array.isArray(e.medias)?`${e.medias.length} médias consultés : ${e.medias.join(', ')}.`:'';list(all)}
+  $('sub').textContent='L’actualité à parts égales, '+fmt(cur);$('med').textContent=Array.isArray(e.medias)?`${e.medias.length} médias consultés : ${e.medias.join(', ')}.`:'';quote();list(all)}
+// Une citation par édition, dans l'ordre de citations.json, puis on recommence
+let cits=[];
+function quote(){
+  const c=cits.length&&cur?cits[Date.parse(cur)/864e5%cits.length]:null;$('cit').hidden=!c;if(!c)return;
+  $('cit').firstChild.textContent=nb(`« ${c.texte} »`);$('cit').lastChild.textContent=`${c.auteur}, ${c.oeuvre}`}
+fetch('citations.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(l=>{cits=l;quote()}).catch(console.warn);
 function list(all){
   const v=near(all.filter(n=>!off.has(n.topic))),p=v.filter(n=>n.tone==='pos'),g=v.filter(n=>n.tone==='neg');
   const pl=(n,m)=>`${n} ${m}${n>1?'s':''}`;

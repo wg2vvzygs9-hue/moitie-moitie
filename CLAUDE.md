@@ -26,3 +26,6 @@ Dépôt public : ne jamais y écrire d'information personnelle sur le propriéta
    - `medias` : médias dont le flux a répondu.
 4. `python3 verifier.py` doit réussir ; il met à jour `editions/index.json`.
 5. Commit et push sur `main`.
+
+## Citations
+`citations.json` : une citation par jour, choisie par l'app selon la date de l'édition. La mise à jour quotidienne n'y touche pas. N'y ajouter que des phrases retrouvées mot à mot dans l'œuvre d'origine (domaine public), jamais de mémoire ni depuis un site de citations.
