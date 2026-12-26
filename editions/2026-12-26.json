@@ -5,7 +5,7 @@
    "source": "Le Temps",
    "title": "En Chypre du Nord, les partis pro-réunification s’accordent pour former un gouvernement",
    "tone": "pos",
-   "topic": "Monde",
+   "topic": "Politique",
    "url": "https://www.letemps.ch/monde/en-chypre-du-nord-les-partis-pro-reunification-s-accordent-pour-former-un-gouvernement",
    "when": "25 déc.",
    "why": "L’accord ravive l’espoir d’une reprise des discussions sur l’avenir de l’île, divisée depuis 1974.",
@@ -65,7 +65,7 @@
    "source": "Le Temps",
    "title": "Un fonds solidaire pour reverser la 13e rente des retraités aisés aux jeunes pénalisés par l'IA sur le marché du travail",
    "tone": "pos",
-   "topic": "Suisse",
+   "topic": "Société",
    "url": "https://www.letemps.ch/economie/un-fonds-solidaire-pour-reverser-la-13e-rente-des-retraites-aises-aux-jeunes-penalises-par-l-ia-sur-le-marche-du-travail",
    "when": "24 déc.",
    "why": "Patronat et syndicats jugent que l’initiative a du sens.",
@@ -80,7 +80,7 @@
    "source": "RTS",
    "title": "Monika Maire-Hefti de Caritas: \"Le monde politique ne se préoccupe pas suffisamment des familles\"",
    "tone": "neg",
-   "topic": "Suisse",
+   "topic": "Politique",
    "url": "https://www.rts.ch/info/suisse/2026/article/precarite-en-suisse-caritas-alerte-sur-le-sort-des-familles-29457390.html",
    "when": "23 déc.",
    "why": "Une part toujours plus importante de la population vit dans la précarité en Suisse, alerte la présidente de Caritas.",
@@ -237,7 +237,7 @@
    "source": "24 heures",
    "title": "Un site internet veut inciter les gens à organiser des rencontres chez eux",
    "tone": "pos",
-   "topic": "Suisse",
+   "topic": "Société",
    "url": "https://www.24heures.ch/chezlesgens-ch-un-site-pour-lutter-contre-lisolement-799503060986",
    "when": "25 déc.",
    "why": "Créé par un Fribourgeois, chezlesgens.ch veut lutter contre la solitude et l’isolement.",
@@ -252,7 +252,7 @@
    "source": "RTS",
    "title": "Le canton du Jura reconnaît du retard avec l'intégration de Moutier",
    "tone": "neg",
-   "topic": "Suisse",
+   "topic": "Politique",
    "url": "https://www.rts.ch/info/regions/jura/2026/article/moutier-le-jura-reconnait-des-retards-dans-l-integration-29459102.html",
    "when": "25 déc.",
    "why": "Le bilan est mitigé, bientôt un an après l’arrivée de la ville dans le canton.",
@@ -375,7 +375,7 @@
    "source": "RTS",
    "title": "Un projet pilote de détection précoce du surendettement voit le jour dans le Jura",
    "tone": "pos",
-   "topic": "Suisse",
+   "topic": "Société",
    "url": "https://www.rts.ch/info/regions/jura/2026/article/surendettement-le-jura-lance-un-projet-de-detection-precoce-29459060.html",
    "when": "25 déc.",
    "why": "Le canton et Caritas ont déjà formé une dizaine de « sentinelles » pour repérer les personnes à risque.",
@@ -390,7 +390,7 @@
    "source": "RTS",
    "title": "Face aux cyberattaques, Berne recommande de constituer des réserves d'argent liquide",
    "tone": "neg",
-   "topic": "Suisse",
+   "topic": "Économie",
    "url": "https://www.rts.ch/info/suisse/2026/article/cyberattaques-l-ofae-recommande-une-reserve-d-argent-liquide-29457931.html",
    "when": "24 déc.",
    "why": "Des établissements financiers sont visés. Il est conseillé d’avoir de quoi tenir une semaine.",
@@ -579,6 +579,36 @@
    "geo": [
     -7.2,
     22.4
+   ]
+  },
+  {
+   "tone": "pos",
+   "topic": "Culture",
+   "source": "The Japan Times (titre traduit)",
+   "when": "25 déc.",
+   "title": "Au Japon, les vieux livres ont trouvé une nouvelle vie en 2026",
+   "why": "L’essor de la littérature japonaise a ravivé l’intérêt pour des titres parus il y a des décennies.",
+   "url": "https://www.japantimes.co.jp/culture/2026/12/25/books/japanese-books-2026/",
+   "lieu": "Japon",
+   "pays": "JP",
+   "geo": [
+    35.7,
+    139.7
+   ]
+  },
+  {
+   "tone": "neg",
+   "topic": "Culture",
+   "source": "24 heures",
+   "when": "25 déc.",
+   "title": "Dix ans après Burki, ses dessins cherchent un cadre",
+   "why": "La famille du dessinateur vaudois aimerait confier ses 9000 originaux à l’État, mais ce n’est pas simple.",
+   "url": "https://www.24heures.ch/burki-le-canton-de-vaud-va-t-il-racheter-son-uvre-144167607700",
+   "lieu": "Vaud",
+   "pays": "CH",
+   "geo": [
+    46.52,
+    6.63
    ]
   }
  ],

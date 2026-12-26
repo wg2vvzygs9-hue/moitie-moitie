@@ -2,6 +2,7 @@
 """Contrôle toutes les éditions, puis régénère editions/index.json. Échoue sans rien écrire en cas d'erreur."""
 import json,re,sys
 from pathlib import Path
+TOPICS={'Politique','Monde','Économie','Climat','Santé','Science','Technologie','Société','Culture'}
 R=Path(__file__).resolve().parent/'editions';err=[];days=[]
 for f in sorted(R.glob('????-??-??.json'),reverse=True):
     try:d=json.loads(f.read_text())
@@ -12,6 +13,7 @@ for f in sorted(R.glob('????-??-??.json'),reverse=True):
     if not items or tones.count('pos')!=tones.count('neg') or len(items)!=2*tones.count('pos'):E(f'déséquilibre : {tones.count("pos")} pos, {tones.count("neg")} neg, {len(items)} titres')
     if len({i.get('url') for i in items})!=len(items):E('lien en double')
     for i in items:
+        if i.get('topic') not in TOPICS:E(f"{str(i.get('title'))[:40]}: rubrique inconnue {i.get('topic')}")
         t=str(i.get('title'))[:40]
         for k in('topic','source','when','title','why','url','lieu','pays'):
             if not isinstance(i.get(k),str) or (k!='pays' and not i[k].strip()):E(f'{t}: champ {k} manquant')

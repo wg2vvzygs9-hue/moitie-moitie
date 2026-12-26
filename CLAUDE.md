@@ -16,7 +16,13 @@ Dépôt public : ne jamais y écrire d'information personnelle sur le propriéta
    - `why` : une phrase tirée du résumé du flux, sans rien inventer.
    - `url` : copiée telle quelle du flux.
    - `lieu`, `pays` (code ISO à deux lettres), `geo` [lat, lon] : lieu de l'événement. Sujet mondial : `lieu` "Monde entier", `pays` "*", pas de `geo`.
-   - `topic` : Suisse, Monde, Économie, Climat, Santé, Science, Technologie ou Société.
+   - `topic` : une seule de ces rubriques, celle du sujet principal :
+     - Politique : gouvernements, élections, lois, institutions, de n'importe quel pays.
+     - Monde : conflits, diplomatie, catastrophes, événements internationaux.
+     - Économie, Climat (et nature), Santé, Science, Technologie.
+     - Société : vie quotidienne, travail, éducation, solidarité.
+     - Culture : livres, arts, patrimoine, cinéma, musique ; pas de people ni de programmes télé.
+     Pas de rubrique par pays : le lieu suffit. Viser au moins un titre Culture et un titre Politique par colonne si l'actualité s'y prête.
    - `medias` : médias dont le flux a répondu.
 4. `python3 verifier.py` doit réussir ; il met à jour `editions/index.json`.
 5. Commit et push sur `main`.
