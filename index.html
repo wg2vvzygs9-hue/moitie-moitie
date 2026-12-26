@@ -92,7 +92,7 @@ function draw(){
 let cits=[];
 function quote(){
   const c=cits.length&&cur?cits[Date.parse(cur)/864e5%cits.length]:null;$('cit').hidden=!c;if(!c)return;
-  $('cit').firstChild.textContent=nb(`« ${c.texte} »`);$('cit').lastChild.textContent=`${c.auteur}, ${c.oeuvre}`}
+  $('cit').firstChild.textContent=nb(`« ${c.texte} »`);$('cit').lastChild.textContent=`${c.auteur}, ${c.oeuvre}${c.vo?" (traduction)":""}`}
 fetch('citations.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).then(l=>{cits=l;quote()}).catch(console.warn);
 function list(all){
   const v=near(all.filter(n=>!off.has(n.topic))),p=v.filter(n=>n.tone==='pos'),g=v.filter(n=>n.tone==='neg');

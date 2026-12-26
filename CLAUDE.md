@@ -28,4 +28,5 @@ Dépôt public : ne jamais y écrire d'information personnelle sur le propriéta
 5. Commit et push sur `main`.
 
 ## Citations
-`citations.json` : une citation par jour, choisie par l'app selon la date de l'édition. La mise à jour quotidienne n'y touche pas. N'y ajouter que des phrases retrouvées mot à mot dans l'œuvre d'origine (domaine public), jamais de mémoire ni depuis un site de citations.
+`citations.json` : une citation par jour, choisie par l'app selon la date de l'édition. La mise à jour quotidienne n'y touche pas. N'y ajouter que des phrases retrouvées mot à mot dans l'œuvre, le discours ou une source datée et référencée (pas les rubriques « attribué » ou « mal attribué »), jamais de mémoire. Pour une traduction, `vo` garde la phrase source vérifiée.
+Équilibre voulu : sciences, droits humains, paix, arts et spiritualités du monde entier, hommes et femmes ; les classiques français restent minoritaires.
