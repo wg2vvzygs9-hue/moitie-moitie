@@ -67,14 +67,20 @@ const autoPlace=()=>{let z='';try{z=Intl.DateTimeFormat().resolvedOptions().time
   const cc=(navigator.language||'').split('-')[1];
   return byName(ZONES[z]||z)||PLACES.find(p=>p[1]===cc)||PLACES[0]};
 let loc=load('mm-loc','auto');if(loc!=='auto'&&!byName(loc))loc='auto';
-const MONDE=2500; // km : rang donné aux sujets mondiaux ou sans lieu
 function dist(n){
   const [,cc,a,o]=loc==='auto'?autoPlace():byName(loc),g=n.geo;
-  if(!Array.isArray(g)||g.length!==2||!g.every(Number.isFinite))return MONDE;
+  if(!Array.isArray(g)||g.length!==2||!g.every(Number.isFinite))return Infinity; // sujet mondial ou sans lieu
   const R=Math.PI/180,h=Math.sin((g[0]-a)*R/2)**2+Math.cos(a*R)*Math.cos(g[0]*R)*Math.sin((g[1]-o)*R/2)**2;
   const km=12742*Math.asin(Math.min(1,Math.sqrt(h)));
   return n.pays===cc?km/1e5:km+1} // son propre pays passe toujours en premier
-const near=l=>l.map(n=>[dist(n),n]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+// Zones, de la plus proche à la plus lointaine : pays du lecteur, voisins, région élargie, monde entier, lointain, très lointain
+const zone=km=>km<1?0:km<1500?1:km<4000?2:km===Infinity?3:km<8000?4:5;
+const MOIS=['jan','fev','mar','avr','mai','juin','juil','aou','sep','oct','nov','dec'];
+function jour(n){ // « 25 déc. » → date ; l'année vient de l'édition affichée
+  const m=/^(\d{1,2})(?:er)?\s+(\S+)/.exec(String(n.when||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()),i=m?MOIS.findIndex(x=>m[2].startsWith(x)):-1;
+  if(i<0)return 0;const [y,mo]=cur.split('-').map(Number);return Date.UTC(i+1>mo?y-1:y,i,+m[1])}
+// Par zone, puis du plus récent au plus ancien, puis par distance
+const near=l=>l.map(n=>{const d=dist(n);return{n,d,z:zone(d),j:jour(n)}}).sort((a,b)=>a.z-b.z||b.j-a.j||(a.d===b.d?0:a.d-b.d)).map(x=>x.n);
 $('loc').append(new Option('Automatique ('+autoPlace()[0]+')','auto'),...PLACES.map(p=>new Option(p[0],p[0])));$('loc').value=loc;
 $('loc').onchange=()=>{loc=$('loc').value;save('mm-loc',loc);draw()};
 function card(n){

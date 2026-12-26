@@ -18,6 +18,7 @@ for f in sorted(R.glob('????-??-??.json'),reverse=True):
         for k in('topic','source','when','title','why','url','lieu','pays'):
             if not isinstance(i.get(k),str) or (k!='pays' and not i[k].strip()):E(f'{t}: champ {k} manquant')
         if not re.match(r'https://',str(i.get('url'))):E(f'{t}: lien non https')
+        if not re.match(r'(1er|[1-9]|[12]\d|3[01]) (janv\.|févr\.|mars|avril|mai|juin|juil\.|août|sept\.|oct\.|nov\.|déc\.)$',str(i.get('when'))):E(f'{t}: date illisible « {i.get("when")} », attendu par exemple « 25 déc. »')
         g=i.get('geo')
         if g is None:
             if i.get('pays')!='*':E(f'{t}: geo manquant (réservé aux sujets mondiaux, pays "*")')
