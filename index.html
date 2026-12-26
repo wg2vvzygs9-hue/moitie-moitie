@@ -25,6 +25,8 @@ select,nav button{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;bor
 select{background:var(--bg)}
 nav{display:flex;flex-wrap:wrap;gap:8px;padding-top:0}
 nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#tone{padding-bottom:10px}#tone [data-t=pos][aria-pressed=true]{background:var(--pos);color:var(--posink);border-color:var(--pos)}#tone [data-t=neg][aria-pressed=true]{background:var(--neg);color:var(--negink);border-color:var(--neg)}
+.row.solo{grid-template-columns:1fr}[hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--hot);outline-offset:3px}
 .row{display:grid;grid-template-columns:1fr 1fr}
 .pos{background:var(--pos);color:var(--posink)}.neg{background:var(--neg);color:var(--negink)}
@@ -43,9 +45,10 @@ footer p{margin:0 0 8px;max-width:68ch}
 @media(max-width:619px){nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav button{flex:none}header{gap:10px 16px;padding-bottom:14px}.heads{position:static}.row:not(.heads){grid-template-columns:1fr}.row:not(.heads)>*{padding:20px}.heads h2{font-size:19px}.heads>*{padding:14px 20px}.row+.row article{border:0}}
 </style></head><body>
 <header><div><h1>Moitié-moitié</h1><p id="sub">L’actualité à parts égales</p></div><label>Édition <select id="day" disabled><option>…</option></select></label><label>Près de <select id="loc"></select></label></header>
+<nav id="tone" aria-label="Nouvelles à afficher"><button type="button" data-t="" aria-pressed="true">Les deux</button><button type="button" data-t="pos" aria-pressed="false">Bonnes</button><button type="button" data-t="neg" aria-pressed="false">Mauvaises</button></nav>
 <nav id="topics" aria-label="Rubriques à afficher"></nav>
 <div id="hint" hidden><span>Pour l’installer sur iPhone : touchez Partager, puis « Sur l’écran d’accueil ».</span><button type="button" id="hintx">Compris</button></div>
-<main><div class="row heads"><div class="pos"><h2>Ce qui va mieux</h2></div><div class="neg"><h2>Ce qui va mal</h2></div></div><div id="list"></div><div id="msg" role="status">Chargement de l’édition…</div></main>
+<main><div class="row heads" id="heads"><div class="pos"><h2>Ce qui va mieux</h2></div><div class="neg"><h2>Ce qui va mal</h2></div></div><div id="list"></div><div id="msg" role="status">Chargement de l’édition…</div></main>
 <footer><p id="end"></p><p id="med"></p><p>Aucun fait divers, people ni sport-spectacle. Le classement positif ou négatif est fait par Claude&nbsp;: il reste une appréciation. Le titre ouvre l’article d’origine.</p><p>Les titres vont du plus proche au plus lointain. En mode automatique, la page déduit votre pays du fuseau horaire de votre appareil ; rien n’est transmis. Les sujets mondiaux se placent entre les nouvelles proches et lointaines.</p></footer>
 <script type="module">
 const $=i=>document.getElementById(i);
@@ -84,11 +87,20 @@ function draw(){
   $('topics').replaceChildren(...topics.map(t=>{const b=el('button','',t);b.type='button';b.setAttribute('aria-pressed',!off.has(t));b.onclick=()=>{off.has(t)?off.delete(t):off.add(t);save('mm-off',[...off]);b.setAttribute('aria-pressed',!off.has(t));list(all)};return b}));
   $('sub').textContent='L’actualité à parts égales, '+fmt(cur);$('med').textContent=Array.isArray(e.medias)?`${e.medias.length} médias consultés : ${e.medias.join(', ')}.`:'';list(all)}
 function list(all){
-  const v=all.filter(n=>!off.has(n.topic)),p=near(v.filter(n=>n.tone==='pos')),g=near(v.filter(n=>n.tone==='neg')),k=Math.min(p.length,g.length);
-  $('list').replaceChildren(...Array.from({length:k},(_,i)=>{const r=el('div','row');r.append(card(p[i]),card(g[i]));return r}));
-  $('msg').hidden=k>0;$('msg').textContent=k?'':'Pas assez de titres pour garder l’équilibre avec ces rubriques. Réactivez-en une.';
-  const rest=v.length-2*k;
-  $('end').textContent=k?`C’est tout : ${k} bonne${k>1?'s':''} et ${k} mauvaise${k>1?'s':''} nouvelle${k>1?'s':''}.`+(rest?` ${rest} titre${rest>1?'s':''} en surplus écarté${rest>1?'s':''} pour garder l’équilibre.`:''):''}
+  const v=near(all.filter(n=>!off.has(n.topic))),p=v.filter(n=>n.tone==='pos'),g=v.filter(n=>n.tone==='neg');
+  const pl=(n,m)=>`${n} ${m}${n>1?'s':''}`;
+  const [hp,hg]=$('heads').children;hp.hidden=tone==='neg';hg.hidden=tone==='pos';$('heads').classList.toggle('solo',!!tone);
+  const only=tone==='pos'?p:g,k=tone?only.length:Math.min(p.length,g.length),rows=[];
+  if(tone)for(const n of only){const r=el('div','row solo');r.append(card(n));rows.push(r)}
+  else for(let i=0;i<k;i++){const r=el('div','row');r.append(card(p[i]),card(g[i]));rows.push(r)}
+  $('list').replaceChildren(...rows);
+  $('msg').hidden=k>0;$('msg').textContent=k?'':tone?'Aucun titre avec ces rubriques. Réactivez-en une.':'Pas assez de titres pour garder l’équilibre avec ces rubriques. Réactivez-en une.';
+  const rest=tone?0:v.length-2*k,kind=tone==='pos'?'bonne':'mauvaise';
+  $('end').textContent=!k?'':tone?`C’est tout : ${pl(k,kind)} ${pl(k,'nouvelle').replace(/^\d+ /,'')}.`
+    :`C’est tout : ${pl(k,'bonne')} et ${pl(k,'mauvaise')} nouvelle${k>1?'s':''}.`+(rest?` ${pl(rest,'titre')} en surplus écarté${rest>1?'s':''} pour garder l’équilibre.`:'')}
+let tone=''; // '' = les deux ; revient à l'équilibre à chaque ouverture
+$('tone').onclick=e=>{const b=e.target.closest('button');if(!b)return;tone=b.dataset.t;
+  for(const x of $('tone').children)x.setAttribute('aria-pressed',x===b);draw()};
 function show(rows){
   const was=cur,latest=eds[0]?.id;
   eds=rows.filter(e=>/^\d{4}-\d\d-\d\d$/.test(e.id)&&Array.isArray(e.items)).sort((a,b)=>b.id.localeCompare(a.id));
