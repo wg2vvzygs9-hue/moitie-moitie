@@ -46,6 +46,8 @@ header{padding-top:max(20px,env(safe-area-inset-top))}footer{padding-bottom:max(
 #msg{padding:48px max(20px,calc(50vw - 600px));font-size:18px}
 #cit{margin:0;padding:44px max(20px,calc(50vw - 600px)) 24px}#cit blockquote{margin:0;font:700 clamp(26px,4vw,40px)/1.15 Gabarito,system-ui,sans-serif;max-width:24ch;text-wrap:balance}#cit figcaption{margin-top:12px}
 footer p{margin:0 0 8px;max-width:68ch}
+#choix{border:2px solid var(--ink);border-radius:22px;padding:24px;margin:24px 0 8px}#choix h2{font-size:clamp(24px,3vw,32px);font-weight:800;margin-bottom:12px}#choix>p:last-child{margin:0}
+#choix dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin:18px 0}#choix dl div{border-radius:14px;padding:16px 18px}#choix dt{font:700 20px/1.2 Gabarito,system-ui,sans-serif}#choix dd{margin:6px 0 0}
 @media(max-width:619px){nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav button{flex:none}header{gap:10px 16px;padding-bottom:14px}.heads{position:static}.row:not(.heads){grid-template-columns:1fr}.row:not(.heads)>*{padding:20px}.heads h2{font-size:19px}.heads>*{padding:14px 20px}.row+.row article{border:0}}
 </style></head><body>
 <header><div><h1>Moitié-moitié</h1><p id="sub">L’actualité à parts égales</p></div><label>Édition <select id="day" disabled><option>…</option></select></label><label>Près de <select id="loc"></select></label><button type="button" id="maj">Actualiser</button></header>
@@ -54,7 +56,14 @@ footer p{margin:0 0 8px;max-width:68ch}
 <nav id="topics" aria-label="Rubriques à afficher"></nav>
 <div id="hint" hidden><span>Pour l’installer sur iPhone : touchez Partager, puis « Sur l’écran d’accueil ».</span><button type="button" id="hintx">Compris</button></div>
 <main><div class="row heads" id="heads"><div class="pos"><h2>Ce qui va mieux</h2></div><div class="neg"><h2>Ce qui va mal</h2></div></div><div id="list"></div><div id="msg" role="status">Chargement de l’édition…</div><figure id="cit" hidden><blockquote></blockquote><figcaption></figcaption></figure></main>
-<footer><p id="end"></p><p id="med"></p><p>Aucun fait divers, people ni sport-spectacle. Le classement positif ou négatif est fait par Claude&nbsp;: il reste une appréciation. Le titre ouvre l’article d’origine.</p><p>Les titres sont regroupés par région : votre pays, votre continent, puis le reste du monde. Dans chaque région, une bonne nouvelle alterne avec une mauvaise. En mode automatique, la page déduit votre pays du fuseau horaire de votre appareil ; rien n’est transmis.</p></footer>
+<footer><p id="end"></p><p>Les titres sont regroupés par région : votre pays, votre continent, puis le reste du monde. En mode automatique, la page déduit votre pays du fuseau horaire de votre appareil ; rien n’est transmis.</p><p id="med"></p>
+<section id="choix" aria-labelledby="choixt"><h2 id="choixt">Comment les nouvelles sont choisies</h2>
+<p>Deux fois par jour, vers 6 h 40 et 14 h 40, Claude, une intelligence artificielle, lit les titres et les résumés publiés par les médias cités ci-dessus, puis en retient quelques dizaines.</p>
+<dl><div class="pos"><dt>Ce qui va mieux</dt><dd>Un résultat ou une aide réelle : un traitement qui marche, un musée qui rouvre, un droit gagné. Une simple promesse ou une réaction à un problème qui s’aggrave ne suffit pas.</dd></div>
+<div class="neg"><dt>Ce qui va mal</dt><dd>Un fait grave, un recul ou une tension qui dépasse le cas isolé : conflit, catastrophe, crise, liberté réduite.</dd></div></dl>
+<p><strong>À égalité.</strong> Chaque région du monde compte autant de bonnes que de mauvaises nouvelles. S’il en manque une valable, on retire un titre en face plutôt que de combler.</p>
+<p><strong>Écartés.</strong> Faits divers, people, résultats sportifs, publicités et opinions.</p>
+<p><strong>À garder en tête.</strong> Le classement reste une appréciation : une même nouvelle peut avoir deux faces, et Claude peut se tromper. Les titres étrangers sont traduits et signalés. Le titre ouvre l’article d’origine, qui seul fait foi.</p></section></footer>
 <script type="module">
 const $=i=>document.getElementById(i);
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};

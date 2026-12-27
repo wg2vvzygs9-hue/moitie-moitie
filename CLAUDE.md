@@ -30,6 +30,8 @@ Dépôt public : ne jamais y écrire d'information personnelle sur le propriéta
 4. `python3 verifier.py` doit réussir ; il contrôle l'égalité dans chaque région et met à jour `editions/index.json`.
 5. Commit et push sur `main`.
 
+Le cartouche `#choix`, en bas de `index.html`, résume ces règles et les horaires pour les lecteurs : le mettre à jour si elles changent (pas lors des éditions quotidiennes).
+
 ## Second passage de l'après-midi
 Vers 15 h, le même fichier `editions/AAAA-MM-JJ.json` est mis à jour ; pas de second fichier pour la journée.
 - `python3 -I collecte.py 12`, puis remplacer les titres dépassés ou les moins importants par ce qui est vraiment nouveau depuis le matin. Garder les autres tels quels.
