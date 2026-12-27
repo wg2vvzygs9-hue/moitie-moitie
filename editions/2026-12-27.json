@@ -1,0 +1,626 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "source": "RTS",
+   "title": "Ignazio Cassis annonce un accord sur la présidence de l'OSCE pour les quatre prochaines années",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://www.rts.ch/info/monde/2026/article/osce-accord-trouve-pour-les-presidences-de-2027-a-2030-29459626.html",
+   "when": "26 déc.",
+   "why": "Malgré leurs divisions sur la guerre en Ukraine, les pays membres confient les prochaines présidences à la Norvège, l’Azerbaïdjan, l’Autriche et l’Arménie.",
+   "lieu": "Vienne",
+   "pays": "AT",
+   "geo": [
+    48.2,
+    16.4
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Epidémie en RDC: En République démocratique du Congo, Ebola a fait plus de 7000 morts",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.tdg.ch/ebola-lepidemie-en-rdc-depasse-les-7000-morts-229410181467",
+   "when": "26 déc.",
+   "why": "Près de 14 000 cas sont confirmés, surtout en Ituri et au Nord-Kivu, et plusieurs obstacles compliquent la riposte.",
+   "lieu": "Ituri et Nord-Kivu",
+   "pays": "CD",
+   "geo": [
+    1.0,
+    29.5
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Histoire des transports: Onze monuments ferroviaires inscrits au patrimoine du canton de Genève",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.tdg.ch/geneve-onze-ouvrages-ferroviaires-entrent-au-patrimoine-964210447682",
+   "when": "26 déc.",
+   "why": "Ces ouvrages ont été retenus pour leur importance architecturale et historique.",
+   "lieu": "Genève",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    6.15
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Gruyère, brie, parmesan: une loi américaine menace les appellations européennes protégées",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.rts.ch/info/economie/2026/article/gruyere-et-aop-une-loi-americaine-menace-les-appellations-29459475.html",
+   "when": "26 déc.",
+   "why": "La loi agricole promulguée cette semaine ne change rien aux règles sur le marché suisse, mais des incertitudes subsistent pour les pays tiers, selon le SECO.",
+   "lieu": "États-Unis",
+   "pays": "US",
+   "geo": [
+    38.9,
+    -77.0
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "En Espagne, une greffe exceptionnelle entre deux bébés: «un geste d’amour extrême»",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.letemps.ch/monde/en-espagne-une-greffe-exceptionnelle-entre-deux-bebes-un-geste-d-amour-extreme",
+   "when": "25 déc.",
+   "why": "L’hôpital La Paz a transplanté les poumons d’un nouveau-né décédé sur un nourrisson de six mois, qui respire aujourd’hui seul.",
+   "lieu": "Madrid",
+   "pays": "ES",
+   "geo": [
+    40.5,
+    -3.7
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Zelensky appelle à la « désescalade », des milliers d’immeubles sans chauffage à Kiev",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://ici.radio-canada.ca/article/info/2309619/kiev-sans-chauffage-apres-reprise-frappes-russes",
+   "when": "26 déc.",
+   "why": "La capitale ukrainienne a été frappée par des missiles russes dès la fin de la trêve, vendredi soir.",
+   "lieu": "Kiev",
+   "pays": "UA",
+   "geo": [
+    50.45,
+    30.5
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "«Maintenant que la guerre est terminée, je veux reconstruire notre patrimoine plutôt que d’aller travailler à l’étranger»: A Alep, le retour des savoir-faire",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.letemps.ch/monde/moyenorient/maintenant-que-la-guerre-est-terminee-je-veux-reconstruire-notre-patrimoine-plutot-que-d-aller-travailler-a-l-etranger-a-alep-le-retour-des-savoir-faire",
+   "when": "26 déc.",
+   "why": "Sur le chantier de Beit Wakil, joyau de l’architecture ottomane, de jeunes Syriens réapprennent des gestes que le conflit avait presque effacés.",
+   "lieu": "Alep",
+   "pays": "SY",
+   "geo": [
+    36.2,
+    37.15
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "La Suisse connaît mal ses terres, mais la Confédération freine un projet de cartographie des sols",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.rts.ch/info/suisse/2026/article/cartographie-des-sols-la-confederation-freine-le-projet-29457531.html",
+   "when": "26 déc.",
+   "why": "Le projet est au point mort selon une enquête de SRF Investigativ, alors que les informations de qualité sur les sols manquent.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Wisconsin : l’université de Madison sera gratuite pour les familles gagnant 100 000 dollars ou moins",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+   "when": "26 déc.",
+   "why": "Le programme, qui a déjà couvert les frais de 8462 étudiants depuis 2018, est élargi.",
+   "lieu": "Madison",
+   "pays": "US",
+   "geo": [
+    43.07,
+    -89.4
+   ]
+  },
+  {
+   "source": "France 24",
+   "title": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+   "when": "26 déc.",
+   "why": "Un enfant figure parmi les victimes, malgré le cessez-le-feu en vigueur.",
+   "lieu": "Gaza",
+   "pays": "PS",
+   "geo": [
+    31.5,
+    34.45
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Madagascar: RN13 - 185 millions de dollars pour désenclaver le Grand Sud",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://fr.allafrica.com/stories/202612260029.html",
+   "when": "26 déc.",
+   "why": "Le financement de la Banque mondiale servira à reconstruire la route entre Ihosy et Manabo et doit réduire le trajet de dix heures.",
+   "lieu": "Ihosy",
+   "pays": "MG",
+   "geo": [
+    -22.4,
+    46.1
+   ]
+  },
+  {
+   "source": "DW (titre traduit)",
+   "title": "Égypte : l’affaire Mada Masr met la liberté de la presse en procès",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705",
+   "when": "26 déc.",
+   "why": "Peine de prison pour Lina Attalah, ordre de fermeture du site et accusations de terrorisme : les autorités durcissent la répression des médias indépendants.",
+   "lieu": "Le Caire",
+   "pays": "EG",
+   "geo": [
+    30.05,
+    31.25
+   ]
+  },
+  {
+   "source": "The Japan Times (titre traduit)",
+   "title": "Le Japon va obliger les promoteurs à protéger les espèces rares",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/japan-developers-protect-rare-species/",
+   "when": "26 déc.",
+   "why": "Un projet de révision de la loi sur les espèces menacées sera soumis au Parlement l’an prochain.",
+   "lieu": "Japon",
+   "pays": "JP",
+   "geo": [
+    35.7,
+    139.7
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "Chaleur extrême et intempéries meurtrières: le phénomène El Niño frappe durement l'Amérique du Sud",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.letemps.ch/monde/ameriques/chaleur-extreme-et-intemperies-meurtrieres-le-phenomene-el-nino-frappe-durement-l-amerique-du-sud",
+   "when": "26 déc.",
+   "why": "Des centaines de morts ont été recensés en plusieurs semaines en Équateur, au Pérou et au Paraguay, après des pluies diluviennes.",
+   "lieu": "Équateur, Pérou et Paraguay",
+   "pays": "EC",
+   "geo": [
+    -1.0,
+    -79.0
+   ]
+  },
+  {
+   "source": "The Conversation",
+   "title": "Coraux : certaines espèces peuvent évoluer rapidement face au réchauffement de l’océan, mais pas toutes",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://theconversation.com/coraux-certaines-especes-peuvent-evoluer-rapidement-face-au-rechauffement-de-locean-mais-pas-toutes-298789",
+   "when": "26 déc.",
+   "why": "Une étude génétique le montre pour certaines populations de la Grande Barrière, mais pas pour tous les coraux ni au même rythme.",
+   "lieu": "Grande Barrière de corail",
+   "pays": "AU",
+   "geo": [
+    -18.3,
+    147.7
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Marché immobilier: Les taux pourraient renchérir le logement en Suisse en 2027",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.tdg.ch/taux-dinteret-la-bns-devrait-relever-ses-taux-en-2027-718677358163",
+   "when": "26 déc.",
+   "why": "Des économistes prévoient un relèvement du taux de la BNS l’an prochain.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Sénégal: L'Onp cède la place à l'Onpaef, un Conseil national des femmes institué",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://fr.allafrica.com/stories/202612260019.html",
+   "when": "26 déc.",
+   "why": "La loi sur l’autonomisation économique des femmes, adoptée par l’Assemblée nationale, crée une autorité administrative indépendante.",
+   "lieu": "Dakar",
+   "pays": "SN",
+   "geo": [
+    14.7,
+    -17.45
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Tchad: 56 militaires tués lors d'une attaque de Boko Haram",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://fr.allafrica.com/stories/202612260109.html",
+   "when": "26 déc.",
+   "why": "L’attaque du 24 décembre dans la province du Lac a aussi fait 145 blessés ; l’Union africaine l’a condamnée.",
+   "lieu": "Province du Lac",
+   "pays": "TD",
+   "geo": [
+    13.7,
+    13.8
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "Acheté en 1924, ce fossile dormait dans les réserves d'un musée de Londres : c'est une nouvelle espèce de dinosaure prédateur, la première de son groupe en Europe",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://www.futura-sciences.com/planete/actualites/paleontologie-achete-1924-ce-fossile-dormait-reserves-musee-londres-cest-nouvelle-espece-dinosaure-predateur-premiere-son-groupe-europe-140120/",
+   "when": "26 déc.",
+   "why": "L’os était catalogué comme un simple reste de Megalosaurus depuis près d’un siècle.",
+   "lieu": "Londres",
+   "pays": "GB",
+   "geo": [
+    51.5,
+    -0.18
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Le Kremlin étend sa censure d’internet avec une nouvelle approche : toucher le portefeuille des Russes",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://elpais.com/economia/negocios/2026-12-26/el-kremlin-amplia-su-censura-en-internet-con-un-nuevo-enfoque-atacar-el-bolsillo-de-los-rusos.html",
+   "when": "26 déc.",
+   "why": "Le gouvernement interdit la publicité sur les réseaux sociaux et prépare une taxe sur les données téléchargées via des serveurs étrangers.",
+   "lieu": "Moscou",
+   "pays": "RU",
+   "geo": [
+    55.75,
+    37.6
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "En Chine, huit dents vieilles de 300 000 ans révèlent un secret sur Homo erectus que les scientifiques n'avaient pas soupçonné",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://www.futura-sciences.com/sciences/actualites/homme-prehistorique-chine-huit-dents-vieilles-300-000-ans-revelent-secret-homo-erectus-scientifiques-navaient-pas-soupconne-k8p9-140445/",
+   "when": "26 déc.",
+   "why": "Ces dents, trouvées dans deux grottes du sud du pays, replacent l’espèce dans une forêt tropicale dense.",
+   "lieu": "Sud de la Chine",
+   "pays": "CN",
+   "geo": [
+    23.5,
+    108.0
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Au Liban, le Hezbollah bloque l’aéroport de Beyrouth après une trêve à Noël",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://ici.radio-canada.ca/article/info/2309632/liban-hezbollah-bloque-aeroport-beyrouth-treve-noel",
+   "when": "26 déc.",
+   "why": "Ses partisans entravent les principales artères de la capitale depuis début décembre.",
+   "lieu": "Beyrouth",
+   "pays": "LB",
+   "geo": [
+    33.8,
+    35.5
+   ]
+  },
+  {
+   "source": "BBC Afrique",
+   "title": "La grotte où serait né Jésus fait l'objet d'une rénovation pour la première fois en 600 ans",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.bbc.com/afrique/articles/cj755l5g40y3o",
+   "when": "26 déc.",
+   "why": "Les travaux sur ce site parmi les plus sacrés de la chrétienté devraient s’achever d’ici mi-2027.",
+   "lieu": "Bethléem",
+   "pays": "PS",
+   "geo": [
+    31.7,
+    35.2
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Quand le déracinement met à l'épreuve la santé mentale des réfugiés",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.rts.ch/info/sante/2026/article/sante-mentale-des-refugies-l-epreuve-du-deracinement-29456487.html",
+   "when": "26 déc.",
+   "why": "Un psychologue ukrainien réfugié en Suisse raconte s’y être senti coupé du monde, avant qu’un programme de soutien l’aide à se rétablir.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "RTBF",
+   "title": "\"Je donne tout à des associations\": beaucoup de traiteurs ont confié leurs invendus de Noël aux plus démunis",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.rtbf.be/article/je-donne-tout-a-des-associations-beaucoup-de-traiteurs-ont-confie-leurs-invendus-de-noel-aux-plus-demunis-11834905",
+   "when": "26 déc.",
+   "why": "Après le réveillon et le repas de Noël, des traiteurs ont donné leurs invendus à des associations.",
+   "lieu": "Belgique",
+   "pays": "BE",
+   "geo": [
+    50.6,
+    4.6
+   ]
+  },
+  {
+   "source": "DW (titre traduit)",
+   "title": "Nigeria : au moins 20 femmes tuées dans une deuxième bousculade de Noël",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943",
+   "when": "26 déc.",
+   "why": "Le drame a eu lieu lors d’une distribution de nourriture dans l’État de Bauchi, après la mort de 19 personnes à Calabar.",
+   "lieu": "État de Bauchi",
+   "pays": "NG",
+   "geo": [
+    10.3,
+    9.8
+   ]
+  },
+  {
+   "source": "The Japan Times (titre traduit)",
+   "title": "Japon : les compagnies d’électricité et de gaz vont baisser leurs tarifs en janvier",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-power-gas-rates-down-january/",
+   "when": "27 déc.",
+   "why": "La facture mensuelle d’électricité d’un ménage type devrait reculer de 713 à 910 yens, celle de gaz de 179 à 236 yens.",
+   "lieu": "Japon",
+   "pays": "JP",
+   "geo": [
+    35.7,
+    139.7
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "L'armée américaine se déploie en Floride, avant une éventuelle opération à Cuba",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.rts.ch/info/monde/2026/article/cuba-pres-de-20-avions-americains-deployes-en-floride-29459600.html",
+   "when": "26 déc.",
+   "why": "Près de 20 avions ravitailleurs ont rejoint en 24 heures des bases proches de l’île, selon une analyse de données de vol de l’AFP.",
+   "lieu": "Floride",
+   "pays": "US",
+   "geo": [
+    27.8,
+    -82.5
+   ]
+  },
+  {
+   "source": "The Japan Times (titre traduit)",
+   "title": "Les constructeurs japonais vont lancer des systèmes de conduite assistés par IA",
+   "tone": "pos",
+   "topic": "Technologie",
+   "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/",
+   "when": "27 déc.",
+   "why": "Ils permettront de lâcher le volant même sur des routes ordinaires, le conducteur restant responsable du véhicule.",
+   "lieu": "Japon",
+   "pays": "JP",
+   "geo": [
+    35.7,
+    139.7
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Cybersécurité : des données de clients de Rogers compromises",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://ici.radio-canada.ca/article/info/2309623/rogers-cybersecurite-donnees-clients-compromises",
+   "when": "26 déc.",
+   "why": "L’entreprise assure que les mots de passe et les informations financières sont à l’abri.",
+   "lieu": "Canada",
+   "pays": "CA",
+   "geo": [
+    43.7,
+    -79.4
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "2026, l’année du retour en force du cinéma",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://ici.radio-canada.ca/article/info/2309336/2026-annee-retour-force-cinema",
+   "when": "26 déc.",
+   "why": "Le cinéma en salle n’a jamais été aussi populaire depuis la pandémie de Covid-19.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "DW (titre traduit)",
+   "title": "Soudan : les armées rivales s’affrontent près de la frontière éthiopienne et revendiquent chacune la victoire",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295",
+   "when": "26 déc.",
+   "why": "Des tirs d’artillerie ont aussi touché des villes éthiopiennes, blessant des dizaines de civils.",
+   "lieu": "Frontière entre le Soudan et l’Éthiopie",
+   "pays": "SD",
+   "geo": [
+    13.0,
+    36.0
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Les « Mehrgenerationenhäuser », où naît un foyer et tombent les frontières de l’âge",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://elpais.com/estilo-de-vida/2026-12-26/mehrgenerationenhauser-donde-nace-el-hogar-y-se-rompen-las-fronteras-de-la-edad.html",
+   "when": "26 déc.",
+   "why": "Ces maisons intergénérationnelles allemandes réunissent aînés, enfants, jeunes et adultes autour de l’entraide.",
+   "lieu": "Allemagne",
+   "pays": "DE",
+   "geo": [
+    51.2,
+    10.4
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "La cuisine coréenne brille dans le monde, mais peine chez elle",
+   "tone": "neg",
+   "topic": "Culture",
+   "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o",
+   "when": "26 déc.",
+   "why": "Les traditions culinaires qui la définissent depuis longtemps deviennent plus difficiles à maintenir en vie.",
+   "lieu": "Corée du Sud",
+   "pays": "KR",
+   "geo": [
+    37.55,
+    127.0
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Une femme qui protégeait des caries par ses baisers inspire un dentifrice aux bactéries mortes qui promet le même effet",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://elpais.com/ciencia/2026-12-27/una-mujer-que-protegia-de-las-caries-con-sus-besos-inspira-un-dentifrico-con-bacterias-muertas-que-promete-hacer-lo-mismo.html",
+   "when": "27 déc.",
+   "why": "Un scientifique d’un laboratoire public de Valence est à l’origine de ce produit, lancé à l’international.",
+   "lieu": "Valence",
+   "pays": "ES",
+   "geo": [
+    39.5,
+    -0.4
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "L’Arabie saoudite subit sa plus forte secousse économique en cinq ans, entre Ormuz et les attaques houthies",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
+   "when": "26 déc.",
+   "why": "L’économie reculera nettement cette année et des projets démesurés du régime sont réduits, reportés ou abandonnés.",
+   "lieu": "Arabie saoudite",
+   "pays": "SA",
+   "geo": [
+    24.7,
+    46.7
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://ici.radio-canada.ca/article/info/2309617/460-millions-primes-vehicules-electriques-2026",
+   "when": "26 déc.",
+   "why": "Fin novembre, Ottawa avait accordé des primes pour 105 451 véhicules électriques.",
+   "lieu": "Canada",
+   "pays": "CA",
+   "geo": [
+    45.4,
+    -75.7
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Exode en Italie: Ces Italiens qui quittent le nord du pays face à la flambée du coût de la vie",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.tdg.ch/milan-les-fonctionnaires-italiens-fuient-la-flambee-des-loyers-706185745356",
+   "when": "26 déc.",
+   "why": "Enseignants, policiers, infirmiers ou postiers quittent Milan et les rives du lac de Côme pour regagner le Sud.",
+   "lieu": "Milan",
+   "pays": "IT",
+   "geo": [
+    45.46,
+    9.2
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Sénégal: Tivaouane - Le conseil départemental s'accorde avec les ICS pour un lycée minier",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://fr.allafrica.com/stories/202612260142.html",
+   "when": "26 déc.",
+   "why": "L’établissement formera aux métiers miniers, chimiques et énergétiques, selon les besoins des entreprises du département.",
+   "lieu": "Tivaouane",
+   "pays": "SN",
+   "geo": [
+    14.95,
+    -16.8
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Mort, circoncision et virilité : en Afrique du Sud, la saison des rites de passage à l’âge adulte devient meurtrière",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://elpais.com/planeta-futuro/2026-12-27/muerte-circuncision-y-hombria-la-temporada-de-ritos-de-paso-a-la-edad-adulta-en-sudafrica-se-vuelve-letal.html",
+   "when": "27 déc.",
+   "why": "Au moins 40 jeunes sont morts et des centaines ont été secourus dans des écoles clandestines.",
+   "lieu": "Afrique du Sud",
+   "pays": "ZA",
+   "geo": [
+    -32.0,
+    27.0
+   ]
+  }
+ ],
+ "medias": [
+  "RTS",
+  "Le Temps",
+  "Heidi.news",
+  "Tribune de Genève",
+  "24 heures",
+  "Watson",
+  "France 24",
+  "Euronews",
+  "RTBF",
+  "Radio-Canada",
+  "Le Devoir",
+  "ONU Info",
+  "Vert",
+  "Futura",
+  "The Conversation",
+  "BBC",
+  "BBC Afrique",
+  "DW",
+  "Al Jazeera",
+  "Good News Network",
+  "El País",
+  "The Japan Times",
+  "AllAfrica"
+ ]
+}
