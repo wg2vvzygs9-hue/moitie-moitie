@@ -8,9 +8,12 @@ from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
 RTS='https://www.rts.ch/info/%s?format=rss/news'
 T='https://partner-feeds.publishing.tamedia.ch/rss/'
-SOURCES=[('RTS',RTS%s) for s in('','suisse','monde','economie','sciences-tech','sante','environnement')]+[
+SOURCES=[('RTS',RTS%s) for s in('','suisse','monde','economie','sciences-tech','sante','environnement',
+  *('regions/'+x for x in('fribourg','valais','vaud','geneve','neuchatel','jura','berne','autres-cantons')))]+[
 ('Le Temps','https://www.letemps.ch/articles.rss'),('Heidi.news','https://www.heidi.news/articles.rss'),
-('Tribune de Genève',T+'tdg/'),('24 heures',T+'24heures/'),('Watson','https://www.watson.ch/fr/api/1.0/rss/index.xml'),
+('Tribune de Genève',T+'tdg/'),('24 heures',T+'24heures/'),
+('Tribune de Genève',T+'tdg/geneve'),('24 heures',T+'24heures/vaud-regions'),('Berner Zeitung',T+'bernerzeitung/'),
+('Watson','https://www.watson.ch/fr/api/1.0/rss/index.xml'),
 ('France 24','https://www.france24.com/fr/rss'),('France 24','https://www.france24.com/fr/%C3%A9co-tech/rss'),
 ('Euronews','https://fr.euronews.com/rss?format=mrss&level=theme&name=news'),
 ('RTBF','https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml'),
@@ -26,6 +29,7 @@ SOURCES=[('RTS',RTS%s) for s in('','suisse','monde','economie','sciences-tech','
 ('The Japan Times','https://www.japantimes.co.jp/feed'),
 ('AllAfrica','https://fr.allafrica.com/tools/headlines/rdf/latest/headlines.rdf'),
 ('AllAfrica','https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf')]
+LENT=re.compile(r'/regions/|/tdg/geneve|/vaud-regions') # pages régionales : 4 jours au lieu de 36 h, l'actualité locale est plus lente
 SKIP=re.compile(r'/(escaparate|deportes|gente|television|estilo|sports?|football|tennis|people|horoscope|jeux|recettes?|gastronomie[^/]*|faits-divers|podcasts?|opinions?)/',re.I)
 SKIPT=re.compile(r'\b(horoscope|mots croisés|sudoku|NBA|Ligue 1|Premier League|bons plans|soldes)\b',re.I)
 def clean(s):return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',html.unescape(s or '')))).strip()
@@ -54,14 +58,16 @@ def read(src):
 def words(t):return {w for w in re.findall(r'\w{4,}',t.lower())}
 def main():
     h=float(sys.argv[1]) if len(sys.argv)>1 else 36
-    now=time.time();items=[];bad=[]
+    now=time.time();items=[];bad=[];lents=set()
     for n,u,o in ThreadPoolExecutor(12).map(read,SOURCES):
         if o is None:bad.append(f'{n} ({u})')
-        else:items+=o
+        else:
+            items+=o
+            if h>=24 and LENT.search(u):lents|={x[3] for x in o}
     total=len(items);kept=[];seen=set()
     for i in sorted(items,reverse=True):
         d,n,t,l,s=i
-        if d<now-h*3600 or d>now+3600 or l in seen or SKIP.search(l) or SKIPT.search(t):continue
+        if d<now-(max(h,96) if l in lents else h)*3600 or d>now+3600 or l in seen or SKIP.search(l) or SKIPT.search(t):continue
         seen.add(l);w=words(t)
         for k in kept:
             if len(w&k[1])>=3 and len(w&k[1])/max(1,min(len(w),len(k[1])))>=.6:k[2].add(n);break

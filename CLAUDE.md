@@ -8,7 +8,7 @@ Dépôt public : ne jamais y écrire d'information personnelle sur le propriéta
 2. Choisir environ 20 titres positifs et 20 négatifs, 28 par colonne au maximum, **en nombre égal dans chaque région** : Suisse, Europe (sans la Suisse), Proche-Orient, Afrique, Amériques, Asie et Océanie, Monde entier. L'app alterne une bonne et une mauvaise nouvelle à l'intérieur de chaque région. Les pays de chaque région sont dans `REGIONS` (`index.html`) ; c'est `pays` qui décide.
    - S'il manque un titre dans une région, chercher d'abord une vraie nouvelle à ajouter. S'il n'y en a pas de valable, retirer un titre de l'autre colonne. Ne jamais combler avec une nouvelle faible, ni changer le lieu pour équilibrer.
    - Écarter : faits divers, accidents isolés, people, résultats sportifs, publicités, opinions, marronniers.
-   - Un seul titre par sujet. Varier rubriques, pays et médias ; garder au moins 3 sujets suisses par colonne si possible.
+   - Un seul titre par sujet. Varier rubriques, pays et médias ; viser 4 ou 5 sujets suisses par colonne, au moins 3, si l'actualité le permet, et varier les cantons. La collecte lit les pages régionales de RTS, 24 heures et la Tribune de Genève, et la Berner Zeitung (en allemand : traduire le titre) ; le matin, ces pages romandes remontent à 4 jours : vérifier que le sujet reste actuel et n'est dans aucune des quatre éditions précédentes. `lieu` : la commune ou le canton plutôt que « Suisse » quand le sujet est local.
    - Ne pas reprendre un titre de l'édition précédente, sauf évolution réelle.
    - AllAfrica relaie aussi des agences d'État : prudence.
    - Positif = progrès concret, pas simple divertissement. En cas de doute, écarter.
