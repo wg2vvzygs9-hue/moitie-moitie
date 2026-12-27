@@ -317,21 +317,6 @@
    ]
   },
   {
-   "source": "Radio-Canada",
-   "title": "Au Liban, le Hezbollah bloque l’aéroport de Beyrouth après une trêve à Noël",
-   "tone": "neg",
-   "topic": "Monde",
-   "url": "https://ici.radio-canada.ca/article/info/2309632/liban-hezbollah-bloque-aeroport-beyrouth-treve-noel",
-   "when": "26 déc.",
-   "why": "Ses partisans entravent les principales artères de la capitale depuis début décembre.",
-   "lieu": "Beyrouth",
-   "pays": "LB",
-   "geo": [
-    33.8,
-    35.5
-   ]
-  },
-  {
    "source": "BBC Afrique",
    "title": "La grotte où serait né Jésus fait l'objet d'une rénovation pour la première fois en 600 ans",
    "tone": "pos",
@@ -392,21 +377,6 @@
    ]
   },
   {
-   "source": "The Japan Times (titre traduit)",
-   "title": "Japon : les compagnies d’électricité et de gaz vont baisser leurs tarifs en janvier",
-   "tone": "pos",
-   "topic": "Économie",
-   "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-power-gas-rates-down-january/",
-   "when": "27 déc.",
-   "why": "La facture mensuelle d’électricité d’un ménage type devrait reculer de 713 à 910 yens, celle de gaz de 179 à 236 yens.",
-   "lieu": "Japon",
-   "pays": "JP",
-   "geo": [
-    35.7,
-    139.7
-   ]
-  },
-  {
    "source": "RTS",
    "title": "L'armée américaine se déploie en Floride, avant une éventuelle opération à Cuba",
    "tone": "neg",
@@ -419,21 +389,6 @@
    "geo": [
     27.8,
     -82.5
-   ]
-  },
-  {
-   "source": "The Japan Times (titre traduit)",
-   "title": "Les constructeurs japonais vont lancer des systèmes de conduite assistés par IA",
-   "tone": "pos",
-   "topic": "Technologie",
-   "url": "https://www.japantimes.co.jp/business/2026/12/27/companies/japan-carmakers-ai-driving-systems/",
-   "when": "27 déc.",
-   "why": "Ils permettront de lâcher le volant même sur des routes ordinaires, le conducteur restant responsable du véhicule.",
-   "lieu": "Japon",
-   "pays": "JP",
-   "geo": [
-    35.7,
-    139.7
    ]
   },
   {
@@ -523,21 +478,6 @@
    ]
   },
   {
-   "source": "El País (titre traduit)",
-   "title": "L’Arabie saoudite subit sa plus forte secousse économique en cinq ans, entre Ormuz et les attaques houthies",
-   "tone": "neg",
-   "topic": "Économie",
-   "url": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
-   "when": "26 déc.",
-   "why": "L’économie reculera nettement cette année et des projets démesurés du régime sont réduits, reportés ou abandonnés.",
-   "lieu": "Arabie saoudite",
-   "pays": "SA",
-   "geo": [
-    24.7,
-    46.7
-   ]
-  },
-  {
    "source": "Radio-Canada",
    "title": "Primes pour véhicules électriques : 460 M$ remis depuis le retour du programme",
    "tone": "pos",
@@ -596,6 +536,242 @@
     -32.0,
     27.0
    ]
+  },
+  {
+   "source": "RTS",
+   "title": "Dès le 1er janvier, les pharmacies pourront facturer certaines prestations à la LAMal",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.rts.ch/info/suisse/2026/article/pharmacies-certaines-prestations-remboursees-par-la-lamal-29459389.html",
+   "when": "27 déc.",
+   "why": "Elles deviennent ainsi un nouveau maillon des soins de premier recours.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Huit inventions et avancées suisses marquantes en 2026",
+   "tone": "pos",
+   "topic": "Technologie",
+   "url": "https://www.rts.ch/info/sciences-tech/2026/article/inventions-suisses-8-avancees-scientifiques-majeures-en-2026-29456594.html",
+   "when": "27 déc.",
+   "why": "Parmi elles : des robots miniatures qui dissolvent les caillots et des billes issues de déchets alimentaires qui captent le carbone de l’air.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "RTBF",
+   "title": "Paris : le grand magasin BHV ferme définitivement ses portes après 170 ans d'existence",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.rtbf.be/article/paris-le-grand-magasin-bhv-ferme-definitivement-ses-portes-apres-170-ans-d-existence-11834675",
+   "when": "27 déc.",
+   "why": "En difficulté depuis plusieurs années, le BHV a notamment été fragilisé par des tensions avec ses fournisseurs.",
+   "lieu": "Paris",
+   "pays": "FR",
+   "geo": [
+    48.86,
+    2.35
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Un tsunami de cocaïne submerge l'Europe et fait baisser les prix",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.rts.ch/info/monde/2026/article/trafic-de-cocaine-l-europe-submergee-par-une-offre-record-29454637.html",
+   "when": "27 déc.",
+   "why": "Les spécialistes s’inquiètent de cet afflux, que les trafiquants acheminent par des méthodes toujours plus inventives.",
+   "lieu": "Europe",
+   "pays": "EU",
+   "geo": [
+    48.5,
+    -4.0
+   ]
+  },
+  {
+   "source": "RTBF",
+   "title": "Nouvelle intrusion de drones dans l'espace européen: trois drones détectés en Moldavie une partie de l'espace aérien brièvement fermé",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.rtbf.be/article/nouvelle-intrusion-de-drones-dans-l-espace-europeen-trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme-11835066",
+   "when": "27 déc.",
+   "why": "L’espace aérien du nord du pays a été fermé quinze minutes dimanche matin.",
+   "lieu": "Moldavie",
+   "pays": "MD",
+   "geo": [
+    48.0,
+    28.0
+   ]
+  },
+  {
+   "source": "France 24",
+   "title": "À Mossoul, Français et Irakiens s'entraident pour faire revivre le patrimoine",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-%C3%A0-mossoul-fran%C3%A7ais-et-irakiens-s-entraident-pour-faire-revivre-le-patrimoine",
+   "when": "27 déc.",
+   "why": "Près de douze ans après son saccage par Daesh, le musée s’apprête à rouvrir, notamment grâce au travail de restaurateurs français.",
+   "lieu": "Mossoul",
+   "pays": "IQ",
+   "geo": [
+    36.3,
+    43.1
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Le Liban dénonce une « escalade » après une série de frappes israéliennes",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://ici.radio-canada.ca/article/info/2309651/hezbollah-mort-chef-militaire-frappe-israel",
+   "when": "27 déc.",
+   "why": "L’armée israélienne avait annoncé samedi soir avoir visé Bilal Abou Issa, chef militaire du Hezbollah.",
+   "lieu": "Beyrouth",
+   "pays": "LB",
+   "geo": [
+    33.85,
+    35.5
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Tunisie: Sfax - L'ancienne décharge d'El Gonna bientôt transformée en parc familial ?",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://fr.allafrica.com/stories/202612260158.html",
+   "when": "26 déc.",
+   "why": "Fermé depuis près de cinq ans, le site au cœur des revendications environnementales des habitants fait l’objet d’un projet de réhabilitation.",
+   "lieu": "Agareb",
+   "pays": "TN",
+   "geo": [
+    34.74,
+    10.5
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Congo-Brazzaville: Exemption de visas d'entrée au pays - La loi attend les textes d'application après son adoption au Parlement",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://fr.allafrica.com/stories/202612260064.html",
+   "when": "26 déc.",
+   "why": "L’obligation de visa d’entrée est supprimée pour les ressortissants des pays africains à compter du 1er janvier 2027.",
+   "lieu": "Congo-Brazzaville",
+   "pays": "CG",
+   "geo": [
+    -4.27,
+    15.27
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Comment la science identifie les victimes de la dictature argentine",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://www.rts.ch/info/monde/2026/article/argentine-la-genetique-pour-identifier-les-disparus-de-la-dictature-29455880.html",
+   "when": "27 déc.",
+   "why": "Une équipe d’anthropologie médico-légale fouille la terre à la recherche de restes, pour mettre fin à 50 ans de deuil impossible.",
+   "lieu": "Argentine",
+   "pays": "AR",
+   "geo": [
+    -34.6,
+    -58.4
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "Maladie de Céline Dion : un traitement CAR-T unique a rendu leur mobilité à deux patients, selon la Mayo Clinic",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.futura-sciences.com/sante/actualites/medicaments-maladie-celine-dion-traitement-car-t-unique-rendu-leur-mobilite-deux-patients-selon-mayo-clinic-k8p9-140450/",
+   "when": "27 déc.",
+   "why": "Après des années de crampes, de chutes et d’immobilité, une patiente a pu marcher sept minutes sur un tapis de course.",
+   "lieu": "États-Unis",
+   "pays": "US",
+   "geo": [
+    44.02,
+    -92.47
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Cambodge : le défi de vacciner les filles du Tonlé Sap, à deux heures et demie de barque dans les villages flottants",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://elpais.com/planeta-futuro/2026-12-26/el-reto-de-vacunar-a-las-ninas-del-tonle-sap-dos-horas-y-media-en-barca-por-las-aldeas-flotantes.html",
+   "when": "26 déc.",
+   "why": "Le pays a beaucoup progressé dans la vaccination contre le papillomavirus ; il s’agit maintenant d’atteindre les villages les plus reculés.",
+   "lieu": "Tonlé Sap",
+   "pays": "KH",
+   "geo": [
+    12.9,
+    104.1
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Himalaya : neige et pluie records font craindre avalanches et glissements de terrain",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+   "when": "27 déc.",
+   "why": "Au moins 12 personnes sont mortes dans la région en 48 heures ; des experts font le lien avec El Niño.",
+   "lieu": "Himalaya",
+   "pays": "IN",
+   "geo": [
+    34.1,
+    74.8
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "La chaîne Al Jazeera interdite au Pakistan",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+   "when": "26 déc.",
+   "why": "Selon la chaîne, cette décision, liée en partie à sa couverture d’une attaque armée, porte atteinte à la liberté de la presse.",
+   "lieu": "Pakistan",
+   "pays": "PK",
+   "geo": [
+    33.7,
+    73.05
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Bangladesh : la tension monte dans une ville frontalière avant le retour prévu de Sheikh Hasina",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+   "when": "26 déc.",
+   "why": "Des militants de la Ligue Awami dressent des barricades et la police renforce la sécurité.",
+   "lieu": "Bangladesh",
+   "pays": "BD",
+   "geo": [
+    23.8,
+    90.4
+   ]
+  },
+  {
+   "source": "BBC Afrique",
+   "title": "Une étude révèle l'existence d'un groupe anonyme qui enseigne à des personnes comment créer des nus de vraies femmes par une IA",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.bbc.com/afrique/articles/cqm2j7kyl0lko",
+   "when": "27 déc.",
+   "why": "Selon l’Université de Floride, un petit groupe diffuse des tutoriels pour créer ces images truquées sans le consentement des femmes visées.",
+   "lieu": "Monde entier",
+   "pays": "*"
   }
  ],
  "medias": [

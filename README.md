@@ -1,6 +1,6 @@
 # Moitié-moitié
 
-L'actualité à parts égales : autant de bonnes que de mauvaises nouvelles, sans faits divers, triées de la plus proche à la plus lointaine.
+L'actualité à parts égales : autant de bonnes que de mauvaises nouvelles, sans faits divers, à égalité dans chaque région du monde.
 
 App : https://wg2vvzygs9-hue.github.io/moitie-moitie/
 

@@ -36,6 +36,7 @@ nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .row>.pos{padding-left:max(20px,calc(50vw - 600px))}.row>.neg{padding-right:max(20px,calc(50vw - 600px))}
 .row+.row article{border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
 .heads h2{font-size:24px}
+.reg{font-size:clamp(24px,3vw,32px);font-weight:800;padding:30px max(20px,calc(50vw - 600px)) 14px}
 article h3{font-size:clamp(20px,2.4vw,26px);font-weight:700}
 article a{color:inherit;text-decoration:none}article a:hover{text-decoration:underline;text-underline-offset:4px}
 article p{margin:8px 0 0;max-width:60ch}article small{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
@@ -53,7 +54,7 @@ footer p{margin:0 0 8px;max-width:68ch}
 <nav id="topics" aria-label="Rubriques à afficher"></nav>
 <div id="hint" hidden><span>Pour l’installer sur iPhone : touchez Partager, puis « Sur l’écran d’accueil ».</span><button type="button" id="hintx">Compris</button></div>
 <main><div class="row heads" id="heads"><div class="pos"><h2>Ce qui va mieux</h2></div><div class="neg"><h2>Ce qui va mal</h2></div></div><div id="list"></div><div id="msg" role="status">Chargement de l’édition…</div><figure id="cit" hidden><blockquote></blockquote><figcaption></figcaption></figure></main>
-<footer><p id="end"></p><p id="med"></p><p>Aucun fait divers, people ni sport-spectacle. Le classement positif ou négatif est fait par Claude&nbsp;: il reste une appréciation. Le titre ouvre l’article d’origine.</p><p>Les titres vont du plus proche au plus lointain. En mode automatique, la page déduit votre pays du fuseau horaire de votre appareil ; rien n’est transmis. Les sujets mondiaux se placent entre les nouvelles proches et lointaines.</p></footer>
+<footer><p id="end"></p><p id="med"></p><p>Aucun fait divers, people ni sport-spectacle. Le classement positif ou négatif est fait par Claude&nbsp;: il reste une appréciation. Le titre ouvre l’article d’origine.</p><p>Les titres sont regroupés par région : votre pays, votre continent, puis le reste du monde. Dans chaque région, une bonne nouvelle alterne avec une mauvaise. En mode automatique, la page déduit votre pays du fuseau horaire de votre appareil ; rien n’est transmis.</p></footer>
 <script type="module">
 const $=i=>document.getElementById(i);
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
@@ -76,14 +77,21 @@ function dist(n){
   const R=Math.PI/180,h=Math.sin((g[0]-a)*R/2)**2+Math.cos(a*R)*Math.cos(g[0]*R)*Math.sin((g[1]-o)*R/2)**2;
   const km=12742*Math.asin(Math.min(1,Math.sqrt(h)));
   return n.pays===cc?km/1e5:km+1} // son propre pays passe toujours en premier
-// Zones, de la plus proche à la plus lointaine : pays du lecteur, voisins, région élargie, monde entier, lointain, très lointain
-const zone=km=>km<1?0:km<1500?1:km<4000?2:km===Infinity?3:km<8000?4:5;
+// Régions du monde par code de pays ; un code absent de ces listes est en Asie ou en Océanie. verifier.py lit aussi cette ligne.
+const REGIONS={"Europe":"EU AD AL AM AT AX AZ BA BE BG BY CH CY CZ DE DK EE ES FI FO FR GB GE GG GI GR HR HU IE IM IS IT JE LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS RU SE SI SK SM UA VA XK","Proche-Orient":"AE BH EG IL IQ IR JO KW LB OM PS QA SA SY TR YE","Afrique":"AO BF BI BJ BW CD CF CG CI CM CV DJ DZ EH ER ET GA GH GM GN GQ GW KE KM LR LS LY MA MG ML MR MU MW MZ NA NE NG RE RW SC SD SL SN SO SS ST SZ TD TG TN TZ UG YT ZA ZM ZW","Amériques":"AG AI AR AW BB BL BM BO BQ BR BS BZ CA CL CO CR CU CW DM DO EC FK GD GF GL GP GT GY HN HT JM KN KY LC MF MQ MS MX NI PA PE PM PR PY SR SV SX TC TT US UY VC VE VG VI"};
+const CENTRES={"Europe":[50,12],"Proche-Orient":[30,42],"Afrique":[3,20],"Amériques":[15,-85],"Asie et Océanie":[25,110]},MONDE='Monde entier';
+const region=cc=>!cc||cc==='*'?MONDE:Object.keys(REGIONS).find(r=>REGIONS[r].split(' ').includes(cc))||'Asie et Océanie';
 const MOIS=['jan','fev','mar','avr','mai','juin','juil','aou','sep','oct','nov','dec'];
 function jour(n){ // « 25 déc. » → date ; l'année vient de l'édition affichée
   const m=/^(\d{1,2})(?:er)?\s+(\S+)/.exec(String(n.when||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()),i=m?MOIS.findIndex(x=>m[2].startsWith(x)):-1;
   if(i<0)return 0;const [y,mo]=cur.split('-').map(Number);return Date.UTC(i+1>mo?y-1:y,i,+m[1])}
-// Par zone, puis du plus proche au plus lointain, puis du plus récent au plus ancien
-const near=l=>l.map(n=>{const d=dist(n);return{n,d,z:zone(d),j:jour(n)}}).sort((a,b)=>a.z-b.z||(a.d===b.d?0:a.d-b.d)||b.j-a.j).map(x=>x.n);
+// Dans une région : du plus proche au plus lointain, puis du plus récent au plus ancien
+const near=l=>l.map(n=>({n,d:dist(n),j:jour(n)})).sort((a,b)=>(a.d===b.d?0:a.d-b.d)||b.j-a.j).map(x=>x.n);
+// Le pays du lecteur, puis sa région, puis les autres de la plus proche à la plus lointaine, le monde entier à la fin
+function regions(l){
+  const [,cc]=loc==='auto'?autoPlace():byName(loc),home=region(cc),pays=new Intl.DisplayNames(['fr'],{type:'region'}).of(cc);
+  const far=r=>r===home?0:dist({geo:CENTRES[r]}),noms=[pays,...Object.keys(CENTRES).sort((a,b)=>far(a)-far(b)),MONDE];
+  return noms.map(r=>[r,l.filter(n=>(n.pays===cc?pays:region(n.pays))===r)])}
 $('loc').append(new Option('Automatique ('+autoPlace()[0]+')','auto'),...PLACES.map(p=>new Option(p[0],p[0])));$('loc').value=loc;
 $('loc').onchange=()=>{loc=$('loc').value;save('mm-loc',loc);draw()};
 function card(n){
@@ -107,9 +115,14 @@ function list(all){
   const v=near(all.filter(n=>!off.has(n.topic))),p=v.filter(n=>n.tone==='pos'),g=v.filter(n=>n.tone==='neg');
   const pl=(n,m)=>`${n} ${m}${n>1?'s':''}`;
   const [hp,hg]=$('heads').children;hp.hidden=tone==='neg';hg.hidden=tone==='pos';$('heads').classList.toggle('solo',!!tone);
-  const only=tone==='pos'?p:g,k=tone?only.length:Math.min(p.length,g.length),rows=[];
-  if(tone)for(const n of only){const r=el('div','row solo');r.append(card(n));rows.push(r)}
-  else for(let i=0;i<k;i++){const r=el('div','row');r.append(card(p[i]),card(g[i]));rows.push(r)}
+  const k=tone?(tone==='pos'?p:g).length:Math.min(p.length,g.length),rows=[],left=[];
+  const add=(titre,l)=>{ // une bonne, une mauvaise ; ce qui dépasse attend la fin
+    const a=l.filter(n=>n.tone==='pos'),b=l.filter(n=>n.tone==='neg'),m=Math.min(a.length,b.length),c=tone==='pos'?a:b;
+    if(tone?c.length:m)rows.push(el('h2','reg',titre));
+    if(tone)for(const n of c){const r=el('div','row solo');r.append(card(n));rows.push(r)}
+    else{for(let i=0;i<m;i++){const r=el('div','row');r.append(card(a[i]),card(b[i]));rows.push(r)}left.push(...a.slice(m),...b.slice(m))}};
+  for(const [r,l] of regions(v))add(r,l);
+  if(!tone)add('Autres titres',near(left.splice(0)));
   $('list').replaceChildren(...rows);
   $('msg').hidden=k>0;$('msg').textContent=k?'':tone?'Aucun titre avec ces rubriques. Réactivez-en une.':'Pas assez de titres pour garder l’équilibre avec ces rubriques. Réactivez-en une.';
   const rest=tone?0:v.length-2*k,kind=tone==='pos'?'bonne':'mauvaise';

@@ -3,7 +3,9 @@
 import json,re,sys
 from pathlib import Path
 TOPICS={'Politique','Monde','Économie','Climat','Santé','Science','Technologie','Société','Culture'}
-R=Path(__file__).resolve().parent/'editions';err=[];days=[]
+B=Path(__file__).resolve().parent;R=B/'editions';err=[];days=[]
+REG=json.loads(re.search(r'const REGIONS=(\{.*?\});',(B/'index.html').read_text())[1])
+def region(c):return 'Suisse' if c=='CH' else 'Monde entier' if c in('','*') else next((r for r,l in REG.items() if c in l.split()),'Asie et Océanie')
 for f in sorted(R.glob('????-??-??.json'),reverse=True):
     try:d=json.loads(f.read_text())
     except ValueError as e:err.append(f'{f.name}: JSON invalide, {e}');continue
@@ -23,6 +25,11 @@ for f in sorted(R.glob('????-??-??.json'),reverse=True):
         if g is None:
             if i.get('pays')!='*':E(f'{t}: geo manquant (réservé aux sujets mondiaux, pays "*")')
         elif not(isinstance(g,list) and len(g)==2 and all(type(x) in(int,float) for x in g) and abs(g[0])<=90 and abs(g[1])<=180):E(f'{t}: geo invalide')
+    if f.stem>='2026-12-27': # égalité dans chaque région depuis cette édition
+        n={}
+        for i in items:n.setdefault(region(i.get('pays')),[]).append(i.get('tone'))
+        for r,l in n.items():
+            if l.count('pos')!=l.count('neg'):E(f'{r} : {l.count("pos")} pos, {l.count("neg")} neg, il en faut autant')
     days.append(f.stem)
 if err:sys.exit('\n'.join(err))
 (R/'index.json').write_text(json.dumps(days)+'\n');print(f'{len(days)} édition(s) valides, la plus récente : {days[0] if days else "aucune"}')
