@@ -12,6 +12,7 @@ Dépôt public : ne jamais y écrire d'information personnelle sur le propriéta
    - Ne pas reprendre un titre de l'édition précédente, sauf évolution réelle.
    - AllAfrica relaie aussi des agences d'État : prudence.
    - Positif = progrès concret, pas simple divertissement. En cas de doute, écarter.
+   - Une bonne nouvelle montre un résultat ou une aide réelle, pas seulement une réaction à un problème qui s'aggrave. Contre-exemple : « Les sanctions pour les vols de vélos seront alourdies », alors que les vols explosent et que l'effet est inconnu. Un musée saccagé qui rouvre ou un nouveau traitement qui marche conviennent.
 3. Écrire `editions/AAAA-MM-JJ.json` (date de Suisse) sur le modèle de la précédente.
    - `title` : titre d'origine ; s'il est étranger, le traduire et ajouter ` (titre traduit)` à `source`.
    - `why` : une phrase tirée du résumé du flux, sans rien inventer.
