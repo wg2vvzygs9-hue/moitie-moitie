@@ -15,7 +15,7 @@ Dépôt public : ne jamais y écrire d'information personnelle sur le propriéta
    - `title` : titre d'origine ; s'il est étranger, le traduire et ajouter ` (titre traduit)` à `source`.
    - `why` : une phrase tirée du résumé du flux, sans rien inventer.
    - `url` : copiée telle quelle du flux.
-   - `when` : jour de publication, sous la forme « 25 déc. » (janv. févr. mars avril mai juin juil. août sept. oct. nov. déc.). L'app trie par zone géographique, puis du plus récent au plus ancien.
+   - `when` : jour de publication, sous la forme « 25 déc. » (janv. févr. mars avril mai juin juil. août sept. oct. nov. déc.). L'app trie du plus proche au plus lointain, puis, à distance égale, du plus récent au plus ancien.
    - `lieu`, `pays` (code ISO à deux lettres), `geo` [lat, lon] : lieu de l'événement. Sujet mondial : `lieu` "Monde entier", `pays` "*", pas de `geo`.
    - `topic` : une seule de ces rubriques, celle du sujet principal :
      - Politique : gouvernements, élections, lois, institutions, de n'importe quel pays.
