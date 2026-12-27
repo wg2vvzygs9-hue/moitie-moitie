@@ -13,6 +13,8 @@ SOURCES=[('RTS',RTS%s) for s in('','suisse','monde','economie','sciences-tech','
 ('Le Temps','https://www.letemps.ch/articles.rss'),('Heidi.news','https://www.heidi.news/articles.rss'),
 ('Tribune de Genève',T+'tdg/'),('24 heures',T+'24heures/'),
 ('Tribune de Genève',T+'tdg/geneve'),('24 heures',T+'24heures/vaud-regions'),('Berner Zeitung',T+'bernerzeitung/'),
+('RSI','https://www.rsi.ch/info/ticino-grigioni-e-insubria/?f=rss'),('Südostschweiz','https://www.suedostschweiz.ch/feed/graubuenden'),
+('laRegione','https://media.laregione.ch/files/domains/laregione.ch/rss/rss_ticino.xml'),('Tio','https://media.tio.ch/files/domains/tio.ch/rss/rss_ticino.xml'),
 ('Watson','https://www.watson.ch/fr/api/1.0/rss/index.xml'),
 ('France 24','https://www.france24.com/fr/rss'),('France 24','https://www.france24.com/fr/%C3%A9co-tech/rss'),
 ('Euronews','https://fr.euronews.com/rss?format=mrss&level=theme&name=news'),
@@ -29,7 +31,7 @@ SOURCES=[('RTS',RTS%s) for s in('','suisse','monde','economie','sciences-tech','
 ('The Japan Times','https://www.japantimes.co.jp/feed'),
 ('AllAfrica','https://fr.allafrica.com/tools/headlines/rdf/latest/headlines.rdf'),
 ('AllAfrica','https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf')]
-LENT=re.compile(r'/regions/|/tdg/geneve|/vaud-regions') # pages régionales : 4 jours au lieu de 36 h, l'actualité locale est plus lente
+LENT=re.compile(r'/regions/|/tdg/geneve|/vaud-regions|/ticino-grigioni|/feed/graubuenden') # pages régionales : 4 jours au lieu de 36 h, l'actualité locale est plus lente
 SKIP=re.compile(r'/(escaparate|deportes|gente|television|estilo|sports?|football|tennis|people|horoscope|jeux|recettes?|gastronomie[^/]*|faits-divers|podcasts?|opinions?)/',re.I)
 SKIPT=re.compile(r'\b(horoscope|mots croisés|sudoku|NBA|Ligue 1|Premier League|bons plans|soldes)\b',re.I)
 def clean(s):return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',html.unescape(s or '')))).strip()
