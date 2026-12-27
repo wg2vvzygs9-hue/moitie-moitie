@@ -28,6 +28,12 @@ Dépôt public : ne jamais y écrire d'information personnelle sur le propriéta
 4. `python3 verifier.py` doit réussir ; il met à jour `editions/index.json`.
 5. Commit et push sur `main`.
 
+## Second passage de l'après-midi
+Vers 15 h, le même fichier `editions/AAAA-MM-JJ.json` est mis à jour ; pas de second fichier pour la journée.
+- `python3 -I collecte.py 12`, puis remplacer les titres dépassés ou les moins importants par ce qui est vraiment nouveau depuis le matin. Garder les autres tels quels.
+- Si un sujet déjà présent a évolué, remplacer son titre au lieu d'en ajouter un second.
+- Mêmes règles que le matin : nombre égal, 20 par colonne au maximum, sujets suisses, `verifier.py`. Rien de neuf : ne rien changer.
+
 ## Citations
 `citations.json` : une citation par jour, choisie par l'app selon la date de l'édition. La mise à jour quotidienne n'y touche pas. N'y ajouter que des phrases retrouvées mot à mot dans l'œuvre, le discours ou une source datée et référencée (pas les rubriques « attribué » ou « mal attribué »), jamais de mémoire. Pour une traduction, `vo` garde la phrase source vérifiée.
 Équilibre voulu : sciences, droits humains, paix, arts et spiritualités du monde entier, hommes et femmes ; les classiques français restent minoritaires.
