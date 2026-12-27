@@ -13,6 +13,8 @@ SOURCES=[('RTS',RTS%s) for s in('','suisse','monde','economie','sciences-tech','
 ('Le Temps','https://www.letemps.ch/articles.rss'),('Heidi.news','https://www.heidi.news/articles.rss'),
 ('Tribune de Genève',T+'tdg/'),('24 heures',T+'24heures/'),
 ('Tribune de Genève',T+'tdg/geneve'),('24 heures',T+'24heures/vaud-regions'),('Berner Zeitung',T+'bernerzeitung/'),
+('Tribune de Genève',T+'tdg/suisse'),('24 heures',T+'24heures/suisse'),('Le Temps','https://www.letemps.ch/suisse.rss'),
+('RSI','https://www.rsi.ch/info/svizzera/?f=rss'),('Blick','https://www.blick.ch/fr/suisse/rss.xml'),
 ('RSI','https://www.rsi.ch/info/ticino-grigioni-e-insubria/?f=rss'),('Südostschweiz','https://www.suedostschweiz.ch/feed/graubuenden'),
 ('laRegione','https://media.laregione.ch/files/domains/laregione.ch/rss/rss_ticino.xml'),('Tio','https://media.tio.ch/files/domains/tio.ch/rss/rss_ticino.xml'),
 ('Watson','https://www.watson.ch/fr/api/1.0/rss/index.xml'),

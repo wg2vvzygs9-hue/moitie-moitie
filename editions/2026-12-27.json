@@ -832,6 +832,126 @@
     46.6,
     6.55
    ]
+  },
+  {
+   "source": "Blick",
+   "title": "Dix ans après son ouverture, le Gothard rapproche Uri du Tessin",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.blick.ch/fr/suisse/tunnel-du-gothard-uri-tire-un-bilan-positif-apres-dix-ans/xrcpb34",
+   "when": "27 déc.",
+   "why": "Uri juge le bilan globalement positif : la desserte s’est améliorée, même si le boom économique espéré n’a pas eu lieu.",
+   "lieu": "Gothard",
+   "pays": "CH",
+   "geo": [
+    46.6,
+    8.6
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "2026, l’année où Infomaniak est entré dans une nouvelle dimension",
+   "tone": "pos",
+   "topic": "Technologie",
+   "url": "https://www.letemps.ch/economie/2026-l-annee-ou-infomaniak-est-entre-dans-une-nouvelle-dimension",
+   "when": "27 déc.",
+   "why": "L’entreprise genevoise est passée sous le contrôle d’une fondation, est entrée en bourse et investit dans un centre de données à Bulle.",
+   "lieu": "Genève",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    6.15
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Les sanctions pour les vols de vélos seront bientôt alourdies",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://www.rts.ch/info/suisse/2026/article/vol-de-velo-en-suisse-le-parlement-alourdit-les-sanctions-29459795.html",
+   "when": "27 déc.",
+   "why": "Face à l’explosion des vols, le Parlement a décidé d’aligner la punition sur celle d’autres délits.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Une église ouverte contre la solitude à Noël",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.rsi.ch/s/4324678",
+   "when": "26 déc.",
+   "why": "À deux pas du Palais fédéral, le projet « Ganz Ohr » offre écoute et accueil aux personnes seules pendant les fêtes.",
+   "lieu": "Berne",
+   "pays": "CH",
+   "geo": [
+    46.95,
+    7.44
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Les sections romandes du PLR se fâchent avec la direction suisse au sujet des accords avec l'UE",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.rts.ch/info/suisse/2026/article/accords-suisse-ue-fronde-des-sections-romandes-du-plr-29459876.html",
+   "when": "27 déc.",
+   "why": "Elles reprochent à la direction de ne pas respecter la volonté de la base sur la double majorité du peuple et des cantons.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "L'accord Mercosur sème la zizanie chez les agriculteurs suisses",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.blick.ch/fr/suisse/mercosur-la-colere-gronde-chez-les-paysans-suisses/b24xxfm",
+   "when": "26 déc.",
+   "why": "Malgré une enveloppe de 517 millions de francs, certains paysans redoutent une pression supplémentaire sur les prix.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Cyberattaque contre deux pharmacies en ligne suisses",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.rsi.ch/s/4344172",
+   "when": "25 déc.",
+   "why": "Des données personnelles de clients et des détails de commandes ont été dérobés.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "\"Adieu, Grüezi\": le SonntagsBlick est paru pour la dernière fois ce dimanche",
+   "tone": "neg",
+   "topic": "Culture",
+   "url": "https://www.rts.ch/info/regions/autres-cantons/2026/article/sonntagsblick-fin-de-parution-apres-57-ans-d-existence-29459740.html",
+   "when": "27 déc.",
+   "why": "L’hebdomadaire s’arrête après 57 ans ; Ringier lancera le 9 janvier un titre paraissant le samedi, sans suppression de postes.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
   }
  ],
  "medias": [
@@ -840,6 +960,7 @@
   "Heidi.news",
   "Tribune de Genève",
   "24 heures",
+  "Blick",
   "Berner Zeitung",
   "Südostschweiz",
   "RSI",
