@@ -772,6 +772,66 @@
    "why": "Selon l’Université de Floride, un petit groupe diffuse des tutoriels pour créer ces images truquées sans le consentement des femmes visées.",
    "lieu": "Monde entier",
    "pays": "*"
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Un « téléphone ami » pour les jeunes parents",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.rsi.ch/s/4340134",
+   "when": "24 déc.",
+   "why": "Dès le 4 janvier, ce service gratuit offrira une écoute anonyme, d’abord en allemand, avec l’objectif de l’étendre au Tessin.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Route des Balkans : de l’aide du val Bregaglia jusqu’à Trieste",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.rsi.ch/s/4337536",
+   "when": "23 déc.",
+   "why": "Le groupe « Fornelli resistenti », né dans la vallée, soutient une association qui apporte nourriture et soins aux migrants, même à Noël.",
+   "lieu": "Val Bregaglia",
+   "pays": "CH",
+   "geo": [
+    46.34,
+    9.6
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "C’est Noël, mais on dirait le printemps : 22 degrés à Biasca et Cevio",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.rsi.ch/s/4343632",
+   "when": "25 déc.",
+   "why": "Le foehn a porté les températures à des niveaux jamais enregistrés jusqu’ici à cette période.",
+   "lieu": "Tessin",
+   "pays": "CH",
+   "geo": [
+    46.36,
+    8.97
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Comment le canton de Vaud va continuer à fonctionner sans budget pour 2027",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.rts.ch/info/regions/vaud/2026/article/canton-de-vaud-comment-l-etat-fonctionnera-sans-budget-2027-29457712.html",
+   "when": "23 déc.",
+   "why": "Après le rejet du budget, le canton garde les montants de cette année et devra donner son aval à chaque dépense supplémentaire.",
+   "lieu": "Vaud",
+   "pays": "CH",
+   "geo": [
+    46.6,
+    6.55
+   ]
   }
  ],
  "medias": [
@@ -780,6 +840,11 @@
   "Heidi.news",
   "Tribune de Genève",
   "24 heures",
+  "Berner Zeitung",
+  "Südostschweiz",
+  "RSI",
+  "laRegione",
+  "Tio",
   "Watson",
   "France 24",
   "Euronews",
