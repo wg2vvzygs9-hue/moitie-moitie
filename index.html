@@ -21,8 +21,10 @@ header,nav,footer{padding:20px max(20px,calc(50vw - 600px))}
 header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
 h1{font-size:clamp(34px,6vw,52px);font-weight:800}
 header p{margin:4px 0 0}
-select,nav button{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;border-radius:22px;border:2px solid var(--ink);background:none;color:var(--ink);padding:0 16px;cursor:pointer}
-select{background:var(--bg)}
+select,nav button,#maj{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;border-radius:22px;border:2px solid var(--ink);background:none;color:var(--ink);padding:0 16px;cursor:pointer}
+select{background:var(--bg)}#maj:disabled{opacity:.6}
+#pull{position:fixed;z-index:9;left:50%;top:calc(env(safe-area-inset-top) + 8px);transform:translate(-50%,-200%);padding:10px 18px;border-radius:22px;background:var(--ink);color:var(--bg);font-weight:600;max-width:calc(100vw - 40px);width:max-content;text-align:center;opacity:0;pointer-events:none}#pull.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:no-preference){#pull{transition:transform .2s,opacity .2s}}
 nav{display:flex;flex-wrap:wrap;gap:8px;padding-top:0}
 nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 #tone{padding-bottom:10px}#tone [data-t=pos][aria-pressed=true]{background:var(--pos);color:var(--posink);border-color:var(--pos)}#tone [data-t=neg][aria-pressed=true]{background:var(--neg);color:var(--negink);border-color:var(--neg)}
@@ -45,7 +47,8 @@ header{padding-top:max(20px,env(safe-area-inset-top))}footer{padding-bottom:max(
 footer p{margin:0 0 8px;max-width:68ch}
 @media(max-width:619px){nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav button{flex:none}header{gap:10px 16px;padding-bottom:14px}.heads{position:static}.row:not(.heads){grid-template-columns:1fr}.row:not(.heads)>*{padding:20px}.heads h2{font-size:19px}.heads>*{padding:14px 20px}.row+.row article{border:0}}
 </style></head><body>
-<header><div><h1>Moitié-moitié</h1><p id="sub">L’actualité à parts égales</p></div><label>Édition <select id="day" disabled><option>…</option></select></label><label>Près de <select id="loc"></select></label></header>
+<header><div><h1>Moitié-moitié</h1><p id="sub">L’actualité à parts égales</p></div><label>Édition <select id="day" disabled><option>…</option></select></label><label>Près de <select id="loc"></select></label><button type="button" id="maj">Actualiser</button></header>
+<div id="pull" role="status"></div>
 <nav id="tone" aria-label="Nouvelles à afficher"><button type="button" data-t="" aria-pressed="true">Les deux</button><button type="button" data-t="pos" aria-pressed="false">Bonnes</button><button type="button" data-t="neg" aria-pressed="false">Mauvaises</button></nav>
 <nav id="topics" aria-label="Rubriques à afficher"></nav>
 <div id="hint" hidden><span>Pour l’installer sur iPhone : touchez Partager, puis « Sur l’écran d’accueil ».</span><button type="button" id="hintx">Compris</button></div>
@@ -133,7 +136,29 @@ async function refresh(){
     const rows=got.filter(x=>x.status==='fulfilled').map(x=>x.value);
     if(rows.length||!days.length)show(rows);else bad();
   }catch(e){console.warn(e);bad()}finally{busy=false}}
-refresh();
+// Actualisation manuelle : bouton partout, geste vers le bas dans l'app installée sur iPhone et iPad, où Safari n'en propose pas
+let hide;
+const say=(t,ms)=>{clearTimeout(hide);if(t)$('pull').textContent=t;$('pull').classList.toggle('on',!!t);if(ms)hide=setTimeout(say,ms)};
+async function reload(){
+  if($('maj').disabled)return;$('maj').disabled=true;say('Actualisation…');
+  // HEAD ne passe pas par sw.js : il échoue vraiment hors ligne. Puis on renouvelle la copie de la page que le navigateur garde 10 minutes
+  try{const o=()=>({signal:AbortSignal.timeout(6000)});
+    if(!(await fetch('./',{method:'HEAD',cache:'no-store',...o()})).ok)throw Error('réponse invalide');
+    await(await fetch('./',{cache:'reload',...o()})).text();
+  }catch(e){console.warn(e);$('maj').disabled=false;say('Actualisation impossible. Vérifiez votre connexion internet.',3500);return}
+  try{sessionStorage.setItem('mm-maj','1')}catch{}
+  location.reload()}
+$('maj').onclick=reload;
+if(navigator.standalone){
+  let x=0,y=null,go=false;const opt={passive:true},end=()=>{if(y===null)return;y=null;if(go)reload();else say();go=false};
+  addEventListener('touchstart',e=>{y=null;go=false;if(scrollY<=0&&e.touches.length===1&&!$('maj').disabled){x=e.touches[0].clientX;y=e.touches[0].clientY}},opt);
+  addEventListener('touchmove',e=>{
+    if(y===null)return;const t=e.touches[0],d=t.clientY-y;
+    if(e.touches.length>1||scrollY>0||Math.abs(t.clientX-x)>Math.max(d,20)){y=null;go=false;say();return}
+    go=d>110;if(d>30)say(go?'Relâchez pour actualiser':'Tirez pour actualiser');else say()},opt);
+  addEventListener('touchend',end,opt);addEventListener('touchcancel',()=>{go=false;end()},opt)}
+await refresh();
+try{if(sessionStorage.getItem('mm-maj')){sessionStorage.removeItem('mm-maj');if(eds.length)say('Actualisé. Dernière édition : '+fmt(eds[0].id),3500)}}catch{}
 let last=Date.now();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-last>6e5){last=Date.now();refresh()}});
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(console.warn);
