@@ -1,0 +1,756 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "source": "RTS",
+   "title": "Une exposition rend hommage à Richard Authier, designer lausannois méconnu des Bolex et Hermes",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.rts.ch/info/culture/arts-visuels/2026/article/exposition-richard-authier-le-designer-meconnu-de-paillard-29457793.html",
+   "when": "27 déc.",
+   "why": "Jusqu’au 21 mars, le MuMAPS à Sainte-Croix met en lumière ce pionnier discret du design industriel romand chez Paillard.",
+   "lieu": "Sainte-Croix",
+   "pays": "CH",
+   "geo": [
+    46.82,
+    6.5
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "Christoph Aeschlimann, directeur de Swisscom: «Nous faisons face à une explosion des cyberattaques, et nous n’en voyons pas la fin»",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.letemps.ch/cyber/cybersecurite/christoph-aeschlimann-directeur-de-swisscom-nous-faisons-face-a-une-explosion-des-cyberattaques-et-nous-n-en-voyons-pas-la-fin",
+   "when": "28 déc.",
+   "why": "Le directeur de l’opérateur décrit un niveau d’alerte très élevé face à la vague qui touche les entreprises suisses.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "Un an après l’incendie de Crans-Montana, comment sept jeunes blessés ont réussi leur maturité",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.bernerzeitung.ch/crans-montana-sieben-brandopfer-bestehen-pruefungen-656331342823",
+   "when": "27 déc.",
+   "why": "Des élèves racontent leur quotidien scolaire et des spécialistes expliquent comment les personnes touchées ont été accompagnées.",
+   "lieu": "Crans-Montana",
+   "pays": "CH",
+   "geo": [
+    46.31,
+    7.48
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "De nouvelles centrales nucléaires seraient «impossibles à financer»",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.blick.ch/fr/suisse/votations-suisses/nucleaire-de-nouvelles-centrales-seraient-impossibles-a-financer/dw6mxt9",
+   "when": "27 déc.",
+   "why": "Selon un rapport de Deloitte commandé par Albert Rösti, les chantiers durent plus longtemps, coûtent plus cher et ne sont viables que si l’État assume les risques.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Vie collective: Un bistrot fait à nouveau battre le cœur du village",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.tdg.ch/bevaix-ce-kiosque-bistrot-sauve-le-lien-social-du-village-163344778552",
+   "when": "27 déc.",
+   "why": "Alors que les petits commerces disparaissent, le Kiosque du Temple recrée du lien social dans ce village neuchâtelois.",
+   "lieu": "Bevaix",
+   "pays": "CH",
+   "geo": [
+    46.93,
+    6.81
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Les agressions contre les secouristes sont en hausse",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.rsi.ch/s/4346374",
+   "when": "28 déc.",
+   "why": "Insultes, menaces et violences visent de plus en plus souvent le personnel des ambulances, et le Tessin a commencé à suivre le phénomène.",
+   "lieu": "Tessin",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    8.95
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "Pourquoi les albums suisses séduisent la presse étrangère dans les palmarès 2026",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.blick.ch/fr/suisse/romande/musique-suisse-huit-albums-salues-par-la-presse-etrangere/25yw8eq",
+   "when": "27 déc.",
+   "why": "Du rap genevois au jazz zurichois, en passant par le folk expérimental et le metal, des artistes suisses figurent en bonne place dans les palmarès étrangers.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "La commandante de la police genevoise : des bandes de France recrutent des jeunes en Suisse, «la criminalité s’ubérise»",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.bernerzeitung.ch/home-jacking-in-genf-franzoesische-banden-rekrutieren-online-264846446400",
+   "when": "28 déc.",
+   "why": "Monica Bonfanti avertit que le crime organisé, qui s’étend en Suisse romande, pourrait gagner la Suisse alémanique.",
+   "lieu": "Genève",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    6.15
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "La Flugschule Basel s’installe à l’aérodrome de Bressaucourt",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.rts.ch/info/regions/jura/2026/article/flugschule-basel-s-installe-a-l-aerodrome-de-bressaucourt-29459817.html",
+   "when": "27 déc.",
+   "why": "Dès le 1er janvier, l’école bâloise amène 15 avions et son atelier de maintenance, une chance pour l’aérodrome jurassien au déficit chronique.",
+   "lieu": "Bressaucourt",
+   "pays": "CH",
+   "geo": [
+    47.39,
+    7.03
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Le manque d'eau à Wengen inquiète la station à quelques semaines des courses du Lauberhorn",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.rts.ch/info/regions/berne/2026/article/wengen-la-penurie-d-eau-menace-les-courses-du-lauberhorn-29458668.html",
+   "when": "25 déc.",
+   "why": "La pénurie, due à un été particulièrement sec, complique la préparation des courses et la vie de la station.",
+   "lieu": "Wengen",
+   "pays": "CH",
+   "geo": [
+    46.61,
+    7.92
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Fêtes en sécurité : Nez Rouge se prépare à sa nuit la plus longue",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.rsi.ch/s/4345102",
+   "when": "27 déc.",
+   "why": "Le bilan de l’activité de Noël est positif et le nombre de volontaires disponibles pour le Nouvel An augmente.",
+   "lieu": "Tessin",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    8.95
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "Trump s’en prend de nouveau à la Suisse et à ses taux d’intérêt",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.bernerzeitung.ch/trump-geht-erneut-auf-die-schweiz-los-769213295534",
+   "when": "27 déc.",
+   "why": "Il affirme que la Suisse ne peut s’offrir un taux directeur à zéro que parce qu’elle profite des États-Unis.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Justice restaurative: Œil pour œil, les yeux dans les yeux",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.tdg.ch/justice-restaurative-quand-victimes-et-agresseurs-se-parlent-337215812542",
+   "when": "28 déc.",
+   "why": "Deux associations proposent des rencontres entre victimes de violence et agresseurs, une approche en marge du procès pénal qui peine encore à se développer.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "Huit ans après le crash du Ju-52, 20 morts et personne devant les juges",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.blick.ch/fr/suisse/crash-du-ju-52-huit-ans-apres-20-morts-et-personne-devant-les-juges/3x41rnl",
+   "when": "27 déc.",
+   "why": "Le Ministère public de la Confédération classe la procédure, ce qui met en colère une proche de victimes.",
+   "lieu": "Grisons",
+   "pays": "CH",
+   "geo": [
+    46.85,
+    9.2
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Des médecins généralistes pour soulager les urgences valaisannes débordées",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.rts.ch/info/regions/valais/2026/article/valais-des-generalistes-pour-soulager-les-urgences-29459884.html",
+   "when": "27 déc.",
+   "why": "Des patients sont redirigés vers des généralistes pour éviter les pics de consultations pendant les fêtes.",
+   "lieu": "Valais",
+   "pays": "CH",
+   "geo": [
+    46.23,
+    7.36
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Vente en ligne: Vous croyez acheter suisse? Gare au «Swiss washing»!",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.tdg.ch/swiss-washing-ces-fausses-boutiques-suisses-qui-piegent-les-acheteurs-823712044503",
+   "when": "28 déc.",
+   "why": "Des boutiques en ligne se donnent une apparence suisse pour inspirer confiance, alors que les produits peuvent venir de loin.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "En Serbie, le candidat des étudiants Radomir Saicic élu président",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://ici.radio-canada.ca/article/info/2309702/serbie-resultats-presidentielle-radomir-saicic",
+   "when": "28 déc.",
+   "why": "Son élection survient après deux années de manifestations contre la corruption.",
+   "lieu": "Belgrade",
+   "pays": "RS",
+   "geo": [
+    44.8,
+    20.5
+   ]
+  },
+  {
+   "source": "France 24",
+   "title": "Guerre en Ukraine : la russie frappe Kiev en plein jour, au moins un mort",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
+   "when": "27 déc.",
+   "why": "Une frappe aérienne a tué une personne dans la capitale, tandis que l’Ukraine a visé une usine de composants militaires en Russie.",
+   "lieu": "Kiev",
+   "pays": "UA",
+   "geo": [
+    50.45,
+    30.52
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "La maison du général de Gaulle en France classée monument historique",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.rts.ch/info/monde/2026/article/la-demeure-du-general-de-gaulle-classee-monument-historique-29460012.html",
+   "when": "27 déc.",
+   "why": "L’ancienne demeure de Colombey-les-Deux-Églises est protégée avec l’accord de la famille, qui doit en rester propriétaire.",
+   "lieu": "Colombey-les-Deux-Églises",
+   "pays": "FR",
+   "geo": [
+    48.22,
+    4.89
+   ]
+  },
+  {
+   "source": "RTBF",
+   "title": "Finlande : l'engin volant abattu était bien un missile russe Kh-101",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.rtbf.be/article/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-11835157",
+   "when": "27 déc.",
+   "why": "Chargé d’explosifs, il avait pénétré dans l’espace aérien finlandais depuis la Russie le 23 décembre.",
+   "lieu": "Finlande",
+   "pays": "FI",
+   "geo": [
+    61.0,
+    27.0
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Grèce : une mosaïque antique de milliers de galets mise au jour dans la salle où enseignait Aristote",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+   "when": "27 déc.",
+   "why": "Ce sol de 150 m² a été découvert à Mieza, dans l’école royale construite pour Alexandre le Grand.",
+   "lieu": "Mieza",
+   "pays": "GR",
+   "geo": [
+    40.64,
+    22.12
+   ]
+  },
+  {
+   "source": "RTBF",
+   "title": "La Fédération Wallonie-Bruxelles touchée par un incident majeur de cybersécurité",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.rtbf.be/article/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite-11835172",
+   "when": "27 déc.",
+   "why": "L’incident perturbe le fonctionnement de plusieurs infrastructures informatiques.",
+   "lieu": "Bruxelles",
+   "pays": "BE",
+   "geo": [
+    50.85,
+    4.35
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Espagne : dès aujourd’hui, le service client doit vous mettre en relation avec une personne en moins de trois minutes",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://elpais.com/sociedad/2026-12-28/desde-hoy-si-llama-a-atencion-al-cliente-debe-atenderle-una-persona-al-telefono-antes-de-tres-minutos.html",
+   "when": "28 déc.",
+   "why": "La norme qui entre en vigueur interdit les répondeurs automatiques comme seul moyen de répondre aux consommateurs.",
+   "lieu": "Espagne",
+   "pays": "ES",
+   "geo": [
+    40.4,
+    -3.7
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "La guerre frappe l’industrie pétrolière russe et met les nerfs du Kremlin à vif",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://elpais.com/internacional/2026-12-28/la-guerra-golpea-la-industria-petrolera-rusa-y-desata-los-nervios-en-el-kremlin.html",
+   "when": "28 déc.",
+   "why": "Une loi punit désormais de prison les responsables de médias qui parlent des bombardements ukrainiens.",
+   "lieu": "Moscou",
+   "pays": "RU",
+   "geo": [
+    55.75,
+    37.62
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Des castors et leur petit créent une nouvelle zone humide",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo",
+   "when": "27 déc.",
+   "why": "On espère que cette famille de castors protégera ce secteur du Lincolnshire des inondations et de la sécheresse.",
+   "lieu": "Lincolnshire",
+   "pays": "GB",
+   "geo": [
+    53.1,
+    -0.2
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Deux hauts responsables, leurs épouses et un beau-frère : comment le réseau Forestalia a manœuvré pour faire approuver le plus grand parc éolien d’Espagne",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-28/dos-altos-cargos-sus-esposas-y-un-cunado-asi-maniobro-la-red-de-forestalia-para-aprobar-el-mayor-parque-eolico-de-espana.html",
+   "when": "28 déc.",
+   "why": "Un rapport de la Garde civile décrit un système de corruption en Aragon autour de l’octroi des permis.",
+   "lieu": "Aragon",
+   "pays": "ES",
+   "geo": [
+    41.65,
+    -0.88
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Que faire d’une école achetée une livre sterling ? À Kirkcudbright, tout est possible",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo",
+   "when": "27 déc.",
+   "why": "Rachetée par les habitants, l’ancienne école primaire accueille désormais un planétarium, un atelier de poterie et une distillerie.",
+   "lieu": "Kirkcudbright",
+   "pays": "GB",
+   "geo": [
+    54.84,
+    -4.05
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Le «marché de l’espoir» de la procréation assistée : fausses attentes et techniques sans preuves avec la promesse d’un bébé",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://elpais.com/salud-y-bienestar/2026-12-27/el-mercado-de-la-esperanza-en-reproduccion-asistida-falsas-expectativas-y-tecnicas-sin-evidencia-con-la-promesa-de-un-bebe.html",
+   "when": "27 déc.",
+   "why": "La plupart des thérapies complémentaires proposées pour améliorer la fertilité ne reposent pas sur des preuves solides.",
+   "lieu": "Espagne",
+   "pays": "ES",
+   "geo": [
+    40.4,
+    -3.7
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Syrie : face au vide laissé par l’État, l’argent de la diaspora permet de fournir eau et blé après les massacres de Soueïda",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://elpais.com/planeta-futuro/2026-12-28/ante-el-vacio-estatal-las-remesas-sirias-permiten-el-suministro-de-agua-y-trigo-tras-las-masacres-en-sueida.html",
+   "when": "28 déc.",
+   "why": "Les habitants reconstruisent des puits, installent des panneaux solaires et relancent les cultures.",
+   "lieu": "Soueïda",
+   "pays": "SY",
+   "geo": [
+    32.71,
+    36.57
+   ]
+  },
+  {
+   "source": "ONU Info",
+   "title": "Au Yémen, des femmes contraintes d’accoucher sur le bord de la route",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://news.un.org/feed/view/fr/story/2026/12/1160072",
+   "when": "27 déc.",
+   "why": "La reprise des combats a jeté plus de 400 000 personnes sur les routes et des femmes accouchent sans assistance médicale.",
+   "lieu": "Yémen",
+   "pays": "YE",
+   "geo": [
+    15.4,
+    44.2
+   ]
+  },
+  {
+   "source": "ONU Info",
+   "title": "À Dubaï, les vétérans de l’humanitaire au cœur de l’aide d’urgence de l’ONU",
+   "tone": "pos",
+   "topic": "Monde",
+   "url": "https://news.un.org/feed/view/fr/story/2026/12/1160069",
+   "when": "26 déc.",
+   "why": "Une équipe de 22 personnes fait fonctionner le plus grand des cinq entrepôts d’aide d’urgence des Nations Unies.",
+   "lieu": "Dubaï",
+   "pays": "AE",
+   "geo": [
+    25.2,
+    55.27
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Deux femmes tuées à Riyad par les débris d’un missile houthi intercepté, selon les autorités",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+   "when": "27 déc.",
+   "why": "Ce sont les premiers morts dans la capitale saoudienne depuis octobre à cause des combats avec les rebelles soutenus par l’Iran.",
+   "lieu": "Riyad",
+   "pays": "SA",
+   "geo": [
+    24.7,
+    46.7
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Tunisie: Une première à l'hôpital de Nabeul - Un patient victime d'un AVC traité par thrombolyse",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://fr.allafrica.com/stories/202612270031.html",
+   "when": "27 déc.",
+   "why": "L’équipe des urgences de l’hôpital Mohamed Taher Maamour a réalisé avec succès sa première thrombolyse sur un patient victime d’un AVC ischémique.",
+   "lieu": "Nabeul",
+   "pays": "TN",
+   "geo": [
+    36.45,
+    10.74
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Cameroun : 21 morts dans une bousculade avant un concert du rappeur Tiakola",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://ici.radio-canada.ca/article/info/2309686/cameroun-morts-blesses-bousculade-concert-rappeur-tiakola",
+   "when": "27 déc.",
+   "why": "Un précédent concert du rappeur avait été interrompu le 20 décembre en Côte d’Ivoire après des débordements.",
+   "lieu": "Yaoundé",
+   "pays": "CM",
+   "geo": [
+    3.87,
+    11.52
+   ]
+  },
+  {
+   "source": "AllAfrica (titre traduit)",
+   "title": "Malawi : les agriculteurs de Chiradzulu et de Zomba vont obtenir un projet d’irrigation de 12 milliards de kwachas",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://allafrica.com/stories/202612280024.html",
+   "when": "28 déc.",
+   "why": "Le chantier de ce périmètre de 200 hectares, attendu depuis 2016, est sur le point de commencer.",
+   "lieu": "Chiradzulu et Zomba",
+   "pays": "MW",
+   "geo": [
+    -15.55,
+    35.25
+   ]
+  },
+  {
+   "source": "AllAfrica (titre traduit)",
+   "title": "Nigeria : 8,5 millions de personnes face à une crise alimentaire dans six États du nord, selon l’ONU",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://allafrica.com/stories/202612280031.html",
+   "when": "28 déc.",
+   "why": "Le Programme alimentaire mondial s’attend à une aggravation dès février 2027, malgré une légère amélioration après les récoltes.",
+   "lieu": "Nord du Nigeria",
+   "pays": "NG",
+   "geo": [
+    12.0,
+    8.5
+   ]
+  },
+  {
+   "source": "AllAfrica (titre traduit)",
+   "title": "Mozambique : 168 élèves touchés par les attaques terroristes au Cabo Delgado passeront leurs examens en janvier",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://allafrica.com/stories/202612280036.html",
+   "when": "28 déc.",
+   "why": "Ils avaient manqué la première session et passeront les épreuves les 11 et 12 janvier dans des zones jugées sûres.",
+   "lieu": "Cabo Delgado",
+   "pays": "MZ",
+   "geo": [
+    -12.3,
+    39.5
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Des milliers de civils fuient dans l'est du Soudan, qui qualifie l'Éthiopie voisine d'\"État agresseur\"",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.rts.ch/info/monde/2026/article/guerre-au-soudan-l-ethiopie-qualifiee-d-etat-agresseur-29459925.html",
+   "when": "27 déc.",
+   "why": "Des milliers de personnes ont fui ces derniers jours les combats près de la frontière éthiopienne, selon l’ONU.",
+   "lieu": "Gedaref",
+   "pays": "SD",
+   "geo": [
+    14.03,
+    35.38
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Los Angeles récupère 12,5 milliards de litres d’eau lors des dernières tempêtes, soit 5000 piscines olympiques",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+   "when": "27 déc.",
+   "why": "La ville a pu capter et stocker l’eau de pluie tombée au début de décembre.",
+   "lieu": "Los Angeles",
+   "pays": "US",
+   "geo": [
+    34.05,
+    -118.24
+   ]
+  },
+  {
+   "source": "Le Devoir",
+   "title": "À Matane, la mer monte, et des propriétaires doivent faire un choix déchirant",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.ledevoir.com/actualites/1035002/matane-mer-monte-proprietaires-doivent-faire-choix-dechirant",
+   "when": "28 déc.",
+   "why": "À Matane-sur-Mer, 70 résidences sont visées par un programme de relocalisation volontaire.",
+   "lieu": "Matane",
+   "pays": "CA",
+   "geo": [
+    48.85,
+    -67.53
+   ]
+  },
+  {
+   "source": "Le Devoir",
+   "title": "À New York, Mamdani a tenu ses premières promesses après un an à la mairie",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://www.ledevoir.com/politique/1035035/new-york-mamdani-tenu-premieres-promesses-apres-an-mairie",
+   "when": "28 déc.",
+   "why": "Le maire a notamment obtenu le gel des loyers d’environ un million de logements, mais la suite dépend beaucoup d’appuis extérieurs.",
+   "lieu": "New York",
+   "pays": "US",
+   "geo": [
+    40.7,
+    -74.0
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Comment l’embargo de Trump sur le carburant ravage le système de santé à Cuba",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
+   "when": "28 déc.",
+   "why": "Selon l’ONU, l’aggravation de la crise sanitaire sous les sanctions américaines fait vivre au pays son année la plus difficile de l’histoire récente.",
+   "lieu": "Cuba",
+   "pays": "CU",
+   "geo": [
+    23.1,
+    -82.4
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Des hôpitaux adoptent l’IA pour réduire le temps d’attente aux urgences",
+   "tone": "pos",
+   "topic": "Technologie",
+   "url": "https://ici.radio-canada.ca/article/info/2309682/intelligence-artificielle-hopitaux-attente-urgences-vie-privee",
+   "when": "27 déc.",
+   "why": "À l’hôpital pour enfants de Toronto, l’outil prévoit les engorgements, mais la technologie fait craindre pour la sécurité des données personnelles.",
+   "lieu": "Toronto",
+   "pays": "CA",
+   "geo": [
+    43.65,
+    -79.38
+   ]
+  },
+  {
+   "source": "AllAfrica (titre traduit)",
+   "title": "Trump annonce vouloir interdire les transferts d’argent des États-Unis vers la Somalie",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://allafrica.com/stories/202612280049.html",
+   "when": "28 déc.",
+   "why": "Il invoque des accusations de fraude aux aides sociales et la sécurité nationale.",
+   "lieu": "Washington",
+   "pays": "US",
+   "geo": [
+    38.9,
+    -77.0
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "6000 mètres sous les mers : des éruptions explosives découvertes dans le Pacifique",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://ici.radio-canada.ca/article/info/2308437/volcan-sous-marin-profond-science",
+   "when": "27 déc.",
+   "why": "Un véhicule télécommandé envoyé au sud de la fosse des Mariannes a révélé le volcanisme explosif le plus profond répertorié à ce jour.",
+   "lieu": "Fosse des Mariannes",
+   "pays": "GU",
+   "geo": [
+    11.5,
+    142.5
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Émeutes meurtrières au Bangladesh avant le retour annoncé de Sheikh Hasina",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
+   "when": "27 déc.",
+   "why": "Un policier a été tué et un autre blessé, alors que le gouvernement promet d’arrêter l’ancienne première ministre.",
+   "lieu": "Bangladesh",
+   "pays": "BD",
+   "geo": [
+    23.8,
+    90.4
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "À 75 ans, l’albatros Wisdom, plus vieil oiseau sauvage du monde, sera-t-elle encore mère ?",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://www.bernerzeitung.ch/albatros-wisdom-bruetet-mit-75-jahren-wieder-auf-midway-752690525061",
+   "when": "27 déc.",
+   "why": "La plus vieille femelle albatros connue est revenue sur son site de reproduction de l’atoll de Midway, avec un nouveau partenaire.",
+   "lieu": "Atoll de Midway",
+   "pays": "UM",
+   "geo": [
+    28.2,
+    -177.37
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "Femmes en Afghanistan : «Parfois, j’ai l’impression de ne pas vivre du tout», Adita raconte son quotidien sous les talibans",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.bernerzeitung.ch/kabul-wie-drei-frauen-sich-den-taliban-widersetzen-976350633255",
+   "when": "27 déc.",
+   "why": "Les Afghanes ont presque disparu de la vie publique et ne peuvent ni étudier ni prendre le bus seules.",
+   "lieu": "Kaboul",
+   "pays": "AF",
+   "geo": [
+    34.53,
+    69.17
+   ]
+  }
+ ],
+ "medias": [
+  "RTS",
+  "Le Temps",
+  "Heidi.news",
+  "Tribune de Genève",
+  "24 heures",
+  "Blick",
+  "Berner Zeitung",
+  "Südostschweiz",
+  "RSI",
+  "laRegione",
+  "Tio",
+  "Watson",
+  "France 24",
+  "Euronews",
+  "RTBF",
+  "Radio-Canada",
+  "Le Devoir",
+  "ONU Info",
+  "Vert",
+  "Futura",
+  "The Conversation",
+  "BBC",
+  "BBC Afrique",
+  "DW",
+  "Al Jazeera",
+  "Good News Network",
+  "El País",
+  "The Japan Times",
+  "AllAfrica"
+ ]
+}
