@@ -123,17 +123,17 @@
   },
   {
    "source": "RTS",
-   "title": "La Flugschule Basel s’installe à l’aérodrome de Bressaucourt",
+   "title": "Le canton de Neuchâtel divise par deux ses émissions de CO2 par habitant en 25 ans",
    "tone": "pos",
-   "topic": "Économie",
-   "url": "https://www.rts.ch/info/regions/jura/2026/article/flugschule-basel-s-installe-a-l-aerodrome-de-bressaucourt-29459817.html",
-   "when": "27 déc.",
-   "why": "Dès le 1er janvier, l’école bâloise amène 15 avions et son atelier de maintenance, une chance pour l’aérodrome jurassien au déficit chronique.",
-   "lieu": "Bressaucourt",
+   "topic": "Climat",
+   "url": "https://www.rts.ch/info/regions/neuchatel/2026/article/neuchatel-les-emissions-de-co2-divisees-par-deux-en-25-ans-29460103.html",
+   "when": "28 déc.",
+   "why": "Entre 2000 et 2025, la baisse atteint 49,7 % par habitant, alors que le canton visait 40 %.",
+   "lieu": "Neuchâtel",
    "pays": "CH",
    "geo": [
-    47.39,
-    7.03
+    46.99,
+    6.93
    ]
   },
   {
@@ -152,28 +152,28 @@
    ]
   },
   {
-   "source": "RSI (titre traduit)",
-   "title": "Fêtes en sécurité : Nez Rouge se prépare à sa nuit la plus longue",
+   "source": "RTS",
+   "title": "Une initiative inédite voit le jour à Bâle pour combattre la solitude",
    "tone": "pos",
    "topic": "Société",
-   "url": "https://www.rsi.ch/s/4345102",
-   "when": "27 déc.",
-   "why": "Le bilan de l’activité de Noël est positif et le nombre de volontaires disponibles pour le Nouvel An augmente.",
-   "lieu": "Tessin",
+   "url": "https://www.rts.ch/info/regions/autres-cantons/2026/article/bale-ville-lance-le-premier-projet-suisse-contre-la-solitude-29460364.html",
+   "when": "28 déc.",
+   "why": "Bâle-Ville, où la solitude touche près de 8 % de la population, est le premier canton à mettre en place un projet global contre l’isolement social.",
+   "lieu": "Bâle",
    "pays": "CH",
    "geo": [
-    46.2,
-    8.95
+    47.56,
+    7.59
    ]
   },
   {
-   "source": "Berner Zeitung (titre traduit)",
-   "title": "Trump s’en prend de nouveau à la Suisse et à ses taux d’intérêt",
+   "source": "Blick",
+   "title": "Entre chaleur et sécheresse, la faune suisse fragilisée",
    "tone": "neg",
-   "topic": "Économie",
-   "url": "https://www.bernerzeitung.ch/trump-geht-erneut-auf-die-schweiz-los-769213295534",
-   "when": "27 déc.",
-   "why": "Il affirme que la Suisse ne peut s’offrir un taux directeur à zéro que parce qu’elle profite des États-Unis.",
+   "topic": "Climat",
+   "url": "https://www.blick.ch/fr/suisse/faune-suisse-la-loutre-progresse-les-truites-souffrent/j3y9bdc",
+   "when": "28 déc.",
+   "why": "Selon le bilan 2026 du WWF Suisse, la chaleur et la sécheresse ont notamment décimé les truites de rivière.",
    "lieu": "Suisse",
    "pays": "CH",
    "geo": [
@@ -257,18 +257,18 @@
    ]
   },
   {
-   "source": "France 24",
-   "title": "Guerre en Ukraine : la russie frappe Kiev en plein jour, au moins un mort",
+   "source": "Le Devoir",
+   "title": "Des frappes russes font quatre morts en Ukraine et coupent l’électricité",
    "tone": "neg",
    "topic": "Monde",
-   "url": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
-   "when": "27 déc.",
-   "why": "Une frappe aérienne a tué une personne dans la capitale, tandis que l’Ukraine a visé une usine de composants militaires en Russie.",
-   "lieu": "Kiev",
+   "url": "https://www.ledevoir.com/monde/europe/1035059/frappes-russes-font-quatre-morts-ukraine-coupent-electricite",
+   "when": "28 déc.",
+   "why": "Elles surviennent à quelques jours de l’entrée en vigueur d’une nouvelle trêve temporaire prévue pour les Fêtes.",
+   "lieu": "Ukraine",
    "pays": "UA",
    "geo": [
-    50.45,
-    30.52
+    49,
+    32
    ]
   },
   {
@@ -467,18 +467,18 @@
    ]
   },
   {
-   "source": "BBC (titre traduit)",
-   "title": "Deux femmes tuées à Riyad par les débris d’un missile houthi intercepté, selon les autorités",
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Des attaques israéliennes sur Gaza font un mort, tandis que les générateurs d’hôpitaux s’arrêtent",
    "tone": "neg",
    "topic": "Monde",
-   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
-   "when": "27 déc.",
-   "why": "Ce sont les premiers morts dans la capitale saoudienne depuis octobre à cause des combats avec les rebelles soutenus par l’Iran.",
-   "lieu": "Riyad",
-   "pays": "SA",
+   "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+   "when": "28 déc.",
+   "why": "Faute de carburant, les générateurs de deux des principaux hôpitaux du territoire se sont arrêtés, ce qui met des patients en danger.",
+   "lieu": "Gaza",
+   "pays": "PS",
    "geo": [
-    24.7,
-    46.7
+    31.5,
+    34.47
    ]
   },
   {
@@ -617,18 +617,18 @@
    ]
   },
   {
-   "source": "Al Jazeera (titre traduit)",
-   "title": "Comment l’embargo de Trump sur le carburant ravage le système de santé à Cuba",
+   "source": "RTS",
+   "title": "Les Etats-Unis ont mené une \"frappe de précision\" sur une structure militaire et un chantier naval de La Havane",
    "tone": "neg",
-   "topic": "Santé",
-   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
+   "topic": "Monde",
+   "url": "https://www.rts.ch/info/monde/2026/article/cuba-les-etats-unis-frappent-un-chantier-naval-a-la-havane-29460141.html",
    "when": "28 déc.",
-   "why": "Selon l’ONU, l’aggravation de la crise sanitaire sous les sanctions américaines fait vivre au pays son année la plus difficile de l’histoire récente.",
-   "lieu": "Cuba",
+   "why": "Donald Trump, qui a annoncé la frappe, menace l’île de représailles en cas de réplique cubaine.",
+   "lieu": "La Havane",
    "pays": "CU",
    "geo": [
-    23.1,
-    -82.4
+    23.14,
+    -82.35
    ]
   },
   {
@@ -677,13 +677,13 @@
    ]
   },
   {
-   "source": "Al Jazeera (titre traduit)",
-   "title": "Émeutes meurtrières au Bangladesh avant le retour annoncé de Sheikh Hasina",
+   "source": "El País (titre traduit)",
+   "title": "Au moins 36 morts au Bangladesh dans une vague de violence avant le retour manqué de l’ex-première ministre Hasina",
    "tone": "neg",
    "topic": "Politique",
-   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
-   "when": "27 déc.",
-   "why": "Un policier a été tué et un autre blessé, alors que le gouvernement promet d’arrêter l’ancienne première ministre.",
+   "url": "https://elpais.com/planeta-futuro/2026-12-28/varios-muertos-en-banglades-en-una-ola-de-violencia-previa-al-fallido-regreso-de-la-ex-primera-ministra-hasina.html",
+   "when": "28 déc.",
+   "why": "Condamnée à mort dans son pays, Sheikh Hasina a trouvé le poste-frontière fermé et annonce qu’elle essaiera de revenir en janvier.",
    "lieu": "Bangladesh",
    "pays": "BD",
    "geo": [
@@ -692,18 +692,18 @@
    ]
   },
   {
-   "source": "Berner Zeitung (titre traduit)",
-   "title": "À 75 ans, l’albatros Wisdom, plus vieil oiseau sauvage du monde, sera-t-elle encore mère ?",
+   "source": "Futura",
+   "title": "En 2019, cette île australienne élimine ses rats : cinq ans plus tard, un oiseau incapable de voler, tombé à 9 couples dans les années 1970, dépasse les 1 600 individus",
    "tone": "pos",
    "topic": "Climat",
-   "url": "https://www.bernerzeitung.ch/albatros-wisdom-bruetet-mit-75-jahren-wieder-auf-midway-752690525061",
-   "when": "27 déc.",
-   "why": "La plus vieille femelle albatros connue est revenue sur son site de reproduction de l’atoll de Midway, avec un nouveau partenaire.",
-   "lieu": "Atoll de Midway",
-   "pays": "UM",
+   "url": "https://www.futura-sciences.com/planete/actualites/cette-ile-australienne-elimine-rats-cinq-ans-plus-tard-oiseau-incapable-voler-tombe-9-couples-annees-1970-depasse-1-600-individus-prf21-140104/",
+   "when": "28 déc.",
+   "why": "Cette petite île volcanique a longtemps été menacée par des envahisseurs destructeurs ; les résultats de l’opération dépassent les espérances.",
+   "lieu": "Île Lord Howe",
+   "pays": "AU",
    "geo": [
-    28.2,
-    -177.37
+    -31.55,
+    159.08
    ]
   },
   {
