@@ -1,0 +1,672 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Le nouveau lycée de Bellinzone se prépare à accueillir les élèves",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.rsi.ch/s/4348516",
+   "when": "28 déc.",
+   "why": "Les cours y commenceront officiellement le 7 janvier, après les vacances ; le déménagement s’achève ces jours-ci.",
+   "lieu": "Bellinzone",
+   "pays": "CH",
+   "geo": [
+    46.19,
+    9.02
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "«Très préoccupant» : la forêt suisse absorbe de moins en moins de CO₂",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.bernerzeitung.ch/schweizer-wald-landnutzung-stoesst-mehr-co2-aus-als-sie-bindet-508925721534",
+   "when": "29 déc.",
+   "why": "Un rapport confidentiel de la Confédération montre combien les dégâts dus à la chaleur et à la sécheresse pèsent sur le bilan climatique suisse.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Un programme veut aider les femmes médecins à concilier leur carrière et la parentalité",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.rts.ch/info/suisse/2026/article/femmes-medecins-un-programme-pour-allier-carriere-et-famille-29459994.html",
+   "when": "28 déc.",
+   "why": "Beaucoup de femmes médecins renoncent à des fonctions de cadre lorsqu’elles ont des enfants ; des organisations médicales veulent freiner cette tendance.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "La Ville de Lausanne visée à son tour par une cyberattaque",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.letemps.ch/cyber/cybersecurite/la-ville-de-lausanne-visee-a-son-tour-par-une-cyberattaque",
+   "when": "28 déc.",
+   "why": "L’attaque a été détectée dimanche ; les Vélobox ne fonctionnent plus et l’évaluation des impacts est en cours.",
+   "lieu": "Lausanne",
+   "pays": "CH",
+   "geo": [
+    46.52,
+    6.63
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Star montante du néoclassique, Hania Rani crée une œuvre pour orgue à La Chaux-de-Fonds",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.rts.ch/info/culture/musiques/2026/article/hania-rani-une-premiere-uvre-pour-orgue-a-la-chaux-de-fonds-29455104.html",
+   "when": "28 déc.",
+   "why": "La création mondiale, le 3 janvier, est l’un des temps forts inauguraux de la Capitale culturelle suisse 2027.",
+   "lieu": "La Chaux-de-Fonds",
+   "pays": "CH",
+   "geo": [
+    47.1,
+    6.83
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Production alimentaire: Après Hero et Toblerone, les surgelés Findus quittent la Suisse",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.tdg.ch/findus-la-production-des-surgeles-est-delocalisee-hors-de-suisse-580376369930",
+   "when": "28 déc.",
+   "why": "Les surgelés seront fabriqués en Italie et en Espagne, après la délocalisation d’autres marques suisses comme Sugus ou Maggi.",
+   "lieu": "Rorschach",
+   "pays": "CH",
+   "geo": [
+    47.48,
+    9.49
+   ]
+  },
+  {
+   "source": "Südostschweiz (titre traduit)",
+   "title": "Prochain arrêt samedi : dans le nouveau train de nuit, à trois heures du matin de Coire aux bords de la Limmat",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.suedostschweiz.ch/graubuenden/verkehr-repo-aus-dem-ersten-sbb-nachtzug-chur-zuerich-2270501",
+   "when": "28 déc.",
+   "why": "Le nouvel horaire des CFF relie Coire à Zurich de nuit ; reportage lors du premier trajet.",
+   "lieu": "Coire",
+   "pays": "CH",
+   "geo": [
+    46.85,
+    9.53
+   ]
+  },
+  {
+   "source": "laRegione (titre traduit)",
+   "title": "Loyers abordables : le Tessin sous la moyenne",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.laregione.ch/cantone/ticino/1970747/affitti-sostenibili-ticino-sotto-la-media",
+   "when": "29 déc.",
+   "why": "Selon une étude de l’Office cantonal de statistique, les logements d’utilité publique y sont beaucoup moins nombreux que dans le reste de la Suisse.",
+   "lieu": "Tessin",
+   "pays": "CH",
+   "geo": [
+    46.33,
+    8.8
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "La Flugschule Basel s’installe à l’aérodrome de Bressaucourt",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.rts.ch/info/regions/jura/2026/article/flugschule-basel-s-installe-a-l-aerodrome-de-bressaucourt-29459817.html",
+   "when": "27 déc.",
+   "why": "Dès le 1er janvier, l’école bâloise y amène ses 15 avions et son atelier de maintenance, une bouffée d’air pour une infrastructure déficitaire.",
+   "lieu": "Bressaucourt",
+   "pays": "CH",
+   "geo": [
+    47.39,
+    7.03
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Canton de Vaud: Malgré la trêve des expulsions à Noël, des familles sommées de quitter la Suisse",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.tdg.ch/vaud-sept-familles-convoquees-avant-noel-pour-leur-renvoi-740518652435",
+   "when": "28 déc.",
+   "why": "Des déboutés de l’asile ont été convoqués pour leur signifier de partir, sans quoi ils seraient expulsés de force ; une association dénonce.",
+   "lieu": "Canton de Vaud",
+   "pays": "CH",
+   "geo": [
+    46.6,
+    6.55
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "Rentes, santé, salaires: les nouveautés à ne pas manquer en Suisse en 2027",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://www.blick.ch/fr/suisse/lois-et-nouvelles-regles-ce-qui-change-en-suisse-en-2027/then3k9",
+   "when": "28 déc.",
+   "why": "Les rentes AVS et AI augmentent, les couples mariés retrouvent le double nom et la redevance Serafe diminue ; les tarifs postaux, eux, montent.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Intelligence artificielle : 37% craignent pour leur emploi",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.rsi.ch/s/4347676",
+   "when": "28 déc.",
+   "why": "Selon un sondage Watson-DemoSCOPE, près d’un travailleur sur trois envisage de changer de carrière ; l’inquiétude monte dans les médias, la finance et l’informatique.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Des rivières perdues, enfouies sous Londres, sont ramenées à la lumière",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+   "when": "28 déc.",
+   "why": "Après la renaissance d’un ruisseau dans le nord de la ville, la mairie a présenté un plan pour en rouvrir d’autres.",
+   "lieu": "Londres",
+   "pays": "GB",
+   "geo": [
+    51.51,
+    -0.13
+   ]
+  },
+  {
+   "source": "Euronews",
+   "title": "Ukraine : au moins 10 morts et plus de 60 blessés lors des récentes frappes russes",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://fr.euronews.com/2026/12/28/ukraine-au-moins-10-morts-et-plus-de-60-blesses-lors-des-recentes-frappes-russes",
+   "when": "28 déc.",
+   "why": "Kiev a de son côté frappé des sites militaro-industriels russes, dont l’usine aéronautique de Smolensk.",
+   "lieu": "Ukraine",
+   "pays": "UA",
+   "geo": [
+    49.0,
+    36.0
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Le défi de soigner la maladie rare qui menace les poumons de la petite Olivia : «Nous avons des limites, mais nous essayons qu'il y en ait peu, surtout pour elle»",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://elpais.com/salud-y-bienestar/2026-12-28/el-reto-de-tratar-la-enfermedad-rara-que-acecha-los-pulmones-de-la-pequena-olivia-tenemos-limitaciones-pero-intentamos-que-sean-pocas-sobre-todo-para-ella.html",
+   "when": "28 déc.",
+   "why": "L’hôpital Vall d’Hebron devient centre de référence pour la dyskinésie ciliaire primitive, qui touche une personne sur 7500.",
+   "lieu": "Barcelone",
+   "pays": "ES",
+   "geo": [
+    41.43,
+    2.14
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "En Catalogne, les traitements pour addiction à la cocaïne augmentent pour la septième année consécutive",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://elpais.com/espana/catalunya/2026-12-29/los-tratamientos-por-adiccion-a-la-cocaina-crecen-por-septimo-ano-consecutivo-en-cataluna.html",
+   "when": "29 déc.",
+   "why": "L’alcool reste la première cause de traitement des addictions, avec 45% des cas pris en charge.",
+   "lieu": "Catalogne",
+   "pays": "ES",
+   "geo": [
+    41.8,
+    1.6
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "Oubliées dans un tiroir de souvenirs de famille, ces 35 gravures étaient des eaux-fortes originales de Rembrandt",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.futura-sciences.com/sciences/actualites/art-oubliees-tiroir-souvenirs-famille-ces-35-gravures-etaient-eaux-fortes-originales-rembrandt-g6r7-140477/",
+   "when": "26 déc.",
+   "why": "Une Néerlandaise a découvert que de simples images gardées depuis près d’un siècle dans sa famille étaient un trésor artistique.",
+   "lieu": "Zutphen",
+   "pays": "NL",
+   "geo": [
+    52.14,
+    6.2
+   ]
+  },
+  {
+   "source": "The Conversation",
+   "title": "Élections en Europe : comment les cyberattaques et la désinformation fragilisent la confiance dans le processus démocratique",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://theconversation.com/elections-en-europe-comment-les-cyberattaques-et-la-desinformation-fragilisent-la-confiance-dans-le-processus-democratique-298671",
+   "when": "28 déc.",
+   "why": "Les législatives espagnoles ont été accompagnées d’opérations visant à semer le doute sur les résultats et à fragiliser les institutions.",
+   "lieu": "Espagne",
+   "pays": "ES",
+   "geo": [
+    40.42,
+    -3.7
+   ]
+  },
+  {
+   "source": "The Conversation",
+   "title": "Une femme enterrée en France il y a 23 000 ans portait de l’ADN sibérien, signe de contacts à longue distance pendant la période glaciaire",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://theconversation.com/une-femme-enterree-en-france-il-y-a-23-000-ans-portait-de-ladn-siberien-signe-de-contacts-a-longue-distance-pendant-la-periode-glaciaire-299633",
+   "when": "27 déc.",
+   "why": "Au plus fort de la glaciation, des populations très éloignées se mélangeaient déjà, révèle l’analyse.",
+   "lieu": "Sud-ouest de la France",
+   "pays": "FR",
+   "geo": [
+    44.8,
+    0.5
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "Croissance, emploi, dette, impôts… Pour Emmanuel Macron, le bilan économique revient en boomerang",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.letemps.ch/monde/france/croissance-emploi-dette-impots-pour-emmanuel-macron-le-bilan-economique-revient-en-boomerang",
+   "when": "28 déc.",
+   "why": "Dix ans après le lancement de sa politique de l’offre, la situation économique du pays est jugée alarmante.",
+   "lieu": "France",
+   "pays": "FR",
+   "geo": [
+    48.86,
+    2.35
+   ]
+  },
+  {
+   "source": "Heidi.news",
+   "title": "Israël-Palestine: les lumières de l'espoir",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.heidi.news/monde/israel-palestine-les-lumieres-de-l-espoir",
+   "when": "26 déc.",
+   "why": "L’ONG genevoise B8 of Hope, qui soutient des militants pour la paix des deux camps, a fêté ses dix ans.",
+   "lieu": "Israël et Palestine",
+   "pays": "PS",
+   "geo": [
+    31.78,
+    35.23
+   ]
+  },
+  {
+   "source": "The Japan Times (titre traduit)",
+   "title": "Le nombre de morts à Gaza depuis le début de la guerre atteint 75 000, selon le ministère de la Santé",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.japantimes.co.jp/news/2026/12/29/world/gaza-war-death-toll-75000/",
+   "when": "29 déc.",
+   "why": "Un nombre inconnu de corps restent sous les décombres du territoire, où vivent environ 2,1 millions de personnes.",
+   "lieu": "Gaza",
+   "pays": "PS",
+   "geo": [
+    31.5,
+    34.47
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Maroc: Santé maternelle au pays - La mortalité des mères recule de près d'un tiers en moins de dix ans",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://fr.allafrica.com/stories/202612280308.html",
+   "when": "28 déc.",
+   "why": "Le taux est passé de 72,6 décès pour 100 000 naissances vivantes en 2015-2016 à 49,5 en 2024-2025.",
+   "lieu": "Maroc",
+   "pays": "MA",
+   "geo": [
+    34.02,
+    -6.84
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Des hommes armés tuent au moins 21 personnes dans le nord-ouest du Nigeria avant un meeting électoral",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+   "when": "28 déc.",
+   "why": "Une vague d’attaques récentes a fait des dizaines de morts dans cet État du nord-ouest.",
+   "lieu": "Zamfara",
+   "pays": "NG",
+   "geo": [
+    12.17,
+    6.66
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Togo: Le lénacapavir injectable bientôt disponible",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://fr.allafrica.com/stories/202612280427.html",
+   "when": "28 déc.",
+   "why": "Cette prévention du VIH par injection complétera les moyens déjà disponibles, annonce le programme national de lutte.",
+   "lieu": "Togo",
+   "pays": "TG",
+   "geo": [
+    6.13,
+    1.22
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Zambie: La société civile se mobilise contre la suppression de la limite des mandats présidentiels",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://fr.allafrica.com/stories/202612280155.html",
+   "when": "28 déc.",
+   "why": "Une motion du Parlement ouvre la voie à une réforme qui pourrait permettre au président Hichilema de briguer un troisième mandat.",
+   "lieu": "Zambie",
+   "pays": "ZM",
+   "geo": [
+    -15.39,
+    28.32
+   ]
+  },
+  {
+   "source": "AllAfrica (titre traduit)",
+   "title": "Somalie : l'UE et le PAM prépositionnent des bateaux pour mieux faire face aux inondations et faciliter l'accès humanitaire",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://allafrica.com/stories/202612290078.html",
+   "when": "29 déc.",
+   "why": "S’y ajoutent 18 000 litres de carburant et 10 unités de stockage mobiles, répartis dans 12 lieux exposés aux crues.",
+   "lieu": "Somalie",
+   "pays": "SO",
+   "geo": [
+    4.74,
+    45.2
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Angola: Huit mois après les inondations, l'impatience grandit chez les sinistrés de Benguela",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://fr.allafrica.com/stories/202612280152.html",
+   "when": "28 déc.",
+   "why": "Les pluies d’avril ont fait 26 morts et des dizaines de disparus ; près de 12 000 personnes se sont retrouvées sans toit.",
+   "lieu": "Benguela",
+   "pays": "AO",
+   "geo": [
+    -12.58,
+    13.41
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "La lutte contre Ebola enregistre des progrès dans quatre provinces de RDC",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.rts.ch/info/monde/2026/article/ebola-en-rdc-42-jours-sans-nouveau-cas-dans-4-provinces-29459426.html",
+   "when": "26 déc.",
+   "why": "Elles ont passé 42 jours sans nouveau cas, le seuil requis pour être considérées comme exemptes du virus.",
+   "lieu": "République démocratique du Congo",
+   "pays": "CD",
+   "geo": [
+    -2.9,
+    23.7
+   ]
+  },
+  {
+   "source": "France 24",
+   "title": "Guinée : les familles réticentes à confier leurs manuscrits au musée",
+   "tone": "neg",
+   "topic": "Culture",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-guin%C3%A9e-les-familles-r%C3%A9ticentes-%C3%A0-confier-leurs-manuscrits-au-mus%C3%A9e",
+   "when": "28 déc.",
+   "why": "L’État veut réunir ces textes vieux de plusieurs siècles dans un musée national ; leurs gardiens craignent de perdre leur histoire.",
+   "lieu": "Guinée",
+   "pays": "GN",
+   "geo": [
+    9.64,
+    -13.58
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Le bénévolat aux États-Unis bondit à son plus haut niveau jamais enregistré, selon une étude de deux ans",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+   "when": "28 déc.",
+   "why": "En 2025, 83,8 millions d’Américains, soit près d’un sur trois, ont donné de leur temps dans une organisation.",
+   "lieu": "États-Unis",
+   "pays": "US",
+   "geo": [
+    38.9,
+    -77.04
+   ]
+  },
+  {
+   "source": "Euronews",
+   "title": "La Havane annonce la rupture des relations diplomatiques avec Washington après la frappe de Trump",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://fr.euronews.com/2026/12/28/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump",
+   "when": "28 déc.",
+   "why": "La rupture suit la frappe américaine de lundi, après plusieurs semaines d’informations de presse sur une possible opération militaire.",
+   "lieu": "La Havane",
+   "pays": "CU",
+   "geo": [
+    23.13,
+    -82.38
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Un site albertain contenant des fossiles désormais reconnu mondialement",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://ici.radio-canada.ca/article/info/2309831/opal-creek-fossiles-reconnu-mondialement",
+   "when": "28 déc.",
+   "why": "Le site d’Opal Creek garde des traces de la plus grande extinction de masse.",
+   "lieu": "Kananaskis",
+   "pays": "CA",
+   "geo": [
+    50.7,
+    -115.1
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "Pollution: forte manifestation contre Anglo American au Chili",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.letemps.ch/monde/ameriques/pollution-forte-manifestation-contre-anglo-american-au-chili",
+   "when": "29 déc.",
+   "why": "Des milliers de personnes accusent le géant minier d’avoir pollué la rivière Mapocho ; la mobilisation a dégénéré en affrontements.",
+   "lieu": "Santiago",
+   "pays": "CL",
+   "geo": [
+    -33.45,
+    -70.67
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Comment le Canada fait de ses succès culturels un instrument d'influence",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
+   "when": "29 déc.",
+   "why": "Les conteurs canadiens ont dominé 2026, et le pays s’appuie sur la culture pour affirmer sa souveraineté.",
+   "lieu": "Canada",
+   "pays": "CA",
+   "geo": [
+    45.42,
+    -75.7
+   ]
+  },
+  {
+   "source": "Le Devoir",
+   "title": "Les urgences sont bondées, surtout dans la grande région de Montréal",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.ledevoir.com/actualites/sante/1035086/urgences-bondees-surtout-region-montreal",
+   "when": "28 déc.",
+   "why": "Le taux d’occupation des civières dépasse 200% à certains endroits.",
+   "lieu": "Montréal",
+   "pays": "CA",
+   "geo": [
+    45.5,
+    -73.57
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Un nouveau type de scanner commercial réduit de 90% l'exposition des patients aux rayons",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+   "when": "28 déc.",
+   "why": "Des hôpitaux chinois ont commencé à utiliser ces scanners à comptage photonique, développés pendant dix ans.",
+   "lieu": "Chine",
+   "pays": "CN",
+   "geo": [
+    39.9,
+    116.4
+   ]
+  },
+  {
+   "source": "ONU Info",
+   "title": "Afghanistan : la crise humanitaire devrait s’aggraver en 2027",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://news.un.org/feed/view/fr/story/2026/12/1160077",
+   "when": "28 déc.",
+   "why": "Plus de 16 millions d’Afghans devraient avoir besoin d’une aide humanitaire, selon l’ONU.",
+   "lieu": "Afghanistan",
+   "pays": "AF",
+   "geo": [
+    34.53,
+    69.17
+   ]
+  },
+  {
+   "source": "ONU Info",
+   "title": "Santé mondiale : 12 raisons d’être optimiste en 2027",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://news.un.org/feed/view/fr/story/2026/12/1160076",
+   "when": "28 déc.",
+   "why": "L’OMS relève d’importants progrès en 2026 dans la prévention et le traitement des maladies, malgré les conflits et le manque d’argent.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "ONU Info",
+   "title": "Enfants dans les guerres : 30 ans d’efforts, des violations toujours plus massives",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://news.un.org/feed/view/fr/story/2026/12/1160075",
+   "when": "28 déc.",
+   "why": "Du Soudan à Gaza, en passant par Haïti et l’Ukraine, les enfants continuent de payer un lourd tribut aux conflits armés.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "Futura",
+   "title": "Alzheimer : les variants génétiques courants pèsent plus qu'estimé, révèle une étude sur 2,8 millions de personnes",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-alzheimer-variants-genetiques-courants-pesent-plus-questime-revele-etude-28-millions-personnes-k8p9-140468/",
+   "when": "28 déc.",
+   "why": "Les chercheurs ont cartographié 127 régions de l’ADN liées au risque d’Alzheimer, dont 48 inédites.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "De l'avalanche dans l'Himalaya au feu en Espagne et à la chaleur extrême mondiale : le changement climatique marque 2026",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-29/de-la-avalancha-en-el-himalaya-al-fuego-en-espana-y-el-calor-extremo-global-el-cambio-climatico-marca-2026.html",
+   "when": "29 déc.",
+   "why": "Malgré un phénomène El Niño record, c’est surtout le réchauffement qui a nourri les événements météo les plus dévastateurs.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "Futura",
+   "title": "Vaccin sur mesure, tumeur qui disparaît sans chirurgie… Les progrès réalisés en 2026 pourraient marquer un tournant dans notre manière de combattre le cancer",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.futura-sciences.com/sante/actualites/cancer-vaccin-mesure-tumeur-disparait-chirurgie-progres-realises-2026-pourraient-marquer-tournant-notre-maniere-combattre-cancer-140332/",
+   "when": "28 déc.",
+   "why": "Trois avancées de l’année dans la lutte contre le cancer ont été retenues.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "ONU Info",
+   "title": "L’ONU dénonce la montée des persécutions contre les personnes LGBTQ+",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://news.un.org/feed/view/fr/story/2026/12/1160074",
+   "when": "28 déc.",
+   "why": "Arrestations au Sénégal, interpellations en Turquie, texte répressif au Ghana : l’ONU décrit un durcissement.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  }
+ ],
+ "medias": [
+  "RTS",
+  "Le Temps",
+  "Heidi.news",
+  "Tribune de Genève",
+  "24 heures",
+  "Blick",
+  "Berner Zeitung",
+  "Südostschweiz",
+  "RSI",
+  "laRegione",
+  "Tio",
+  "Watson",
+  "France 24",
+  "Euronews",
+  "RTBF",
+  "Radio-Canada",
+  "Le Devoir",
+  "ONU Info",
+  "Vert",
+  "Futura",
+  "The Conversation",
+  "BBC",
+  "BBC Afrique",
+  "DW",
+  "Al Jazeera",
+  "Good News Network",
+  "El País",
+  "The Japan Times",
+  "AllAfrica"
+ ]
+}
