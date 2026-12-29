@@ -212,33 +212,33 @@
    ]
   },
   {
-   "source": "El País (titre traduit)",
-   "title": "Le défi de soigner la maladie rare qui menace les poumons de la petite Olivia : «Nous avons des limites, mais nous essayons qu'il y en ait peu, surtout pour elle»",
+   "source": "France 24",
+   "title": "Kiev et Moscou annoncent un nouvel échange de 700 prisonniers",
    "tone": "pos",
-   "topic": "Santé",
-   "url": "https://elpais.com/salud-y-bienestar/2026-12-28/el-reto-de-tratar-la-enfermedad-rara-que-acecha-los-pulmones-de-la-pequena-olivia-tenemos-limitaciones-pero-intentamos-que-sean-pocas-sobre-todo-para-ella.html",
-   "when": "28 déc.",
-   "why": "L’hôpital Vall d’Hebron devient centre de référence pour la dyskinésie ciliaire primitive, qui touche une personne sur 7500.",
-   "lieu": "Barcelone",
-   "pays": "ES",
+   "topic": "Monde",
+   "url": "https://www.france24.com/fr/europe/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
+   "when": "29 déc.",
+   "why": "Les deux camps se sont accordés sur les listes ; l’échange est prévu mercredi selon Kiev, entre mercredi et jeudi selon Moscou.",
+   "lieu": "Ukraine",
+   "pays": "UA",
    "geo": [
-    41.43,
-    2.14
+    50.45,
+    30.52
    ]
   },
   {
    "source": "El País (titre traduit)",
-   "title": "En Catalogne, les traitements pour addiction à la cocaïne augmentent pour la septième année consécutive",
+   "title": "L’ONG Caminando Fronteras dénonce la mort de 5375 personnes en 2026 en tentant de rejoindre l’Espagne",
    "tone": "neg",
-   "topic": "Santé",
-   "url": "https://elpais.com/espana/catalunya/2026-12-29/los-tratamientos-por-adiccion-a-la-cocaina-crecen-por-septimo-ano-consecutivo-en-cataluna.html",
+   "topic": "Société",
+   "url": "https://elpais.com/espana/2026-12-29/la-ong-caminando-fronteras-denuncia-que-en-2026-han-muerto-5375-personas-tratando-de-llegar-a-espana.html",
    "when": "29 déc.",
-   "why": "L’alcool reste la première cause de traitement des addictions, avec 45% des cas pris en charge.",
-   "lieu": "Catalogne",
+   "why": "La route des Canaries est la plus meurtrière, avec 3893 victimes, parties pour la plupart de Gambie.",
+   "lieu": "Îles Canaries",
    "pays": "ES",
    "geo": [
-    41.8,
-    1.6
+    28.1,
+    -15.4
    ]
   },
   {
@@ -468,17 +468,17 @@
   },
   {
    "source": "Euronews",
-   "title": "La Havane annonce la rupture des relations diplomatiques avec Washington après la frappe de Trump",
+   "title": "Cuba défie Trump, qui menace de poursuivre ses frappes",
    "tone": "neg",
    "topic": "Monde",
-   "url": "https://fr.euronews.com/2026/12/28/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump",
-   "when": "28 déc.",
-   "why": "La rupture suit la frappe américaine de lundi, après plusieurs semaines d’informations de presse sur une possible opération militaire.",
+   "url": "https://fr.euronews.com/2026/12/29/cuba-defie-trump-qui-menace-de-poursuivre-les-frappes-americaines",
+   "when": "29 déc.",
+   "why": "Les États-Unis affirment avoir détruit lundi une installation militaire et des stocks présumés de drones, jugés menaçants pour leur sécurité.",
    "lieu": "La Havane",
    "pays": "CU",
    "geo": [
-    23.13,
-    -82.38
+    23.11,
+    -82.37
    ]
   },
   {
@@ -636,6 +636,156 @@
    "why": "Arrestations au Sénégal, interpellations en Turquie, texte répressif au Ghana : l’ONU décrit un durcissement.",
    "lieu": "Monde entier",
    "pays": "*"
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Sans routes mais connectés à l’avenir",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.rsi.ch/s/4328644",
+   "when": "29 déc.",
+   "why": "Quinten, village accessible seulement à pied ou par le lac, risquait de perdre son unique bateau ; la révolte de ses 45 habitants a stoppé cette coupe cantonale.",
+   "lieu": "Quinten",
+   "pays": "CH",
+   "geo": [
+    47.13,
+    9.21
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Un an après le drame: Crans-Montana laisse les soignants du CHUV épuisés",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.tdg.ch/crans-montana-les-soignants-du-chuv-ont-frole-la-rupture-462365231521",
+   "when": "29 déc.",
+   "why": "Les équipes ont réalisé plus de 300 interventions pour les victimes et racontent combien elles ont frôlé la rupture.",
+   "lieu": "Lausanne",
+   "pays": "CH",
+   "geo": [
+    46.52,
+    6.64
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Accès aux soins renforcé dans le canton de Neuchâtel pour les travailleuses du sexe",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.rts.ch/info/regions/neuchatel/2026/article/neuchatel-soins-renforces-pour-les-travailleuses-du-sexe-29461022.html",
+   "when": "29 déc.",
+   "why": "Dès le 1er janvier, l’hôpital neuchâtelois et deux partenaires leur ouvrent des consultations gynécologiques à tarif réduit en cas de symptômes préoccupants.",
+   "lieu": "Canton de Neuchâtel",
+   "pays": "CH",
+   "geo": [
+    46.99,
+    6.93
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "Plus d'un million de données dérobées chez Datasport",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.blick.ch/fr/suisse/datasport-plus-dun-million-de-donnees-derobees/76q5gk2",
+   "when": "29 déc.",
+   "why": "Noms, adresses et numéros IBAN : le vol touche environ 100 000 inscriptions et une base de plus d’un million de profils.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Le deuxième aéroport du Liban suscite l’optimisme quant à un possible élan économique",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost",
+   "when": "29 déc.",
+   "why": "Les habitants espèrent que l’ouverture de l’aéroport international René Moawad aidera une région délaissée.",
+   "lieu": "Nord du Liban",
+   "pays": "LB",
+   "geo": [
+    34.59,
+    36.01
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "À Sanaa, au Yémen, les enfants vivent dans la peur d’aller à l’école",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school",
+   "when": "29 déc.",
+   "why": "Face à l’intensification des frappes aériennes, des parents font passer la sécurité avant l’école.",
+   "lieu": "Sanaa",
+   "pays": "YE",
+   "geo": [
+    15.37,
+    44.19
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "Au large du Brésil, des chercheurs cartographient une forêt d'algues de 14 500 km² : c'est la plus grande forêt marine tropicale du monde, plus vaste que l'Île-de-France",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://www.futura-sciences.com/planete/actualites/bresil-chercheurs-cartographient-foret-algues-14-500-km2-cest-plus-grande-foret-marine-tropicale-monde-plus-vaste-ile-france-prf21-140225/",
+   "when": "29 déc.",
+   "why": "Près d’une décennie de recherches a révélé cet écosystème sous-marin et souligne l’importance de le préserver.",
+   "lieu": "Large du Brésil",
+   "pays": "BR",
+   "geo": [
+    -18.0,
+    -38.5
+   ]
+  },
+  {
+   "source": "Euronews",
+   "title": "Le fleuve Paraguay atteint des niveaux records et entraîne des évacuations en Alberdi",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://fr.euronews.com/video/2026/12/29/le-fleuve-paraguay-atteint-des-niveaux-records-et-entraine-des-evacuations-en-alberdi",
+   "when": "29 déc.",
+   "why": "Le pays a déclaré une catastrophe climatique nationale ; l’armée est déployée à cause des crues à Asunción et à Alberdi.",
+   "lieu": "Alberdi",
+   "pays": "PY",
+   "geo": [
+    -26.18,
+    -58.14
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Ils ont aidé à sauver des centaines de vies sur un ferry en train de couler et ont été les derniers secourus",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+   "when": "29 déc.",
+   "why": "Deux garde-côtes philippins sont distingués pour leur bravoure et leur détermination dans l’évacuation du navire, de nuit.",
+   "lieu": "Philippines",
+   "pays": "PH",
+   "geo": [
+    6.9,
+    122.07
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Sept morts dans une flambée de violences ethniques au Manipur, en Inde",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
+   "when": "29 déc.",
+   "why": "Un ancien chef du gouvernement de l’État demande des mesures après cette embuscade meurtrière.",
+   "lieu": "Manipur",
+   "pays": "IN",
+   "geo": [
+    24.8,
+    93.94
+   ]
   }
  ],
  "medias": [
