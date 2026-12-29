@@ -90,7 +90,7 @@ function dist(n){
   return n.pays===cc?km/1e5:km+1} // son propre pays passe toujours en premier
 // Régions du monde par code de pays ; un code absent de ces listes est en Asie ou en Océanie. verifier.py lit aussi cette ligne.
 const REGIONS={"Europe":"EU AD AL AM AT AX AZ BA BE BG BY CH CY CZ DE DK EE ES FI FO FR GB GE GG GI GR HR HU IE IM IS IT JE LI LT LU LV MC MD ME MK MT NL NO PL PT RO RS RU SE SI SK SM UA VA XK","Proche-Orient":"AE BH EG IL IQ IR JO KW LB OM PS QA SA SY TR YE","Afrique":"AO BF BI BJ BW CD CF CG CI CM CV DJ DZ EH ER ET GA GH GM GN GQ GW KE KM LR LS LY MA MG ML MR MU MW MZ NA NE NG RE RW SC SD SL SN SO SS ST SZ TD TG TN TZ UG YT ZA ZM ZW","Amériques":"AG AI AR AW BB BL BM BO BQ BR BS BZ CA CL CO CR CU CW DM DO EC FK GD GF GL GP GT GY HN HT JM KN KY LC MF MQ MS MX NI PA PE PM PR PY SR SV SX TC TT US UY VC VE VG VI"};
-const CENTRES={"Europe":[50,12],"Proche-Orient":[30,42],"Afrique":[3,20],"Amériques":[15,-85],"Asie et Océanie":[25,110]},MONDE='Monde entier';
+const ORDRE=['Europe','Amériques','Proche-Orient','Afrique','Asie et Océanie'],MONDE='Monde entier';
 const region=cc=>!cc||cc==='*'?MONDE:Object.keys(REGIONS).find(r=>REGIONS[r].split(' ').includes(cc))||'Asie et Océanie';
 const MOIS=['jan','fev','mar','avr','mai','juin','juil','aou','sep','oct','nov','dec'];
 function jour(n){ // « 25 déc. » → date ; l'année vient de l'édition affichée
@@ -98,10 +98,10 @@ function jour(n){ // « 25 déc. » → date ; l'année vient de l'édition affi
   if(i<0)return 0;const [y,mo]=cur.split('-').map(Number);return Date.UTC(i+1>mo?y-1:y,i,+m[1])}
 // Dans une région : du plus proche au plus lointain, puis du plus récent au plus ancien
 const near=l=>l.map(n=>({n,d:dist(n),j:jour(n)})).sort((a,b)=>(a.d===b.d?0:a.d-b.d)||b.j-a.j).map(x=>x.n);
-// Le pays du lecteur, puis sa région, puis les autres de la plus proche à la plus lointaine, le monde entier à la fin
+// Le pays du lecteur, puis sa région, puis les autres dans l'ordre choisi (ORDRE), le monde entier à la fin
 function regions(l){
   const [,cc]=loc==='auto'?autoPlace():byName(loc),home=region(cc),pays=new Intl.DisplayNames(['fr'],{type:'region'}).of(cc);
-  const far=r=>r===home?0:dist({geo:CENTRES[r]}),noms=[pays,...Object.keys(CENTRES).sort((a,b)=>far(a)-far(b)),MONDE];
+  const noms=[pays,...ORDRE.filter(r=>r===home),...ORDRE.filter(r=>r!==home),MONDE];
   return noms.map(r=>[r,l.filter(n=>(n.pays===cc?pays:region(n.pays))===r)])}
 $('loc').append(new Option('Automatique ('+autoPlace()[0]+')','auto'),...PLACES.map(p=>new Option(p[0],p[0])));$('loc').value=loc;
 $('loc').onchange=()=>{loc=$('loc').value;save('mm-loc',loc);draw()};
