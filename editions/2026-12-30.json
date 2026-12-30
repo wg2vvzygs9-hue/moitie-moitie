@@ -78,12 +78,12 @@
   },
   {
    "source": "Tribune de Genève",
-   "title": "Coûts des soins ambulatoires: Pourquoi les médecins de famille espéraient bien mieux du Tardoc",
+   "title": "Fuite de données: La Mobilière a vu les données de 700’000 clients tomber aux mains de pirates",
    "tone": "neg",
-   "topic": "Santé",
-   "url": "https://www.tdg.ch/tardoc-le-nouveau-tarif-medical-divise-les-medecins-suisses-851805931283",
-   "when": "29 déc.",
-   "why": "Un chirurgien cardiaque et un médecin de famille jugent le nouveau tarif médical et arrivent à la même conclusion.",
+   "topic": "Technologie",
+   "url": "https://www.tdg.ch/la-mobiliere-la-cyberattaque-touche-700000-clients-100257618357",
+   "when": "30 déc.",
+   "why": "L’assureur parlait d’abord de 10 000 personnes ; les mots de passe sont épargnés, mais des contrats et des sinistres ont pu être consultés.",
    "lieu": "Suisse",
    "pays": "CH",
    "geo": [
@@ -107,18 +107,18 @@
    ]
   },
   {
-   "source": "Tio (titre traduit)",
-   "title": "Le Covid relève la tête, mais les autotests se font rares",
+   "source": "Blick",
+   "title": "La grippe accélère en Suisse et frappe durement les plus de 65 ans",
    "tone": "neg",
    "topic": "Santé",
-   "url": "https://www.tio.ch/ticino/attualita/1970912/difficolta-autotest-farmacie-svizzera-ticinesi-covid-test",
-   "when": "29 déc.",
-   "why": "Les cas de coronavirus augmentent et l’autotest est difficile à trouver ; la pharmacienne cantonale dit n’avoir reçu aucun signalement des pharmacies tessinoises.",
-   "lieu": "Tessin",
+   "url": "https://www.blick.ch/fr/suisse/covid-la-grippe-accelere-et-frappe-durement-les-plus-de-65-ans/zezsn0r",
+   "when": "30 déc.",
+   "why": "L’OFSP a recensé 1406 nouveaux cas la semaine dernière, soit une hausse de 5,8 % ; le Tessin affiche le taux d’incidence le plus élevé.",
+   "lieu": "Suisse",
    "pays": "CH",
    "geo": [
-    46.3,
-    8.8
+    46.8,
+    8.2
    ]
   },
   {
@@ -212,18 +212,18 @@
    ]
   },
   {
-   "source": "Tribune de Genève",
-   "title": "Le duo Desplanches-Bonnet: En couple, ces deux médaillés olympiques se sont reconvertis ensemble",
+   "source": "RTS",
+   "title": "Les femmes d’agriculteurs bénéficieront d’une meilleure protection sociale dès le 1er janvier 2027",
    "tone": "pos",
    "topic": "Société",
-   "url": "https://www.tdg.ch/natation-desplanches-et-bonnet-lancent-leur-academie-a-geneve-706274911986",
+   "url": "https://www.rts.ch/info/suisse/2026/article/femmes-de-paysans-protection-sociale-obligatoire-des-2027-29462251.html",
    "when": "30 déc.",
-   "why": "Jérémy Desplanches et Charlotte Bonnet ont lancé une académie de natation ouverte à tous, avec l’idée de transmettre leur passion.",
-   "lieu": "Genève",
+   "why": "Une assurance en cas de maladie ou d’accident du partenaire sera obligatoire pour obtenir la totalité des paiements directs.",
+   "lieu": "Suisse",
    "pays": "CH",
    "geo": [
-    46.2,
-    6.15
+    46.8,
+    8.2
    ]
   },
   {
@@ -257,14 +257,14 @@
    ]
   },
   {
-   "source": "Radio-Canada",
-   "title": "Kiev attaquée quelques heures avant la trêve du Nouvel An",
+   "source": "Le Devoir",
+   "title": "L’Ukraine et la Russie s’échangent des frappes meurtrières avant la trêve du Nouvel An",
    "tone": "neg",
    "topic": "Monde",
-   "url": "https://ici.radio-canada.ca/article/info/2310360/attaques-kiev-ukraine-veille-treve-nouvel-an",
+   "url": "https://www.ledevoir.com/monde/europe/1035467/ukraine-russie-echangent-frappes-meurtrieres-avant-treve-nouvel-an",
    "when": "30 déc.",
-   "why": "Des explosions ont retenti à Kiev mercredi matin, à quelques heures de la trêve.",
-   "lieu": "Kiev",
+   "why": "Une frappe de Kiev dans la région russe de Koursk a notamment fait dix morts et 27 blessés.",
+   "lieu": "Ukraine et Russie",
    "pays": "UA",
    "geo": [
     50.45,
@@ -272,15 +272,15 @@
    ]
   },
   {
-   "source": "RTBF",
-   "title": "Grève dans les prisons : Fin du mouvement de grogne dans les prisons belges",
+   "source": "Vert",
+   "title": "«Une étape porteuse d’espoir» : la majorité des produits issus de la déforestation interdits dans l’Union européenne",
    "tone": "pos",
-   "topic": "Société",
-   "url": "https://www.rtbf.be/article/greve-dans-les-prisons-fin-du-mouvement-de-grogne-dans-les-prisons-belges-11835765",
-   "when": "29 déc.",
-   "why": "La grève avait été lancée par les syndicats ACOD/CGSP et VSOA/SLFP ; le syndicat chrétien n’avait pas suivi.",
-   "lieu": "Belgique",
-   "pays": "BE",
+   "topic": "Climat",
+   "url": "https://vert.eco/biodiversite/une-etape-porteuse-despoir-la-majorite-des-produits-issus-de-la-deforestation-interdits-dans-lunion-europeenne/",
+   "when": "30 déc.",
+   "why": "La loi européenne contre la déforestation importée entre en vigueur ce mercredi, même si certains secteurs en sont exemptés.",
+   "lieu": "Europe",
+   "pays": "EU",
    "geo": [
     50.85,
     4.35
@@ -468,12 +468,12 @@
   },
   {
    "source": "BBC (titre traduit)",
-   "title": "Quatre morts après des tempêtes dans le nord-est des États-Unis, la côte ouest se prépare à des intempéries",
+   "title": "Six morts dans la tempête sur la côte est des États-Unis, la côte ouest se prépare à son tour à des perturbations",
    "tone": "neg",
    "topic": "Climat",
    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
    "when": "30 déc.",
-   "why": "Une partie de l’est du pays, déjà touchée la semaine dernière, fait face à des coupures de courant et à des routes inondées.",
+   "why": "Des régions de l’est du pays ont subi des coupures de courant, des chutes d’arbres et des routes perturbées.",
    "lieu": "Nord-est des États-Unis",
    "pays": "US",
    "geo": [
@@ -542,29 +542,29 @@
    ]
   },
   {
-   "source": "AllAfrica",
-   "title": "Congo-Brazzaville: Danse - Le kiebé - Kiebé compté parmi la richesse culturelle de l'humanité",
+   "source": "France 24",
+   "title": "Namibie : des enfants atteints de bec-de-lièvre opérés gratuitement",
    "tone": "pos",
-   "topic": "Culture",
-   "url": "https://fr.allafrica.com/stories/202612290403.html",
-   "when": "29 déc.",
-   "why": "Cette danse initiatique a été inscrite le 3 décembre au patrimoine culturel immatériel de l’humanité par l’Unesco.",
-   "lieu": "Congo-Brazzaville",
-   "pays": "CG",
+   "topic": "Santé",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-namibie-des-enfants-atteints-de-bec-de-li%C3%A8vre-op%C3%A9r%C3%A9s-gratuitement",
+   "when": "30 déc.",
+   "why": "À Windhoek, une fondation opère des enfants nés avec une fente labio-palatine, une malformation qui peut encore les exposer au rejet.",
+   "lieu": "Windhoek",
+   "pays": "NA",
    "geo": [
-    -1.0,
-    15.5
+    -22.56,
+    17.08
    ]
   },
   {
-   "source": "AllAfrica",
-   "title": "Congo-Kinshasa: Nord-Kivu - 26 des 27 aires de santé de Beni touchées par l'épidémie d'Ebola",
+   "source": "France 24",
+   "title": "\"Ils m'ont aspergée d'essence\" : en RD Congo, les agressions de soignants d'Ebola en hausse",
    "tone": "neg",
    "topic": "Santé",
-   "url": "https://fr.allafrica.com/stories/202612290425.html",
-   "when": "29 déc.",
-   "why": "Près de 1700 cas et 213 guérisons ont été enregistrés en six mois dans cette zone.",
-   "lieu": "Beni",
+   "url": "https://www.france24.com/fr/afrique/20261230-aspergee-essence-rdc-agressions-soignants-ebola-hausse",
+   "when": "30 déc.",
+   "why": "Des soignants ont été agressés pendant les fêtes au Nord-Kivu ; le manque de confiance envers les autorités sanitaires freine la lutte contre l’épidémie.",
+   "lieu": "Nord-Kivu",
    "pays": "CD",
    "geo": [
     0.49,
@@ -602,13 +602,13 @@
    ]
   },
   {
-   "source": "Good News Network (titre traduit)",
-   "title": "Un joueur de baseball transforme ses coups sûrs de 2026 en soutien aux enfants handicapés",
+   "source": "BBC (titre traduit)",
+   "title": "La Corée du Sud s’apprête à finir l’année sans aucune adoption à l’étranger, une première en 70 ans",
    "tone": "pos",
    "topic": "Société",
-   "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-   "when": "29 déc.",
-   "why": "Jung Hoo Lee a tenu sa promesse de dons, avec un geste supplémentaire, en faveur d’un centre de réadaptation sud-coréen.",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+   "when": "30 déc.",
+   "why": "Depuis les années 1950, le pays a envoyé quelque 170 000 enfants et bébés à l’étranger pour y être adoptés.",
    "lieu": "Corée du Sud",
    "pays": "KR",
    "geo": [
