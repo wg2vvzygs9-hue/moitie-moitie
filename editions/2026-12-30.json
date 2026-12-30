@@ -1,0 +1,754 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "source": "Le Temps",
+   "title": "L’aéroport de Lugano est prêt au redécollage, laissant entrevoir le retour d’une liaison directe avec Genève",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.letemps.ch/suisse/tessin/l-aeroport-de-lugano-est-pret-au-redecollage-laissant-entrevoir-le-retour-d-une-liaison-directe-avec-geneve",
+   "when": "29 déc.",
+   "why": "La concession est renouvelée pour trente ans et la ville envisage un partenariat public-privé pour relancer les vols réguliers ; le projet est critiqué à gauche.",
+   "lieu": "Lugano",
+   "pays": "CH",
+   "geo": [
+    46.0,
+    8.91
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Moins de pluie, plus de chaleur : le bilan de 2026",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.rsi.ch/s/4350775",
+   "when": "29 déc.",
+   "why": "En avril, il n’est tombé qu’un quart des précipitations attendues ; les bassins d’accumulation sont aussi à un niveau plus bas qu’en 2025.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "La collégiale de Berne a désormais un jumeau numérique",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.bernerzeitung.ch/berner-muenster-3-d-modell-aus-20000-drohnenbildern-425701102134",
+   "when": "29 déc.",
+   "why": "Réalisé au laser et avec 20 000 images de drone, le modèle en 3D facilite les rénovations et doit aider les pompiers à agir plus vite en cas d’urgence.",
+   "lieu": "Berne",
+   "pays": "CH",
+   "geo": [
+    46.947,
+    7.451
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Cyberattaques dopées à l’IA: Numérisation des services: l’État de Genève se met en stand-by",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.tdg.ch/cyberattaques-geneve-met-ses-services-en-ligne-en-pause-411759657500",
+   "when": "29 déc.",
+   "why": "Le canton a temporairement fermé la plupart de ses sites, ce qui laisse les usagers sans réponse.",
+   "lieu": "Genève",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    6.15
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "Comment un petit établissement pour personnes âgées reste rentable avec seulement 21 lits",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.bernerzeitung.ch/daendlikerhaus-ranflueh-altersheim-trotzt-personalmangel-862237601374",
+   "when": "30 déc.",
+   "why": "À la tête de la maison depuis 27 ans, Erich Hurni obtient de bons résultats ; une succession préparée tôt doit garantir l’indépendance de l’établissement.",
+   "lieu": "Ranflüh (BE)",
+   "pays": "CH",
+   "geo": [
+    46.97,
+    7.76
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Coûts des soins ambulatoires: Pourquoi les médecins de famille espéraient bien mieux du Tardoc",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.tdg.ch/tardoc-le-nouveau-tarif-medical-divise-les-medecins-suisses-851805931283",
+   "when": "29 déc.",
+   "why": "Un chirurgien cardiaque et un médecin de famille jugent le nouveau tarif médical et arrivent à la même conclusion.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "laRegione (titre traduit)",
+   "title": "Le Casino de Lugano rejoint le projet des « boîtes orange »",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.laregione.ch/cantone/luganese/1970862/il-casino-aderisce-al-progetto-cassette-arancioni",
+   "when": "29 déc.",
+   "why": "La maison de jeu contribue à diffuser des outils de proximité et de contact pour les personnes victimes de violences ou d’abus.",
+   "lieu": "Lugano",
+   "pays": "CH",
+   "geo": [
+    46.0,
+    8.95
+   ]
+  },
+  {
+   "source": "Tio (titre traduit)",
+   "title": "Le Covid relève la tête, mais les autotests se font rares",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.tio.ch/ticino/attualita/1970912/difficolta-autotest-farmacie-svizzera-ticinesi-covid-test",
+   "when": "29 déc.",
+   "why": "Les cas de coronavirus augmentent et l’autotest est difficile à trouver ; la pharmacienne cantonale dit n’avoir reçu aucun signalement des pharmacies tessinoises.",
+   "lieu": "Tessin",
+   "pays": "CH",
+   "geo": [
+    46.3,
+    8.8
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "«Ma sœur aurait été très touchée de voir cet immense élan de solidarité»",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.blick.ch/fr/suisse/romande/drame-de-crans-montana-la-famille-de-dalia-cree-une-fondation/dz9gklr",
+   "when": "29 déc.",
+   "why": "La famille de Dalia, disparue dans l’incendie de Crans-Montana, a créé une fondation pour soutenir les jeunes touchés par le drame.",
+   "lieu": "Crans-Montana",
+   "pays": "CH",
+   "geo": [
+    46.31,
+    7.48
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Grisons : des manquements dans 37 % des contrôles anti-incendie",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.rsi.ch/s/4347109",
+   "when": "28 déc.",
+   "why": "L’assurance immobilière a mené 5000 inspections en 2026 : aucune fermeture totale, mais des sorties de secours bloquées et un manque de sensibilisation.",
+   "lieu": "Grisons",
+   "pays": "CH",
+   "geo": [
+    46.66,
+    9.6
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Commerce en ligne suisse: DeinDeal renaîtra en mars 2027 grâce à un entrepreneur vaudois",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.tdg.ch/deindeal-un-entrepreneur-vaudois-rachete-le-site-301203197591",
+   "when": "29 déc.",
+   "why": "Le Morgien Gabriel Burger a racheté les marques DeinDeal et My Store ; les gestes promis pour les anciennes commandes restent à préciser.",
+   "lieu": "Morges",
+   "pays": "CH",
+   "geo": [
+    46.51,
+    6.5
+   ]
+  },
+  {
+   "source": "24 heures",
+   "title": "Travail et santé: Lausanne renonce à tester la semaine de quatre jours pour son personnel",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.24heures.ch/lausanne-la-ville-renonce-a-tester-la-semaine-de-quatre-jours-878935674099",
+   "when": "29 déc.",
+   "why": "La Ville craint que cette mesure, proposée par les Verts, crée des inégalités entre services et augmente la charge de travail.",
+   "lieu": "Lausanne",
+   "pays": "CH",
+   "geo": [
+    46.52,
+    6.63
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "Migros, Coop, Aldi, Lidl: quelles baisses de prix nous attendent en 2027?",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.blick.ch/fr/suisse/suisse-aldi-migros-et-coop-promettent-des-prix-bas-en-2027/p1swnjq",
+   "when": "29 déc.",
+   "why": "Les grandes enseignes ont multiplié les baisses de prix en 2026 ; leurs dirigeants disent ce qu’ils promettent pour 2027.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.2
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "La justice confirme les sanctions contre une banque genevoise",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.blick.ch/fr/suisse/romande/finma-la-justice-confirme-les-sanctions-contre-une-banque-genevoise/bmhc6gv",
+   "when": "29 déc.",
+   "why": "Le Tribunal administratif fédéral maintient l’essentiel des restrictions imposées à la banque CBH pour des carences dans la lutte contre le blanchiment.",
+   "lieu": "Genève",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    6.15
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Le duo Desplanches-Bonnet: En couple, ces deux médaillés olympiques se sont reconvertis ensemble",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.tdg.ch/natation-desplanches-et-bonnet-lancent-leur-academie-a-geneve-706274911986",
+   "when": "30 déc.",
+   "why": "Jérémy Desplanches et Charlotte Bonnet ont lancé une académie de natation ouverte à tous, avec l’idée de transmettre leur passion.",
+   "lieu": "Genève",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    6.15
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Près d’un million pour faire face aux tensions liées au crack à Zurich",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.rts.ch/info/regions/autres-cantons/2026/article/zurich-920-000-francs-face-aux-tensions-liees-au-crack-29461772.html",
+   "when": "29 déc.",
+   "why": "La Ville prévoit cette année plus de 920’000 francs pour renforcer la sécurité dans plusieurs quartiers touchés par la consommation de crack.",
+   "lieu": "Zurich",
+   "pays": "CH",
+   "geo": [
+    47.37,
+    8.54
+   ]
+  },
+  {
+   "source": "Euronews",
+   "title": "Le moulin à papier historique Richard-de-Bas perpétue un savoir-faire vieux de plusieurs siècles",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://fr.euronews.com/video/2026/12/29/le-moulin-a-papier-historique-richard-de-bas-perpetue-un-savoir-faire-vieux-de-plusieurs-s",
+   "when": "29 déc.",
+   "why": "Au centre de la France, il fabrique du papier comme au XVe siècle, avec des feuilles prisées des artistes et des archives historiques.",
+   "lieu": "Ambert",
+   "pays": "FR",
+   "geo": [
+    45.55,
+    3.74
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Kiev attaquée quelques heures avant la trêve du Nouvel An",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://ici.radio-canada.ca/article/info/2310360/attaques-kiev-ukraine-veille-treve-nouvel-an",
+   "when": "30 déc.",
+   "why": "Des explosions ont retenti à Kiev mercredi matin, à quelques heures de la trêve.",
+   "lieu": "Kiev",
+   "pays": "UA",
+   "geo": [
+    50.45,
+    30.52
+   ]
+  },
+  {
+   "source": "RTBF",
+   "title": "Grève dans les prisons : Fin du mouvement de grogne dans les prisons belges",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.rtbf.be/article/greve-dans-les-prisons-fin-du-mouvement-de-grogne-dans-les-prisons-belges-11835765",
+   "when": "29 déc.",
+   "why": "La grève avait été lancée par les syndicats ACOD/CGSP et VSOA/SLFP ; le syndicat chrétien n’avait pas suivi.",
+   "lieu": "Belgique",
+   "pays": "BE",
+   "geo": [
+    50.85,
+    4.35
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Espagne : les logements renchérissent au rythme le plus rapide en 20 ans et dépassent les prix de la bulle",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://elpais.com/economia/vivienda/2026-12-30/las-casas-se-encarecen-al-mayor-ritmo-en-20-anos-y-superan-los-precios-de-la-burbuja.html",
+   "when": "30 déc.",
+   "why": "Le mètre carré vaut en moyenne 2177 euros selon Tinsa, un record, et de nouvelles hausses sont attendues en 2027.",
+   "lieu": "Espagne",
+   "pays": "ES",
+   "geo": [
+    40.42,
+    -3.7
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "Un garçon garde pendant trois ans dans sa chambre un silex ramassé sur une plage anglaise : le conservateur d'un musée a su tout de suite qui l'avait taillé",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-garcon-garde-pendant-trois-ans-chambre-silex-ramasse-plage-anglaise-conservateur-musee-su-tout-suite-avait-taille-prf21-140282/",
+   "when": "29 déc.",
+   "why": "Une visite au musée a révélé à Ben Witten que son caillou était un outil taillé il y a plusieurs dizaines de milliers d’années.",
+   "lieu": "Angleterre",
+   "pays": "GB",
+   "geo": [
+    50.82,
+    -0.4
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Espagne : le PP et Vox réduisent de 40 à 80 % les sanctions pour pollution de la Mar Menor",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-29/pp-y-vox-rebajan-las-sanciones-por-contaminar-el-mar-menor-entre-un-40-y-un-80.html",
+   "when": "29 déc.",
+   "why": "La modification de la loi répond à une exigence de Vox pour soutenir le budget régional de Murcie.",
+   "lieu": "Mar Menor (Murcie)",
+   "pays": "ES",
+   "geo": [
+    37.73,
+    -0.78
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Un refuge pour la faune en hommage à un agriculteur",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o",
+   "when": "29 déc.",
+   "why": "Le projet de la ferme de Bere Marsh, près de Shillingstone, honore la mémoire de l’éleveur John Hawtin.",
+   "lieu": "Shillingstone",
+   "pays": "GB",
+   "geo": [
+    50.9,
+    -2.25
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Allemagne : les musulmans de Velten vont perdre leur lieu de prière après une résolution de l’AfD",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution",
+   "when": "30 déc.",
+   "why": "Des responsables musulmans et chrétiens critiquent la décision du conseil municipal de mettre fin au bail.",
+   "lieu": "Velten",
+   "pays": "DE",
+   "geo": [
+    52.69,
+    13.18
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "La Californie va forcer les entreprises à mettre leur clientèle en contact avec un interlocuteur humain",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.rts.ch/info/economie/2026/article/services-client-la-californie-oblige-a-garantir-un-acces-a-un-interlocuteur-humain-29461939.html",
+   "when": "29 déc.",
+   "why": "Dès le 1er janvier, elles devront le faire pour les clients qui le souhaitent, sous peine d’amende ; en Suisse, des élus demandent une garantie semblable.",
+   "lieu": "Californie",
+   "pays": "US",
+   "geo": [
+    38.58,
+    -121.49
+   ]
+  },
+  {
+   "source": "Euronews",
+   "title": "Cuba : Guterres accuse Washington de violer le droit international",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://fr.euronews.com/2026/12/29/cuba-les-frappes-americaines-ont-viole-le-droit-international-affirme-le-chef-de-lonu",
+   "when": "29 déc.",
+   "why": "L’attaque contre La Havane a suscité de nombreuses condamnations et des manifestations dans plusieurs grandes villes européennes.",
+   "lieu": "La Havane",
+   "pays": "CU",
+   "geo": [
+    23.13,
+    -82.38
+   ]
+  },
+  {
+   "source": "Le Devoir",
+   "title": "Ottawa renforce son régime de sanctions contre les violations des droits de la personne à l’étranger",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://www.ledevoir.com/politique/canada/1035434/ottawa-renforce-regime-sanctions-contre-violations-droits-personne-etranger",
+   "when": "29 déc.",
+   "why": "Les libéraux ont soutenu, après quelques modifications, ce projet de loi proposé par un député conservateur.",
+   "lieu": "Ottawa",
+   "pays": "CA",
+   "geo": [
+    45.42,
+    -75.7
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Guatemala : nouveau procès contre le journaliste José Rubén Zamora pour entrave présumée à la justice",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://elpais.com/america/2026-12-29/nuevo-juicio-contra-el-periodista-jose-ruben-zamora-por-presunta-obstruccion-de-la-justicia-en-guatemala.html",
+   "when": "29 déc.",
+   "why": "Le fondateur d’elPeriódico se dit « surpris » : quelques jours plus tôt, le même tribunal avait classé une accusation portant sur des documents falsifiés.",
+   "lieu": "Guatemala",
+   "pays": "GT",
+   "geo": [
+    14.63,
+    -90.51
+   ]
+  },
+  {
+   "source": "Le Devoir",
+   "title": "Le re-renouveau des veillées de danse traditionnelle",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.ledevoir.com/culture/danse/1035236/re-renouveau-veillees-danse-traditionnelle",
+   "when": "29 déc.",
+   "why": "Le trad « vit de belles années » et attire de nouveaux danseurs.",
+   "lieu": "Québec",
+   "pays": "CA",
+   "geo": [
+    46.81,
+    -71.21
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Société canadienne du sang : « appel urgent » aux dons après une faille de cybersécurité",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://ici.radio-canada.ca/article/info/2310249/don-sang-cybersecurite-societe-canadienne",
+   "when": "29 déc.",
+   "why": "La faille, survenue la semaine dernière, rend impossible la prise de rendez-vous en ligne.",
+   "lieu": "Canada",
+   "pays": "CA",
+   "geo": [
+    45.42,
+    -75.7
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "La NASA commence à tester la fusée d’Artemis 3",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://elpais.com/ciencia/2026-12-29/la-nasa-empieza-a-probar-el-cohete-de-artemis-3.html",
+   "when": "29 déc.",
+   "why": "Le lanceur, à moitié assemblé, a été amené sur le pas de tir pour prévenir les fuites d’hydrogène qui avaient retardé les deux missions précédentes.",
+   "lieu": "Cap Canaveral",
+   "pays": "US",
+   "geo": [
+    28.6,
+    -80.6
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Quatre morts après des tempêtes dans le nord-est des États-Unis, la côte ouest se prépare à des intempéries",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+   "when": "30 déc.",
+   "why": "Une partie de l’est du pays, déjà touchée la semaine dernière, fait face à des coupures de courant et à des routes inondées.",
+   "lieu": "Nord-est des États-Unis",
+   "pays": "US",
+   "geo": [
+    41.5,
+    -73.5
+   ]
+  },
+  {
+   "source": "France 24",
+   "title": "Congo-Brazzaville : deux figures de l'opposition, Mokoko et Okombi Salissa, libérées",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
+   "when": "30 déc.",
+   "why": "Condamnés en 2018 et 2019 à vingt ans de prison, ils auraient bénéficié d’une grâce présidentielle, selon un de leurs avocats.",
+   "lieu": "Brazzaville",
+   "pays": "CG",
+   "geo": [
+    -4.27,
+    15.27
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Mali: Nouvelle vague d'«arrestations» par la sécurité d'État",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://fr.allafrica.com/stories/202612290182.html",
+   "when": "29 déc.",
+   "why": "Depuis début décembre, des personnalités civiles et militaires sont détenues dans des lieux inconnus, hors de toute procédure judiciaire légale, rapporte RFI.",
+   "lieu": "Bamako",
+   "pays": "ML",
+   "geo": [
+    12.64,
+    -8.0
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Des briquettes à l’énergie solaire, et maintenant l’IA : comment un séchoir combat le gaspillage alimentaire en Ouganda",
+   "tone": "pos",
+   "topic": "Technologie",
+   "url": "https://elpais.com/planeta-futuro/2026-12-30/de-las-briquetas-a-la-energia-solar-y-ahora-la-ia-como-un-secador-de-alimentos-combate-el-desperdicio-en-uganda.html",
+   "when": "30 déc.",
+   "why": "L’ingénieur Lawrence Okettayot améliore sa machine, qui déshydrate fruits et légumes pour mieux conserver les récoltes et réduire les pertes.",
+   "lieu": "Ouganda",
+   "pays": "UG",
+   "geo": [
+    0.35,
+    32.58
+   ]
+  },
+  {
+   "source": "AllAfrica (titre traduit)",
+   "title": "Soudan : le PAM aide moins de personnes, faute de financement",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://allafrica.com/stories/202612300001.html",
+   "when": "30 déc.",
+   "why": "Le mois dernier, le Programme alimentaire mondial a dû réduire son aide à 900 000 personnes, y compris dans des zones menacées de famine.",
+   "lieu": "Soudan",
+   "pays": "SD",
+   "geo": [
+    15.5,
+    32.56
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Congo-Brazzaville: Danse - Le kiebé - Kiebé compté parmi la richesse culturelle de l'humanité",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://fr.allafrica.com/stories/202612290403.html",
+   "when": "29 déc.",
+   "why": "Cette danse initiatique a été inscrite le 3 décembre au patrimoine culturel immatériel de l’humanité par l’Unesco.",
+   "lieu": "Congo-Brazzaville",
+   "pays": "CG",
+   "geo": [
+    -1.0,
+    15.5
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Congo-Kinshasa: Nord-Kivu - 26 des 27 aires de santé de Beni touchées par l'épidémie d'Ebola",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://fr.allafrica.com/stories/202612290425.html",
+   "when": "29 déc.",
+   "why": "Près de 1700 cas et 213 guérisons ont été enregistrés en six mois dans cette zone.",
+   "lieu": "Beni",
+   "pays": "CD",
+   "geo": [
+    0.49,
+    29.47
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "On pensait que la retraite isolait les seniors : une étude sur 7 434 personnes suivies près de 20 ans le dément",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.futura-sciences.com/sante/actualites/psychologie-on-pensait-retraite-isolait-seniors-etude-7-434-personnes-suivies-pres-20-ans-dement-k8p9-140496/",
+   "when": "29 déc.",
+   "why": "Selon l’université Monash, la solitude intense dont souffrent 17,5 % des seniors australiens n’est pas liée au départ à la retraite.",
+   "lieu": "Melbourne",
+   "pays": "AU",
+   "geo": [
+    -37.91,
+    145.13
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "La Corée du Nord a volé un montant record de 7 milliards de dollars en cryptomonnaies en 2026, selon le renseignement sud-coréen",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+   "when": "30 déc.",
+   "why": "Ce total comprend le piratage de Binance en octobre ; Séoul s’attend l’an prochain à des attaques menées avec l’IA.",
+   "lieu": "Corée du Nord",
+   "pays": "KP",
+   "geo": [
+    39.03,
+    125.75
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Un joueur de baseball transforme ses coups sûrs de 2026 en soutien aux enfants handicapés",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+   "when": "29 déc.",
+   "why": "Jung Hoo Lee a tenu sa promesse de dons, avec un geste supplémentaire, en faveur d’un centre de réadaptation sud-coréen.",
+   "lieu": "Corée du Sud",
+   "pays": "KR",
+   "geo": [
+    37.57,
+    126.98
+   ]
+  },
+  {
+   "source": "The Japan Times (titre traduit)",
+   "title": "La Chine continue d’« étendre et moderniser agressivement » son arsenal nucléaire, selon le Pentagone",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
+   "when": "30 déc.",
+   "why": "Le rapport annuel américain laisse toutefois entrevoir un ralentissement : l’estimation de 1000 ogives d’ici à 2030 devient incertaine.",
+   "lieu": "Chine",
+   "pays": "CN",
+   "geo": [
+    39.9,
+    116.4
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Mission réussie pour la réparation à l'extérieur de la Station spatiale internationale",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://www.rts.ch/info/monde/2026/article/iss-mission-de-reparation-reussie-29462091.html",
+   "when": "29 déc.",
+   "why": "Lors d’une troisième sortie en quelques jours, deux astronautes ont achevé la réparation d’un système de refroidissement défectueux.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Les attaques aériennes et de drones représentent déjà quatre épisodes de violence politique sur dix dans le monde",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://elpais.com/internacional/2026-12-30/los-ataques-aereos-y-con-drones-ya-suponen-cuatro-de-cada-diez-episodios-de-violencia-politica-en-el-mundo.html",
+   "when": "30 déc.",
+   "why": "L’indice des conflits d’Acled relève 16 % de violence en plus en un an, avec des attaques visant de plus en plus réseaux électriques, aéroports et raffineries.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "De nouvelles couveuses bon marché ont sauvé des milliers de nouveau-nés dans 37 pays",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+   "when": "29 déc.",
+   "why": "Portable et économe en énergie, l’IncuNest est conçu pour les hôpitaux des pays à revenu faible ou intermédiaire.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "RTS",
+   "title": "Google indique que les codes de deux de ses modèles d'intelligence artificielle ont été piratés",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.rts.ch/info/sciences-tech/2026/article/google-les-codes-de-deux-modeles-d-ia-gemini-pirates-29462209.html",
+   "when": "30 déc.",
+   "why": "Un pirate a copié à Noël des secrets de fabrication de ces modèles ; l’ampleur du vol reste inconnue.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "Futura",
+   "title": "On le croyait chaotique : ce cancer du cerveau suit en fait des trajectoires prévisibles, montrent des chercheurs",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.futura-sciences.com/sante/actualites/cancer-cerveau-on-croyait-chaotique-ce-cancer-cerveau-suit-fait-trajectoires-previsibles-montrent-chercheurs-k8p9-140493/",
+   "when": "29 déc.",
+   "why": "Le glioblastome résiste aux traitements parce que ses cellules changent sans cesse d’état ; la découverte a été publiée dans Nature.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Succession d’António Guterres: Sans capitaine, l’ONU s’enfonce un peu plus dans la crise",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.tdg.ch/guterres-sans-capitaine-lonu-senfonce-un-peu-plus-dans-la-crise-252684915683",
+   "when": "29 déc.",
+   "why": "Des experts craignent qu’un secrétaire général sans poids politique n’accélère la marginalisation des agences onusiennes.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "The Conversation",
+   "title": "L’ONU prépare une convention historique pour une fiscalité mondiale plus juste",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://theconversation.com/lonu-prepare-une-convention-historique-pour-une-fiscalite-mondiale-plus-juste-298177",
+   "when": "29 déc.",
+   "why": "Le but est de lutter contre l’évasion fiscale des multinationales et des grandes fortunes.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "The Japan Times (titre traduit)",
+   "title": "D’anciens chercheurs d’OpenAI et d’Anthropic décrivent un abaissement des normes de sécurité, selon des documents judiciaires",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.japantimes.co.jp/business/2026/12/30/tech/openai-anthropic-researchers-safety/",
+   "when": "29 déc.",
+   "why": "Ils affirment que de grandes entreprises d’IA ont renoncé à des examens de sécurité et sont discrètement revenues sur des engagements.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  }
+ ],
+ "medias": [
+  "RTS",
+  "Le Temps",
+  "Heidi.news",
+  "Tribune de Genève",
+  "24 heures",
+  "Blick",
+  "Berner Zeitung",
+  "Südostschweiz",
+  "RSI",
+  "laRegione",
+  "Tio",
+  "Watson",
+  "France 24",
+  "Euronews",
+  "RTBF",
+  "Radio-Canada",
+  "Le Devoir",
+  "ONU Info",
+  "Vert",
+  "Futura",
+  "The Conversation",
+  "BBC",
+  "BBC Afrique",
+  "DW",
+  "Al Jazeera",
+  "Good News Network",
+  "El País",
+  "The Japan Times",
+  "AllAfrica"
+ ]
+}
