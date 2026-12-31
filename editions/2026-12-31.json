@@ -77,18 +77,18 @@
    ]
   },
   {
-   "source": "RTS",
-   "title": "Les stations de ski suisses débordées par l'affluence après Noël",
+   "source": "Le Temps",
+   "title": "La tempête Eric va balayer la Suisse: des vents violents et chutes de neige massives sont attendus jusqu’à samedi",
    "tone": "neg",
-   "topic": "Société",
-   "url": "https://www.rts.ch/info/suisse/2026/article/stations-de-ski-suisses-debordees-par-l-affluence-apres-noel-29462397.html",
-   "when": "30 déc.",
-   "why": "Plusieurs domaines ont demandé mardi aux visiteurs de rester chez eux ; l'affluence est retombée mercredi.",
-   "lieu": "Suisse",
+   "topic": "Climat",
+   "url": "https://www.letemps.ch/suisse/la-tempete-eric-va-balayer-la-suisse-des-vents-violents-et-chutes-de-neige-massives-sont-attendus-jusqu-a-samedi",
+   "when": "31 déc.",
+   "why": "Une alerte de niveau 4 sur 5 vise le Jura et Bâle-Campagne ; jusqu'à 140 centimètres de neige fraîche sont possibles dans les Alpes.",
+   "lieu": "Jura et Bâle-Campagne",
    "pays": "CH",
    "geo": [
-    46.8,
-    8.23
+    47.36,
+    7.34
    ]
   },
   {
@@ -182,18 +182,18 @@
    ]
   },
   {
-   "source": "RSI (titre traduit)",
-   "title": "Casa Marta et les fêtes : un soutien dans un moment difficile",
+   "source": "Tio (titre traduit)",
+   "title": "Record de nouvelles entreprises en Suisse, le Tessin mène la croissance",
    "tone": "pos",
-   "topic": "Société",
-   "url": "https://www.rsi.ch/s/4352443",
-   "when": "30 déc.",
-   "why": "Dans les centres de premier accueil, de petits gestes aident les hôtes en difficulté à traverser la période de Noël.",
-   "lieu": "Bellinzone",
+   "topic": "Économie",
+   "url": "https://www.tio.ch/ticino/economia/1971203/svizzera-imprese-ticino-commercio-crescita-record",
+   "when": "31 déc.",
+   "why": "Le Tessin enregistre une hausse record de 8,3 %, avec 2470 nouvelles entreprises inscrites au registre du commerce.",
+   "lieu": "Tessin",
    "pays": "CH",
    "geo": [
-    46.19,
-    9.02
+    46.2,
+    8.95
    ]
   },
   {
@@ -212,43 +212,43 @@
    ]
   },
   {
-   "source": "Berner Zeitung (titre traduit)",
-   "title": "Atelier créatif pour les jeunes : ici, on fait soi-même au lieu de regarder",
+   "source": "Le Temps",
+   "title": "Malgré un éboulement, le percement du second tube du Gothard avance",
    "tone": "pos",
    "topic": "Société",
-   "url": "https://www.bernerzeitung.ch/hip-hop-center-bern-jugendliche-duerfen-fehler-machen-679146582962",
+   "url": "https://www.letemps.ch/suisse/malgre-un-eboulement-le-percement-du-second-tube-du-gothard-avance",
    "when": "31 déc.",
-   "why": "Au Hip-Hop-Center de Berne, des jeunes trouvent les moyens de réaliser leurs propres idées, même sans résultat parfait.",
-   "lieu": "Berne",
+   "why": "Après un an d'arrêt, les travaux ont repris à plein régime au Tessin ; l'ouverture à la circulation reste prévue en 2030.",
+   "lieu": "Airolo",
    "pays": "CH",
    "geo": [
-    46.95,
-    7.45
+    46.53,
+    8.61
    ]
   },
   {
-   "source": "RTS",
-   "title": "La Liberté, La Gruyère et La Broye Hebdo fusionnent leurs rédactions dès le 1er janvier",
+   "source": "Blick",
+   "title": "Places de jeux et cours d'école contaminées aux pesticides",
    "tone": "neg",
-   "topic": "Culture",
-   "url": "https://www.rts.ch/info/regions/fribourg/2026/article/la-liberte-la-gruyere-et-la-broye-hebdo-fusionnent-leurs-redactions-29460578.html",
-   "when": "28 déc.",
-   "why": "Cette unification des trois titres de St-Paul Médias fait suite aux licenciements annoncés en juillet.",
-   "lieu": "Fribourg",
+   "topic": "Santé",
+   "url": "https://www.blick.ch/fr/suisse/suissse-places-de-jeux-et-cours-decole-bourrees-de-pesticides/04zd38n",
+   "when": "31 déc.",
+   "why": "Des résidus ont été détectés sur 74 % des 92 lieux étudiés dans quatre régions suisses, surtout près des zones agricoles ou viticoles.",
+   "lieu": "Suisse",
    "pays": "CH",
    "geo": [
-    46.8,
-    7.16
+    47.37,
+    8.54
    ]
   },
   {
-   "source": "RTS",
-   "title": "Une nouvelle trêve entre Kiev et Moscou pour le Nouvel An, après des frappes meurtrières",
+   "source": "DW (titre traduit)",
+   "title": "La Russie et l’Ukraine échangent chacune 350 prisonniers de guerre",
    "tone": "pos",
    "topic": "Monde",
-   "url": "https://www.rts.ch/info/monde/2026/article/guerre-en-ukraine-nouvelle-treve-de-48h-pour-le-nouvel-an-29462892.html",
+   "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254",
    "when": "31 déc.",
-   "why": "Négociée sous médiation américaine, la trêve de 48 heures a débuté mercredi à 22h00.",
+   "why": "Cette dernière étape porte à 1400 le nombre de personnes échangées cette semaine ; une trêve de 48 heures est aussi entrée en vigueur pour le Nouvel An.",
    "lieu": "Ukraine et Russie",
    "pays": "UA",
    "geo": [
@@ -408,17 +408,17 @@
   },
   {
    "source": "Le Temps",
-   "title": "De violentes tempêtes traversent la Californie",
+   "title": "Donald Trump signe une loi interdisant la vente de voitures chinoises aux Etats-Unis, colère de Pékin",
    "tone": "neg",
-   "topic": "Climat",
-   "url": "https://www.letemps.ch/monde/de-violentes-tempetes-vont-traverser-la-californie",
+   "topic": "Économie",
+   "url": "https://www.letemps.ch/economie/donald-trump-signe-une-loi-interdisant-la-vente-de-voitures-chinoises-aux-etats-unis-colere-de-pekin",
    "when": "31 déc.",
-   "why": "Pluies, rafales et neige touchent la côte ouest des États-Unis depuis mardi et devraient durer jusqu'au Nouvel An.",
-   "lieu": "Californie",
+   "why": "L'interdiction court jusqu'en 2042 au moins et fragilise la relation entre les deux puissances, deux semaines après la prolongation de leur trêve commerciale.",
+   "lieu": "États-Unis",
    "pays": "US",
    "geo": [
-    37.77,
-    -122.42
+    38.9,
+    -77.04
    ]
   },
   {
@@ -557,13 +557,13 @@
    ]
   },
   {
-   "source": "France 24",
-   "title": "Donald Trump envisage une nouvelle salve de frappes sur l'Iran, selon plusieurs médias",
+   "source": "Radio-Canada",
+   "title": "L’Iran se dit « prêt » à toute éventuelle reprise de la guerre par les États-Unis",
    "tone": "neg",
    "topic": "Monde",
-   "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
+   "url": "https://ici.radio-canada.ca/article/info/2310557/trump-nouvelle-attaque-iran",
    "when": "31 déc.",
-   "why": "Le sujet aurait été évoqué mercredi lors d'une réunion du président américain avec ses plus proches conseillers, selon Axios.",
+   "why": "Donald Trump envisage de lancer de nouveaux bombardements contre l'Iran, selon le New York Times et Axios.",
    "lieu": "Iran",
    "pays": "IR",
    "geo": [
@@ -767,18 +767,18 @@
    ]
   },
   {
-   "source": "BBC (titre traduit)",
-   "title": "Le géant australien des supermarchés Woolworths chiffre à 647 millions de dollars le coût d’une cyberattaque",
+   "source": "El País (titre traduit)",
+   "title": "Au moins 65 morts dans une avalanche au Cachemire",
    "tone": "neg",
-   "topic": "Technologie",
-   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+   "topic": "Monde",
+   "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
    "when": "31 déc.",
-   "why": "Le distributeur avait fermé son site au début du mois après l'intrusion de pirates dans ses systèmes.",
-   "lieu": "Australie",
-   "pays": "AU",
+   "why": "Les chutes de neige, les plus fortes depuis des décennies dans l'Himalaya, provoquent de multiples avalanches et isolent des milliers de personnes.",
+   "lieu": "Cachemire indien",
+   "pays": "IN",
    "geo": [
-    -33.87,
-    151.21
+    34.63,
+    74.83
    ]
   },
   {
@@ -804,13 +804,13 @@
    "pays": "*"
   },
   {
-   "source": "The Conversation",
-   "title": "Les aurores boréales de la planète Mercure… en rayons X",
+   "source": "RTBF",
+   "title": "Papillons monarques, tigres, oryx… en 2026, des espèces menacées se portent mieux, le WWF fait part de 10 bonnes nouvelles pour la biodiversité",
    "tone": "pos",
-   "topic": "Science",
-   "url": "https://theconversation.com/les-aurores-boreales-de-la-planete-mercure-en-rayons-x-298794",
-   "when": "30 déc.",
-   "why": "Mercure offre un spectacle lumineux d'un genre particulier, invisible à nos yeux.",
+   "topic": "Climat",
+   "url": "https://www.rtbf.be/article/papillons-monarques-tigres-oryx-en-2026-des-especes-menacees-se-portent-mieux-le-wwf-fait-part-de-10-bonnes-nouvelles-pour-la-biodiversite-11836078",
+   "when": "31 déc.",
+   "why": "« Là où des efforts sont déployés, la nature reprend du terrain », affirme le WWF.",
    "lieu": "Monde entier",
    "pays": "*"
   },
@@ -822,6 +822,58 @@
    "url": "https://www.futura-sciences.com/sante/actualites/cancer-sein-cancer-sein-femmes-plus-exposees-ce-polluant-ont-presque-deux-fois-plus-cancers-sein-agressifs-k8p9-140506/",
    "when": "30 déc.",
    "why": "Une étude des NIH relie les taux sanguins les plus élevés de PFOS à une hausse de 93 % des cancers du sein ER-négatifs.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Madagascar: Toliara - La dialyse s'installe enfin dans le Sud. Un grand soulagement pour les malades",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://fr.allafrica.com/stories/202612310374.html",
+   "when": "31 déc.",
+   "why": "Le CHU Mitsinjo Betanimena dispose de deux appareils, et des équipes médicales et techniques sont en formation.",
+   "lieu": "Toliara",
+   "pays": "MG",
+   "geo": [
+    -23.35,
+    43.67
+   ]
+  },
+  {
+   "source": "AllAfrica (titre traduit)",
+   "title": "Somalie : Trump signe un décret interdisant les transferts d’argent depuis les États-Unis",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://allafrica.com/stories/202612310396.html",
+   "when": "31 déc.",
+   "why": "Signé mercredi, le texte interdit les envois d'argent vers la Somalie depuis les États-Unis ou en transitant par eux.",
+   "lieu": "Somalie",
+   "pays": "SO",
+   "geo": [
+    2.05,
+    45.32
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "Troubles de la mémoire : une simple prise de sang pourrait changer le diagnostic de la maladie d’Alzheimer",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-troubles-memoire-simple-prise-sang-pourrait-changer-diagnostic-maladie-alzheimer-140597/",
+   "when": "31 déc.",
+   "why": "Une vaste étude internationale montre à quel point ce test peut aider à identifier l'origine des troubles de la mémoire.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "ONU Info",
+   "title": "La baisse des traversées ne freine pas la hausse des décès de réfugiés et migrants en mer - HCR",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://news.un.org/feed/view/fr/story/2026/12/1160094",
+   "when": "31 déc.",
+   "why": "Au moins 4400 réfugiés et migrants ont été déclarés morts ou disparus cette année sur six grandes routes maritimes, soit près de 90 par semaine.",
    "lieu": "Monde entier",
    "pays": "*"
   }
