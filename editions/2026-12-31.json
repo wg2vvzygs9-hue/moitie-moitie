@@ -1,0 +1,860 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "source": "Le Temps",
+   "title": "La Chaux-de-Fonds, première Capitale culturelle suisse en 2027, ou le rêve réalisé de Daniel Rossellat, patron du Paléo",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.letemps.ch/culture/la-chaux-de-fonds-premiere-capitale-culturelle-suisse-en-2027-ou-le-reve-realise-de-daniel-rossellat-patron-du-paleo",
+   "when": "30 déc.",
+   "why": "L'idée d'une capitale culturelle helvétique, lancée en 2012 par Daniel Rossellat, se concrétise ce 1er janvier dans la cité horlogère.",
+   "lieu": "La Chaux-de-Fonds",
+   "pays": "CH",
+   "geo": [
+    47.1,
+    6.83
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Le Magic Pass visé par une cyberattaque, des données de clients potentiellement volées",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.rts.ch/info/suisse/2026/article/magic-pass-des-donnees-de-clients-potentiellement-volees-29462828.html",
+   "when": "30 déc.",
+   "why": "Des tiers ont accédé à des données dans la nuit du 28 au 29 décembre, selon un courriel adressé aux clients de l'abonnement de ski.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.52,
+    6.63
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "L'aéroport de Berne redresse la barre avec 20 destinations en 2027",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.blick.ch/fr/suisse/berne-laeroport-redresse-la-barre-avec-20-destinations-en-2027/xkrylze",
+   "when": "30 déc.",
+   "why": "L'aéroport semblait condamné après l'arrêt des vols de Skywork ; huit ans plus tard, les compagnies étoffent leur offre de destinations de vacances.",
+   "lieu": "Berne",
+   "pays": "CH",
+   "geo": [
+    46.95,
+    7.45
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Conjoncture helvétique: Les perspectives s’assombrissent pour l’économie suisse",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.tdg.ch/kof-le-barometre-conjoncturel-recule-a-103-9-points-en-decembre-810048620331",
+   "when": "30 déc.",
+   "why": "L'indicateur du KOF perd 1,5 point en décembre, à 103,9 points, mais reste au-dessus de sa moyenne.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    47.37,
+    8.54
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Le SMI, indice phare de la bourse suisse, clôture l'année 2026 en fanfare",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.rts.ch/info/economie/2026/article/bourse-suisse-le-smi-bondit-de-13-85-sur-l-annee-2026-29462783.html",
+   "when": "30 déc.",
+   "why": "La Bourse suisse termine une solide année, malgré les aléas géopolitiques et la volatilité des marchés.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    47.37,
+    8.54
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Les stations de ski suisses débordées par l'affluence après Noël",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.rts.ch/info/suisse/2026/article/stations-de-ski-suisses-debordees-par-l-affluence-apres-noel-29462397.html",
+   "when": "30 déc.",
+   "why": "Plusieurs domaines ont demandé mardi aux visiteurs de rester chez eux ; l'affluence est retombée mercredi.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    8.23
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Transport aérien suisse: Pourquoi les voyageurs suisses délaissent l’avion vers la France et l’Allemagne",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://www.tdg.ch/transport-aerien-les-suisses-delaissent-les-vols-courts-vers-leurope-958025065343",
+   "when": "30 déc.",
+   "why": "Là où le train offre une véritable alternative, le trafic aérien s'est effondré.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.95,
+    7.45
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Troubles gynécologiques signalés: Genève maintient les gaz lacrymogènes malgré des témoignages inquiétants",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.tdg.ch/geneve-le-conseil-detat-ne-dit-pas-non-au-gaz-lacrymogene-648402746224",
+   "when": "30 déc.",
+   "why": "Le Conseil d'État invoque l'absence de preuves ; un projet de loi plus restrictive est à l'étude au Grand Conseil.",
+   "lieu": "Genève",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    6.14
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "Survivant de l'incendie, Romain a réussi à reprendre sa vie",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.blick.ch/fr/suisse/romande/crans-montana-rescape-de-lincendie-romain-a-reussi-a-reprendre-sa-vie/zhd1x3l",
+   "when": "31 déc.",
+   "why": "Gravement brûlé dans l'incendie du Constellation, le jeune homme de 18 ans a obtenu son CFC et créé son entreprise ; il témoigne pour soutenir d'autres victimes.",
+   "lieu": "Crans-Montana",
+   "pays": "CH",
+   "geo": [
+    46.31,
+    7.48
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "Parmelin assume la responsabilité des négociations douanières",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.bernerzeitung.ch/parmelin-uebernimmt-verantwortung-fuer-zollverhandlungen-mit-den-usa-630650054956",
+   "when": "31 déc.",
+   "why": "Une commission du Conseil des États critique la conduite des discussions avec les États-Unis ; le ministre sortant de l'Économie défend le résultat.",
+   "lieu": "Berne",
+   "pays": "CH",
+   "geo": [
+    46.95,
+    7.45
+   ]
+  },
+  {
+   "source": "Südostschweiz (titre traduit)",
+   "title": "Que la scie morde ou que la mort frappe aux portes grisonnes, qui sait le romanche est paré",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.suedostschweiz.ch/graubuenden/ob-die-saege-beisst-oder-der-tod-an-buendner-tueren-klopft-wer-romanisch-kann-ist-geruestet-2187006",
+   "when": "30 déc.",
+   "why": "Le grand dictionnaire du romanche, en chantier depuis 122 ans, s'enrichit d'un nouveau volume partiel achevé.",
+   "lieu": "Grisons",
+   "pays": "CH",
+   "geo": [
+    46.85,
+    9.53
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Sans téléphérique, Pila et Costa risquent de s’éteindre",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.rsi.ch/s/4333285",
+   "when": "30 déc.",
+   "why": "L'installation Intragna-Pila-Costa est fermée aux passagers depuis fin 2021 ; les habitants montent à pied et le projet serait bloqué à Berne.",
+   "lieu": "Centovalli",
+   "pays": "CH",
+   "geo": [
+    46.18,
+    8.7
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Casa Marta et les fêtes : un soutien dans un moment difficile",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.rsi.ch/s/4352443",
+   "when": "30 déc.",
+   "why": "Dans les centres de premier accueil, de petits gestes aident les hôtes en difficulté à traverser la période de Noël.",
+   "lieu": "Bellinzone",
+   "pays": "CH",
+   "geo": [
+    46.19,
+    9.02
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Abandonnés après un coup de froid, les jeunes hérissons affluent dans un centre vaudois",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.rts.ch/info/environnement/2026/article/canton-de-vaud-record-de-jeunes-herissons-recueillis-cet-hiver-29461007.html",
+   "when": "29 déc.",
+   "why": "Le parc de La Garenne soigne plus de 70 hérissons, un record que la responsable du centre de soins attribue au dérèglement climatique.",
+   "lieu": "Le Vaud",
+   "pays": "CH",
+   "geo": [
+    46.48,
+    6.24
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "Atelier créatif pour les jeunes : ici, on fait soi-même au lieu de regarder",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.bernerzeitung.ch/hip-hop-center-bern-jugendliche-duerfen-fehler-machen-679146582962",
+   "when": "31 déc.",
+   "why": "Au Hip-Hop-Center de Berne, des jeunes trouvent les moyens de réaliser leurs propres idées, même sans résultat parfait.",
+   "lieu": "Berne",
+   "pays": "CH",
+   "geo": [
+    46.95,
+    7.45
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "La Liberté, La Gruyère et La Broye Hebdo fusionnent leurs rédactions dès le 1er janvier",
+   "tone": "neg",
+   "topic": "Culture",
+   "url": "https://www.rts.ch/info/regions/fribourg/2026/article/la-liberte-la-gruyere-et-la-broye-hebdo-fusionnent-leurs-redactions-29460578.html",
+   "when": "28 déc.",
+   "why": "Cette unification des trois titres de St-Paul Médias fait suite aux licenciements annoncés en juillet.",
+   "lieu": "Fribourg",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    7.16
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Une nouvelle trêve entre Kiev et Moscou pour le Nouvel An, après des frappes meurtrières",
+   "tone": "pos",
+   "topic": "Monde",
+   "url": "https://www.rts.ch/info/monde/2026/article/guerre-en-ukraine-nouvelle-treve-de-48h-pour-le-nouvel-an-29462892.html",
+   "when": "31 déc.",
+   "why": "Négociée sous médiation américaine, la trêve de 48 heures a débuté mercredi à 22h00.",
+   "lieu": "Ukraine et Russie",
+   "pays": "UA",
+   "geo": [
+    50.45,
+    30.52
+   ]
+  },
+  {
+   "source": "DW (titre traduit)",
+   "title": "La France subit une vague « sans précédent » de cyberattaques menées avec l’IA, selon le premier ministre",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519",
+   "when": "31 déc.",
+   "why": "Dernières cibles : le site de l'Assemblée nationale et une page consacrée aux élections législatives.",
+   "lieu": "France",
+   "pays": "FR",
+   "geo": [
+    48.86,
+    2.35
+   ]
+  },
+  {
+   "source": "Vert",
+   "title": "C’est une première en Europe : dans cette commune du Sud de l’Italie, les abeilles ont désormais des droits",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://vert.eco/biodiversite/cest-une-premiere-en-europe-dans-cette-commune-du-sud-de-litalie-les-abeilles-ont-desormais-des-droits/",
+   "when": "30 déc.",
+   "why": "La commune est la première municipalité européenne à reconnaître des droits écologiques aux abeilles ; une quarantaine d'autres villes doivent suivre.",
+   "lieu": "Sant’Angelo Limosano",
+   "pays": "IT",
+   "geo": [
+    41.69,
+    14.6
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Vox ferme le centre du loup de Castille-et-León et confie des espèces protégées comme le grand tétras à du personnel sans expérience",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-30/vox-cierra-el-centro-del-lobo-de-castilla-y-leon-y-deja-el-cuidado-de-especies-protegidas-como-el-urogallo-en-manos-de-personal-sin-experiencia.html",
+   "when": "30 déc.",
+   "why": "Le département régional de l'Agriculture retire la gestion des animaux en danger aux experts qui s'en occupaient depuis des années.",
+   "lieu": "Castille-et-León",
+   "pays": "ES",
+   "geo": [
+    41.65,
+    -4.72
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "L’Italie renvoie en procès un tortionnaire présumé de la dictature argentine, en fuite depuis 15 ans",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://elpais.com/argentina/2026-12-30/italia-envia-a-juicio-a-un-represor-de-la-dictadura-argentina-profugo-desde-hace-15-anos.html",
+   "when": "30 déc.",
+   "why": "Carlos Malatto sera jugé dès avril pour des crimes commis contre huit victimes dans les années 1970.",
+   "lieu": "Italie",
+   "pays": "IT",
+   "geo": [
+    41.9,
+    12.5
+   ]
+  },
+  {
+   "source": "DW (titre traduit)",
+   "title": "Allemagne : le parquet fédéral reprend l’enquête sur un projet d’incendie lié à la Russie",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659",
+   "when": "30 déc.",
+   "why": "Deux Lettons sont accusés d'avoir préparé un incendie criminel contre une usine d'armement pour le compte de Moscou.",
+   "lieu": "Allemagne",
+   "pays": "DE",
+   "geo": [
+    52.52,
+    13.4
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "Près de 100 000 silex sur un seul site du Pas-de-Calais : pendant 170 000 ans, des Néandertaliens sont revenus tailler au même endroit",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://www.futura-sciences.com/sciences/actualites/homme-pres-100-000-silex-seul-site-pas-calais-pendant-170-000-ans-neandertaliens-sont-revenus-tailler-meme-endroit-prf21-140326/",
+   "when": "30 déc.",
+   "why": "Cette découverte archéologique exceptionnelle révèle un véritable atelier préhistorique.",
+   "lieu": "Pas-de-Calais",
+   "pays": "FR",
+   "geo": [
+    50.5,
+    2.5
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Le sentier côtier record d’Angleterre doit être dévié face à l’avancée de la mer",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o",
+   "when": "31 déc.",
+   "why": "Le plus long sentier côtier aménagé du monde est déplacé vers l'intérieur des terres.",
+   "lieu": "Angleterre",
+   "pays": "GB",
+   "geo": [
+    52.0,
+    -1.0
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "2026, l’année historique du cinéma espagnol",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://elpais.com/cultura/cine/2026-12-31/2026-el-ano-historico-para-el-cine-espanol.html",
+   "when": "31 déc.",
+   "why": "Trois films en compétition à Cannes, un triomphe dans l'animation et un public national retrouvé en salles : le bilan est exceptionnel.",
+   "lieu": "Espagne",
+   "pays": "ES",
+   "geo": [
+    40.42,
+    -3.7
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Sous-traitance dans le luxe: une filiale de Richemont recadrée par la justice italienne fait appel",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.rts.ch/info/economie/2026/article/richemont-contraint-d-embaucher-6-ouvriers-d-un-sous-traitant-29462039.html",
+   "when": "30 déc.",
+   "why": "Payés trois euros de l'heure par un sous-traitant pour fabriquer des sacs Montblanc, six ouvriers ont été licenciés ; un tribunal les a reconnus comme employés de la filiale.",
+   "lieu": "Florence",
+   "pays": "IT",
+   "geo": [
+    43.77,
+    11.26
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Au Brésil, la déforestation de deux écosystèmes essentiels tombe en 2026 à son plus bas niveau jamais enregistré",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+   "when": "30 déc.",
+   "why": "L'Amazonie et le Cerrado n'avaient jamais perdu aussi peu de forêt depuis le début des relevés ; en Amazonie, le recul est de 42 % sur un an.",
+   "lieu": "Brésil",
+   "pays": "BR",
+   "geo": [
+    -3.12,
+    -60.02
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "De violentes tempêtes traversent la Californie",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.letemps.ch/monde/de-violentes-tempetes-vont-traverser-la-californie",
+   "when": "31 déc.",
+   "why": "Pluies, rafales et neige touchent la côte ouest des États-Unis depuis mardi et devraient durer jusqu'au Nouvel An.",
+   "lieu": "Californie",
+   "pays": "US",
+   "geo": [
+    37.77,
+    -122.42
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "Stadler Rail décroche un contrat pour sept trains à Boston",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.blick.ch/fr/suisse/usa-stadler-rail-decroche-un-contrat-pour-sept-trains-a-boston/rv7yvh4",
+   "when": "30 déc.",
+   "why": "Ces trains à batteries remplaceront dès 2030 les rames diesel de la Fairmount Line ; le contrat prévoit une option pour 24 trains supplémentaires.",
+   "lieu": "Boston",
+   "pays": "US",
+   "geo": [
+    42.36,
+    -71.06
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "Les chaleurs en Argentine ont causé la mort d'au moins 37 personnes la semaine de Noël",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.letemps.ch/monde/les-chaleurs-en-argentine-ont-cause-la-mort-d-au-moins-37-personnes-la-semaine-de-noel",
+   "when": "31 déc.",
+   "why": "Les décès sont survenus dans deux provinces du nord-ouest, en lien avec une vague de chaleur extrême, selon les autorités.",
+   "lieu": "Nord-ouest de l’Argentine",
+   "pays": "AR",
+   "geo": [
+    -24.19,
+    -65.3
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Protection des ados : après Meta, Snapchat conclut un accord avec des États américains",
+   "tone": "pos",
+   "topic": "Technologie",
+   "url": "https://ici.radio-canada.ca/article/info/2310513/protection-ados-snapchat-accord-etats-americains",
+   "when": "30 déc.",
+   "why": "Le réseau social versera environ 350 millions de dollars américains ; selon DW, l'accord prévoit des limites quotidiennes de temps d'écran et un contrôle parental renforcé.",
+   "lieu": "États-Unis",
+   "pays": "US",
+   "geo": [
+    38.9,
+    -77.04
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "L’ONU demande une « action urgente » face à la détention d’une figure de l’opposition cubaine",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention",
+   "when": "31 déc.",
+   "why": "Des organisations de défense des droits signalent une hausse des arrestations et de la surveillance des dissidents depuis les frappes américaines.",
+   "lieu": "Cuba",
+   "pays": "CU",
+   "geo": [
+    23.11,
+    -82.37
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "L’Ontario interdit le dégriffage des chats et la coupe des oreilles des chiens",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://ici.radio-canada.ca/article/info/2310483/interdiction-degriffage-chats-ontario-coupe-oreilles",
+   "when": "30 déc.",
+   "why": "Les organismes de protection animale saluent cette avancée, attendue depuis plusieurs années.",
+   "lieu": "Ontario",
+   "pays": "CA",
+   "geo": [
+    43.65,
+    -79.38
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "L’« annus horribilis » de la presse au Mexique",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://elpais.com/mexico/2026-12-30/el-annus-horribilis-para-la-prensa-en-mexico.html",
+   "when": "30 déc.",
+   "why": "Au moins dix journalistes ont été assassinés cette année, dans un contexte de précarité et d'impunité.",
+   "lieu": "Mexique",
+   "pays": "MX",
+   "geo": [
+    19.43,
+    -99.13
+   ]
+  },
+  {
+   "source": "Le Devoir",
+   "title": "Un arbre de la paix iroquois du XVIIe siècle aurait été retrouvé à Montréal",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.ledevoir.com/actualites/societe/1035572/arbre-paix-iroquois-xviie-siecle-aurait-ete-retrouve-montreal",
+   "when": "31 déc.",
+   "why": "Le cèdre blanc aurait transité par l'île d'Orléans avant d'être implanté dans la colonie de Maisonneuve.",
+   "lieu": "Montréal",
+   "pays": "CA",
+   "geo": [
+    45.5,
+    -73.57
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Dans les coulisses du départ des États-Unis de l’Unesco, avec 757 millions de dollars impayés",
+   "tone": "neg",
+   "topic": "Culture",
+   "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
+   "when": "31 déc.",
+   "why": "Washington s'en va trois ans seulement après avoir réintégré l'agence de l'ONU.",
+   "lieu": "États-Unis",
+   "pays": "US",
+   "geo": [
+    38.9,
+    -77.04
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Un programme de réensauvagement réintroduit le caracal, un félin rare, dans le désert saoudien",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+   "when": "30 déc.",
+   "why": "Deux caracals d'Arabie ont rejoint une réserve ; l'espèce n'était plus signalée dans le nord-ouest du pays depuis les années 1990.",
+   "lieu": "Arabie saoudite",
+   "pays": "SA",
+   "geo": [
+    27.5,
+    36.5
+   ]
+  },
+  {
+   "source": "France 24",
+   "title": "Donald Trump envisage une nouvelle salve de frappes sur l'Iran, selon plusieurs médias",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
+   "when": "31 déc.",
+   "why": "Le sujet aurait été évoqué mercredi lors d'une réunion du président américain avec ses plus proches conseillers, selon Axios.",
+   "lieu": "Iran",
+   "pays": "IR",
+   "geo": [
+    35.69,
+    51.39
+   ]
+  },
+  {
+   "source": "DW (titre traduit)",
+   "title": "Les femmes d’affaires émiraties atteignent un nouveau record en 2026, malgré les préjugés sexistes",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393",
+   "when": "30 déc.",
+   "why": "Les entrepreneuses du Golfe ont connu une année remarquable, malgré des mois de tensions régionales et les retombées économiques de la guerre en Iran.",
+   "lieu": "Émirats arabes unis",
+   "pays": "AE",
+   "geo": [
+    24.45,
+    54.38
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Au Yémen, les victimes civiles des bombardements saoudiens au plus haut depuis près de dix ans",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://elpais.com/internacional/2026-12-31/las-victimas-civiles-por-bombardeos-saudies-en-yemen-alcanzan-su-maximo-en-casi-una-decada.html",
+   "when": "31 déc.",
+   "why": "Jamais autant de civils n'avaient été tués ou blessés en un mois depuis fin 2017 qu'en novembre ; près d'un tiers des victimes étaient des enfants.",
+   "lieu": "Yémen",
+   "pays": "YE",
+   "geo": [
+    15.37,
+    44.19
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Congo-Kinshasa: Un nouveau centre de traitement Ebola de 40 lits mis en service à Beni",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://fr.allafrica.com/stories/202612300308.html",
+   "when": "30 déc.",
+   "why": "Ouvert mardi au Nord-Kivu, il doit désengorger les deux centres existants, actuellement saturés.",
+   "lieu": "Beni",
+   "pays": "CD",
+   "geo": [
+    0.49,
+    29.47
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "Une attaque de drones cible Gedaref au Soudan, un caméraman d'Al Jazeera tué",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.letemps.ch/monde/une-attaque-de-drones-cible-gedaref-au-soudan-un-cameraman-tue",
+   "when": "31 déc.",
+   "why": "Un hôtel de la ville, proche de la frontière éthiopienne, a été touché par des frappes de drones.",
+   "lieu": "Gedaref",
+   "pays": "SD",
+   "geo": [
+    14.03,
+    35.38
+   ]
+  },
+  {
+   "source": "AllAfrica (titre traduit)",
+   "title": "Malawi : de la cellule à la seconde chance, 38 détenus de Zomba décrochent un diplôme professionnel",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://allafrica.com/stories/202612310045.html",
+   "when": "31 déc.",
+   "why": "Ils ont suivi une formation de six mois destinée à leur donner un gagne-pain à la sortie de prison.",
+   "lieu": "Zomba",
+   "pays": "MW",
+   "geo": [
+    -15.39,
+    35.32
+   ]
+  },
+  {
+   "source": "France 24",
+   "title": "Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
+   "when": "30 déc.",
+   "why": "Des dizaines de milliers de membres de cette minorité arabe ont fui avant l'échéance du 31 décembre fixée par les militaires au pouvoir.",
+   "lieu": "Niger",
+   "pays": "NE",
+   "geo": [
+    13.51,
+    2.11
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Sénégal: Les députés adoptent à l'unanimité une nouvelle loi d'orientation agro-sylvo-pastorale et halieutique",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://fr.allafrica.com/stories/202612300292.html",
+   "when": "30 déc.",
+   "why": "Le pays se dote d'un nouveau cadre législatif pour son secteur primaire, vingt-deux ans après la loi de 2004.",
+   "lieu": "Sénégal",
+   "pays": "SN",
+   "geo": [
+    14.69,
+    -17.44
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Mozambique : plus de 30 chrétiens décapités, selon un évêque",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+   "when": "31 déc.",
+   "why": "Ces nouvelles attaques ont été condamnées par des pays du monde entier.",
+   "lieu": "Mozambique",
+   "pays": "MZ",
+   "geo": [
+    -12.97,
+    40.52
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Pour faire fructifier ses économies, regarder ce que font les Maoris en Nouvelle-Zélande : « Chacun gérait son argent, nous avons désormais une entreprise multimillionnaire »",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://elpais.com/economia/negocios/2026-12-31/si-quiere-sacar-brillo-a-sus-ahorros-mire-lo-que-hacen-los-maories-en-nueva-zelanda-hemos-pasado-de-gestionar-cada-uno-su-dinero-a-una-empresa-multimillonaria.html",
+   "when": "31 déc.",
+   "why": "Des tribus ont multiplié la valeur des indemnisations versées par l'État grâce à une stratégie de placement à long terme.",
+   "lieu": "Nouvelle-Zélande",
+   "pays": "NZ",
+   "geo": [
+    -41.29,
+    174.78
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "La Papouasie indonésienne « prise dans une spirale de violence », des décennies après la domination néerlandaise",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule",
+   "when": "31 déc.",
+   "why": "Des émeutes ont fait au moins 62 morts ; des dirigeants papous réclament des pourparlers de paix.",
+   "lieu": "Papouasie indonésienne",
+   "pays": "ID",
+   "geo": [
+    -2.53,
+    140.72
+   ]
+  },
+  {
+   "source": "DW (titre traduit)",
+   "title": "La musique pakistanaise trouve son public par-delà les frontières politiques",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484",
+   "when": "30 déc.",
+   "why": "Alors que les diplomates indiens et pakistanais se parlent à peine, les plateformes de streaming portent cette musique au-delà des frontières.",
+   "lieu": "Pakistan",
+   "pays": "PK",
+   "geo": [
+    33.68,
+    73.05
+   ]
+  },
+  {
+   "source": "ONU Info",
+   "title": "En Thaïlande, le calvaire de 240 migrants retenus en captivité",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://news.un.org/feed/view/fr/story/2026/12/1160088",
+   "when": "30 déc.",
+   "why": "L'affaire a été découverte après que deux Bangladais ont échappé à leurs ravisseurs présumés et gagné la côte à la nage.",
+   "lieu": "Thaïlande",
+   "pays": "TH",
+   "geo": [
+    13.76,
+    100.5
+   ]
+  },
+  {
+   "source": "The Japan Times (titre traduit)",
+   "title": "Un gérant mène les efforts de relèvement de Wakura Onsen, station thermale frappée par le séisme",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/ishikawa-quake-manager-recovery-efforts/",
+   "when": "30 déc.",
+   "why": "Située face à la baie de Nanao, sur la péninsule de Noto, la station a 1200 ans d'histoire.",
+   "lieu": "Wakura Onsen",
+   "pays": "JP",
+   "geo": [
+    37.09,
+    136.92
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Le géant australien des supermarchés Woolworths chiffre à 647 millions de dollars le coût d’une cyberattaque",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+   "when": "31 déc.",
+   "why": "Le distributeur avait fermé son site au début du mois après l'intrusion de pirates dans ses systèmes.",
+   "lieu": "Australie",
+   "pays": "AU",
+   "geo": [
+    -33.87,
+    151.21
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Le monde n’empire pas, il s’améliore : 42 bonnes nouvelles pour commencer 2027 avec optimisme",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-30/el-mundo-no-empeora-mejora-42-buenas-noticias-para-empezar-2027-con-optimismo.html",
+   "when": "30 déc.",
+   "why": "Une liste de données positives pour la nouvelle année, tirée de la lettre d'information de Kiko Llaneras.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "Le Temps",
+   "title": "Climat: avec un «super-El Niño», 2027 s’annonce comme l’année la plus chaude jamais enregistrée",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.letemps.ch/sciences/environnement/climat-avec-un-super-el-nino-2027-s-annonce-comme-l-annee-la-plus-chaude-jamais-enregistree",
+   "when": "31 déc.",
+   "why": "Le phénomène pourrait faire basculer 49 millions de personnes dans l'insécurité alimentaire.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "The Conversation",
+   "title": "Les aurores boréales de la planète Mercure… en rayons X",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://theconversation.com/les-aurores-boreales-de-la-planete-mercure-en-rayons-x-298794",
+   "when": "30 déc.",
+   "why": "Mercure offre un spectacle lumineux d'un genre particulier, invisible à nos yeux.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "Futura",
+   "title": "Cancer du sein : les femmes les plus exposées à ce polluant ont presque deux fois plus de cancers du sein agressifs",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.futura-sciences.com/sante/actualites/cancer-sein-cancer-sein-femmes-plus-exposees-ce-polluant-ont-presque-deux-fois-plus-cancers-sein-agressifs-k8p9-140506/",
+   "when": "30 déc.",
+   "why": "Une étude des NIH relie les taux sanguins les plus élevés de PFOS à une hausse de 93 % des cancers du sein ER-négatifs.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  }
+ ],
+ "medias": [
+  "RTS",
+  "Le Temps",
+  "Heidi.news",
+  "Tribune de Genève",
+  "24 heures",
+  "Blick",
+  "Berner Zeitung",
+  "Südostschweiz",
+  "RSI",
+  "laRegione",
+  "Tio",
+  "Watson",
+  "France 24",
+  "Euronews",
+  "RTBF",
+  "Radio-Canada",
+  "Le Devoir",
+  "ONU Info",
+  "Vert",
+  "Futura",
+  "The Conversation",
+  "BBC",
+  "BBC Afrique",
+  "DW",
+  "Al Jazeera",
+  "Good News Network",
+  "El País",
+  "The Japan Times",
+  "AllAfrica"
+ ]
+}
