@@ -18,12 +18,12 @@
   },
   {
    "source": "Tribune de Genève",
-   "title": "Drame du «Constellation»: Crans-Montana: le chef des pompiers démissionne dans un climat tendu",
+   "title": "Commémoration à Crans-Montana: Vive émotion un an après le drame du Constellation",
    "tone": "neg",
    "topic": "Société",
-   "url": "https://www.tdg.ch/crans-montana-demission-choc-du-commandant-des-pompiers-557906716898",
-   "when": "31 déc.",
-   "why": "David Vocat, commandant du Centre de secours incendie, quittera ses fonctions à la fin mars ; ses relations avec les autorités communales s'étaient dégradées.",
+   "url": "https://www.tdg.ch/crans-montana-une-centaine-de-personnes-commemorent-le-drame-944810221538",
+   "when": "1er janv.",
+   "why": "Une centaine de personnes se sont recueillies avec les familles à 1 h 27, heure du déclenchement de l'incendie, qui a fait 41 morts et 115 blessés.",
    "lieu": "Crans-Montana",
    "pays": "CH",
    "geo": [
@@ -92,63 +92,63 @@
    ]
   },
   {
-   "source": "RSI (titre traduit)",
-   "title": "Nouvel An : rentrer en sécurité avec Nez Rouge",
+   "source": "RTS",
+   "title": "La Chaux-de-Fonds lance en fête son année de Capitale culturelle suisse",
    "tone": "pos",
-   "topic": "Société",
-   "url": "https://www.rsi.ch/s/4354018",
-   "when": "31 déc.",
-   "why": "Quelque 70 bénévoles assurent le service gratuit de retour à domicile dans tout le Tessin et le Moesano.",
-   "lieu": "Tessin",
+   "topic": "Culture",
+   "url": "https://www.rts.ch/info/culture/2027/article/la-chaux-de-fonds-lance-son-annee-de-capitale-culturelle-2027-29463834.html",
+   "when": "1er janv.",
+   "why": "Le lancement de la première Capitale culturelle de Suisse s'est fait à guichets fermés : jusqu'à 2000 personnes ont passé la soirée aux Anciens Abattoirs.",
+   "lieu": "La Chaux-de-Fonds",
    "pays": "CH",
    "geo": [
-    46.19,
-    9.02
+    47.1,
+    6.83
    ]
   },
   {
    "source": "Tribune de Genève",
-   "title": "Tempête «Eric»: Les rafales les plus violentes depuis des décennies?",
+   "title": "Alerte aux vents violents: La tempête «Eric» balaie le Chasseral avec de violentes rafales",
    "tone": "neg",
    "topic": "Climat",
-   "url": "https://www.tdg.ch/eric-la-tempete-menace-la-suisse-avec-des-rafales-a-130-km-h-530263234397",
-   "when": "31 déc.",
-   "why": "MétéoSuisse place le nord-ouest du pays en alerte de degré 4 ; la soirée de vendredi s'annonce particulièrement critique.",
-   "lieu": "Nord-ouest de la Suisse",
+   "url": "https://www.tdg.ch/eric-la-tempete-souffle-a-135-km-h-sur-le-chasseral-674709310127",
+   "when": "1er janv.",
+   "why": "Le Chasseral a enregistré des rafales dépassant 135 km/h ; plusieurs cantons sont en alerte et le plus fort est encore attendu en plaine.",
+   "lieu": "Chasseral",
    "pays": "CH",
    "geo": [
-    47.48,
-    7.73
+    47.13,
+    7.06
    ]
   },
   {
-   "source": "Berner Zeitung (titre traduit)",
-   "title": "Brûlée à Crans-Montana, Alexia se reconstruit : « Mes oreilles ont fondu, on va me les reconstituer »",
+   "source": "Südostschweiz (titre traduit)",
+   "title": "Un Grison gravement brûlé : « Le chemin est dur, mais la guérison est possible »",
    "tone": "pos",
    "topic": "Santé",
-   "url": "https://www.bernerzeitung.ch/crans-montana-brandopfer-alexia-kaempft-sich-zurueck-ins-leben-846696564450",
+   "url": "https://www.suedostschweiz.ch/graubuenden/buendner-mit-schweren-brandverletzungen-es-ist-ein-harter-weg-aber-heilung-ist-moeglich-1482431",
    "when": "1er janv.",
-   "why": "La jeune femme de 21 ans, brûlée à 70 %, raconte son difficile retour à la vie et ses projets d'avenir.",
-   "lieu": "Crans-Montana",
+   "why": "Brûlé à 65 %, il a survécu après un long séjour aux soins intensifs et veut donner du courage aux blessés de Crans-Montana.",
+   "lieu": "Grisons",
    "pays": "CH",
    "geo": [
-    46.31,
-    7.48
+    46.85,
+    9.53
    ]
   },
   {
    "source": "Tribune de Genève",
-   "title": "Changements en 2027: L’IMAD augmente le prix de quatre services dès le 1ᵉʳ janvier, et ça se paie cher",
+   "title": "Réveillon sous tension: Émeutes et containers en feu dans la nuit de Nouvel-An à Zurich",
    "tone": "neg",
-   "topic": "Santé",
-   "url": "https://www.tdg.ch/imad-quatre-prestations-a-domicile-augmentent-des-janvier-437931483709",
-   "when": "31 déc.",
-   "why": "Les bénéficiaires du maintien à domicile devront mettre davantage la main au porte-monnaie.",
-   "lieu": "Genève",
+   "topic": "Société",
+   "url": "https://www.tdg.ch/zurich-des-barricades-enflammees-durant-la-nuit-du-nouvel-an-113615524577",
+   "when": "1er janv.",
+   "why": "Après un appel lancé sur les réseaux sociaux, des jeunes ont érigé des barricades et provoqué des incendies dans plusieurs quartiers.",
+   "lieu": "Zurich",
    "pays": "CH",
    "geo": [
-    46.2,
-    6.14
+    47.37,
+    8.54
    ]
   },
   {
@@ -167,13 +167,13 @@
    ]
   },
   {
-   "source": "Radio-Canada",
-   "title": "3 morts en Ukraine, les deux camps s’accusent d’avoir violé la trêve du Nouvel An",
+   "source": "RTBF",
+   "title": "Guerre en Ukraine : Kiev accuse Moscou d’avoir rompu la trêve du Nouvel-An, six civils tués affirme l’armée",
    "tone": "neg",
    "topic": "Monde",
-   "url": "https://ici.radio-canada.ca/article/info/2310679/morts-ukraine-kiev-violation-treve-nouvel-an",
+   "url": "https://www.rtbf.be/article/guerre-en-ukraine-kiev-accuse-moscou-d-avoir-rompu-la-treve-du-nouvel-an-six-civils-tues-affirme-l-armee-11836339",
    "when": "1er janv.",
-   "why": "La trêve était entrée en vigueur mercredi pour l'arrivée de la nouvelle année.",
+   "why": "L'armée ukrainienne dit avoir recensé 5726 violations depuis le début de la deuxième phase du cessez-le-feu.",
    "lieu": "Ukraine",
    "pays": "UA",
    "geo": [
@@ -242,18 +242,18 @@
    ]
   },
   {
-   "source": "Futura",
-   "title": "Deux siècles avant l’invention du champagne, quelque chose change dans le vignoble : des chercheurs en retrouvent la trace dans des pépins de raisin",
+   "source": "France 24",
+   "title": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
    "tone": "pos",
-   "topic": "Science",
-   "url": "https://www.futura-sciences.com/sciences/actualites/histoire-deux-siecles-avant-invention-champagne-quelque-chose-change-vignoble-chercheurs-retrouvent-trace-pepins-raisin-140606/",
-   "when": "31 déc.",
-   "why": "L'analyse de pépins de raisin archéologiques éclaire l'histoire de la vigne en Champagne, bien avant l'invention du vin effervescent.",
-   "lieu": "Champagne",
-   "pays": "FR",
+   "topic": "Santé",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+   "when": "1er janv.",
+   "why": "La vente de cigarettes est interdite à vie aux personnes nées après 2008 : la loi entre en vigueur ce vendredi, une première en Europe.",
+   "lieu": "Royaume-Uni",
+   "pays": "GB",
    "geo": [
-    49.04,
-    4.02
+    51.51,
+    -0.13
    ]
   },
   {
@@ -392,18 +392,18 @@
    ]
   },
   {
-   "source": "Le Devoir",
-   "title": "La mémoire textile de Sarah Toung ondo",
+   "source": "Radio-Canada",
+   "title": "Un million de dollars récoltés pour un organisme caritatif à coups de timbres à 5 cents",
    "tone": "pos",
-   "topic": "Culture",
-   "url": "https://www.ledevoir.com/culture/arts-visuels/1035128/memoire-textile-sarah-toung-ondo",
-   "when": "31 déc.",
-   "why": "Les wax africains et la dentelle se côtoient dans l'atelier de l'artiste, logé dans une maison ancienne de Beauport.",
-   "lieu": "Québec",
+   "topic": "Société",
+   "url": "https://ici.radio-canada.ca/article/info/2310475/timbres-campagne-financement-developpement-et-paix",
+   "when": "1er janv.",
+   "why": "Lancé par deux philatélistes, le projet a permis d'amasser cette somme pour l'organisme Développement et Paix.",
+   "lieu": "Belœil",
    "pays": "CA",
    "geo": [
-    46.86,
-    -71.19
+    45.57,
+    -73.2
    ]
   },
   {
@@ -437,18 +437,18 @@
    ]
   },
   {
-   "source": "RTS",
-   "title": "Les Casques bleus de l'ONU patrouillent une dernière fois jeudi dans le sud du Liban",
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Gaza : des attaques israéliennes font 15 morts, dont deux enfants",
    "tone": "neg",
    "topic": "Monde",
-   "url": "https://www.rts.ch/info/monde/2026/article/finul-les-casques-bleus-s-appretent-a-quitter-le-liban-29462908.html",
-   "when": "31 déc.",
-   "why": "Le mandat de la FINUL s'achève après un demi-siècle ; vu du Liban, ce départ crée un vide sécuritaire.",
-   "lieu": "Sud du Liban",
-   "pays": "LB",
+   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+   "when": "1er janv.",
+   "why": "Parmi les morts figurent sept membres d'une même famille, tous cousins d'un correspondant d'Al Jazeera à Gaza.",
+   "lieu": "Gaza",
+   "pays": "PS",
    "geo": [
-    33.27,
-    35.2
+    31.5,
+    34.47
    ]
   },
   {
@@ -573,17 +573,17 @@
   },
   {
    "source": "AllAfrica",
-   "title": "Sénégal: Yoff mise sur sa jeunesse pour relever le défi climatique",
+   "title": "Algérie: Douze substances de pesticides interdites dès janvier 2027",
    "tone": "pos",
-   "topic": "Climat",
-   "url": "https://fr.allafrica.com/stories/202612310459.html",
-   "when": "31 déc.",
-   "why": "Dix projets portés par des jeunes se partagent 23 792 000 francs CFA de subventions.",
-   "lieu": "Yoff",
-   "pays": "SN",
+   "topic": "Santé",
+   "url": "https://fr.allafrica.com/stories/202701010040.html",
+   "when": "1er janv.",
+   "why": "Ces substances ne peuvent plus être importées, homologuées ni fabriquées dans le pays depuis ce vendredi.",
+   "lieu": "Algérie",
+   "pays": "DZ",
    "geo": [
-    14.76,
-    -17.47
+    36.75,
+    3.06
    ]
   },
   {
@@ -647,18 +647,18 @@
    ]
   },
   {
-   "source": "The Japan Times (titre traduit)",
-   "title": "Japon : plus de 12 000 personnes encore en logement temporaire trois ans après le séisme de Noto",
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Le mandarin d'abord au Xinjiang : ce que les nouvelles règles chinoises changent pour la langue ouïghoure",
    "tone": "neg",
-   "topic": "Société",
-   "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/temporary-housing-noto-quake/",
-   "when": "31 déc.",
-   "why": "Environ 3200 logements publics sont prévus, mais seuls quelque 800 étaient en chantier fin novembre.",
-   "lieu": "Noto",
-   "pays": "JP",
+   "topic": "Politique",
+   "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language",
+   "when": "1er janv.",
+   "why": "Cette nouvelle mesure de Pékin met fin à l'égalité de statut entre l'ouïghour et le mandarin dans la région.",
+   "lieu": "Xinjiang",
+   "pays": "CN",
    "geo": [
-    37.39,
-    136.9
+    43.83,
+    87.62
    ]
   },
   {
@@ -677,18 +677,18 @@
    ]
   },
   {
-   "source": "BBC (titre traduit)",
-   "title": "Australie : une cyberattaque a coûté 647 millions de dollars au géant des supermarchés Woolworths",
+   "source": "Euronews",
+   "title": "Avalanche au Cachemire : des habitants ont dû creuser seuls pour sauver leurs voisins",
    "tone": "neg",
-   "topic": "Technologie",
-   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-   "when": "31 déc.",
-   "why": "Le distributeur avait fermé son site au début du mois après l'intrusion de pirates dans ses systèmes.",
-   "lieu": "Australie",
-   "pays": "AU",
+   "topic": "Climat",
+   "url": "https://fr.euronews.com/2027/01/01/avalanche-au-cachemire-des-habitants-ont-du-creuser-seuls-pour-sauver-leurs-voisins",
+   "when": "1er janv.",
+   "why": "L'avalanche a coupé toute communication avec le village ; les autorités n'ont été alertées que quatre jours plus tard.",
+   "lieu": "Vallée de Gurez",
+   "pays": "IN",
    "geo": [
-    -33.87,
-    151.21
+    34.63,
+    74.83
    ]
   },
   {
@@ -769,13 +769,13 @@
    "pays": "*"
   },
   {
-   "source": "RTS",
-   "title": "Les conflits poussent les avions commerciaux à faire de longs détours",
+   "source": "RTBF",
+   "title": "Anthropic, l’entreprise qui commercialise l’IA Claude, reconnaît avoir partagé des données personnelles avec un tiers à l’insu de ses utilisateurs",
    "tone": "neg",
-   "topic": "Monde",
-   "url": "https://www.rts.ch/info/economie/2026/article/trafic-aerien-les-conflits-rallongent-le-temps-de-vol-29463036.html",
-   "when": "31 déc.",
-   "why": "Les compagnies doivent contourner des espaces aériens dangereux, notamment celui du Golfe.",
+   "topic": "Technologie",
+   "url": "https://www.rtbf.be/article/anthropic-l-entreprise-qui-commercialise-l-ia-claude-reconnait-avoir-partage-des-donnees-personnelles-avec-un-tiers-a-l-insu-de-ses-utilisateurs-11836346",
+   "when": "1er janv.",
+   "why": "Entrée en bourse en novembre, l'entreprise est plus que jamais un poids lourd de l'intelligence artificielle.",
    "lieu": "Monde entier",
    "pays": "*"
   }
@@ -792,7 +792,6 @@
   "RSI",
   "laRegione",
   "Tio",
-  "Watson",
   "France 24",
   "Euronews",
   "RTBF",
