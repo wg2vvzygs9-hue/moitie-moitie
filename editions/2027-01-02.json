@@ -1,0 +1,791 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "source": "RTS",
+   "title": "Plus de 4000 personnes raccompagnées chez elles par Nez Rouge durant la nuit de Nouvel An",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.rts.ch/info/suisse/2027/article/nez-rouge-plus-de-4-000-personnes-raccompagnees-au-nouvel-an-29464071.html",
+   "when": "1er janv.",
+   "why": "1167 bénévoles ont effectué 1822 trajets sur les routes suisses et ramené 4124 personnes chez elles en toute sécurité.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.95,
+    7.45
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "Handicap: quand l’accessibilité en Suisse a un train de retard",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.letemps.ch/heidi/handicap-quand-l-accessibilite-en-suisse-a-un-train-de-retard",
+   "when": "1er janv.",
+   "why": "Une place pour fauteuil roulant ne garantit pas de pouvoir monter dans le wagon, alors que 20% de la population vit avec un handicap.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.95,
+    7.45
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "Au « Weischno-Chor », des personnes avec et sans démence chantent ensemble, même quand les mots manquent au quotidien",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.bernerzeitung.ch/weischno-chor-zuerich-singen-fuer-menschen-mit-demenz-385841264278",
+   "when": "1er janv.",
+   "why": "Dans ce chœur, ce n'est pas ce qui se perd qui compte, mais ce qui reste : la joie de faire de la musique ensemble.",
+   "lieu": "Canton de Berne",
+   "pays": "CH",
+   "geo": [
+    46.95,
+    7.45
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "La série se poursuit: Cyberattaque: des données de membres de l’Asloca dérobées",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.tdg.ch/asloca-piratage-et-donnees-volees-au-sein-de-lorganisme-841783422856",
+   "when": "31 déc.",
+   "why": "Une attaque informatique touche des informations personnelles et des données de paiement, y compris en Suisse romande.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.95,
+    7.45
+   ]
+  },
+  {
+   "source": "Südostschweiz (titre traduit)",
+   "title": "Davos : des contrôles renforcés mettent au jour des fraudes au logement",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://www.suedostschweiz.ch/graubuenden/davoser-wohnungsbetruegereien-durch-verschaerfte-kontrollen-aufgedeckt-2282962",
+   "when": "2 janv.",
+   "why": "La commune sévit contre les résidences principales utilisées abusivement comme logements de vacances ; plusieurs personnes ont déjà été sanctionnées.",
+   "lieu": "Davos",
+   "pays": "CH",
+   "geo": [
+    46.8,
+    9.84
+   ]
+  },
+  {
+   "source": "Blick",
+   "title": "La Suisse restitue 100 millions de francs à la France",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.blick.ch/fr/suisse/romande/la-suisse-verse-100-millions-de-francs-a-la-france/5vre6db",
+   "when": "1er janv.",
+   "why": "Le télétravail des frontaliers coûte 97,8 millions de francs à la Suisse et entraîne une perte de recettes fiscales, en particulier à Genève.",
+   "lieu": "Genève",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    6.14
+   ]
+  },
+  {
+   "source": "RSI (titre traduit)",
+   "title": "Casa Marta et les fêtes : un soutien dans un moment difficile",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.rsi.ch/s/4352443",
+   "when": "30 déc.",
+   "why": "Dans les centres de premier accueil, de petits gestes aident les personnes en difficulté à traverser la période de Noël.",
+   "lieu": "Bellinzone",
+   "pays": "CH",
+   "geo": [
+    46.19,
+    9.02
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Changements en 2027: L’IMAD augmente le prix de quatre services dès le 1ᵉʳ janvier, et ça se paie cher",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://www.tdg.ch/imad-quatre-prestations-a-domicile-augmentent-des-janvier-437931483709",
+   "when": "31 déc.",
+   "why": "Les bénéficiaires du maintien à domicile devront mettre davantage la main au porte-monnaie.",
+   "lieu": "Genève",
+   "pays": "CH",
+   "geo": [
+    46.2,
+    6.14
+   ]
+  },
+  {
+   "source": "24 heures",
+   "title": "Histoire de la danse: Béjart n’a pas fini de faire danser la relève",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.24heures.ch/maurice-bejart-le-revolutionnaire-de-la-danse-aurait-eu-100-ans-689712904535",
+   "when": "1er janv.",
+   "why": "Le chorégraphe, né en 1927, avait d'abord refusé que ses œuvres lui survivent ; un revirement a changé le destin de son répertoire.",
+   "lieu": "Lausanne",
+   "pays": "CH",
+   "geo": [
+    46.52,
+    6.63
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "Le Bikini Test, qui fête ses 35 ans en 2027, est le symbole d’une culture alternative chaux-de-fonnière en pleine mutation",
+   "tone": "neg",
+   "topic": "Culture",
+   "url": "https://www.letemps.ch/culture/le-bikini-test-qui-fete-ses-35-ans-en-2027-est-le-symbole-d-une-culture-alternative-chaux-de-fonniere-en-pleine-mutation",
+   "when": "1er janv.",
+   "why": "L'emblématique salle de concert se trouve en difficulté après avoir longtemps été un épicentre de la vitalité artistique de la ville.",
+   "lieu": "La Chaux-de-Fonds",
+   "pays": "CH",
+   "geo": [
+    47.1,
+    6.83
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "Zweifel et son pari sur l’Aromat et le Swissness",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.letemps.ch/economie/entreprises/zweifel-et-son-pari-sur-l-aromat-et-le-swissness",
+   "when": "1er janv.",
+   "why": "Le groupe familial zurichois continue de croître dans un secteur alimentaire très concurrentiel, notamment grâce au retour de ses chips à l'Aromat.",
+   "lieu": "Zurich",
+   "pays": "CH",
+   "geo": [
+    47.37,
+    8.54
+   ]
+  },
+  {
+   "source": "Berner Zeitung (titre traduit)",
+   "title": "Choc avant Noël : à Thoune, l’hôtel Holiday licencie tout son personnel",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.bernerzeitung.ch/hotel-holiday-thun-allen-13-angestellten-gekuendigt-717076055465",
+   "when": "31 déc.",
+   "why": "Le propriétaire a donné son congé à l'ensemble des employés peu avant les fêtes ; un changement d'exploitant est évoqué.",
+   "lieu": "Thoune",
+   "pays": "CH",
+   "geo": [
+    46.76,
+    7.63
+   ]
+  },
+  {
+   "source": "Tribune de Genève",
+   "title": "Drame de Crans-Montana: Cette nuit où le ciel suisse n’a pas dormi",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.tdg.ch/drame-de-crans-montana-les-secours-aeriens-reconstitues-en-detail-831470105741",
+   "when": "1er janv.",
+   "why": "Le réseau aérien de secours a été déterminant pour sauver la vie des grands brûlés ; près de 35'000 km de vols ont été reconstitués.",
+   "lieu": "Crans-Montana",
+   "pays": "CH",
+   "geo": [
+    46.31,
+    7.48
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "139 francs pour une journée de ski, un nouveau record constaté en Suisse",
+   "tone": "neg",
+   "topic": "Économie",
+   "url": "https://www.rts.ch/info/suisse/2027/article/forfaits-de-ski-139-francs-la-journee-un-record-en-suisse-29462998.html",
+   "when": "1er janv.",
+   "why": "Pendant la semaine du Nouvel An, les forfaits journaliers à 100 francs ou plus sont désormais loin d'être exceptionnels.",
+   "lieu": "Suisse",
+   "pays": "CH",
+   "geo": [
+    46.95,
+    7.45
+   ]
+  },
+  {
+   "source": "France 24",
+   "title": "UE : entrée en vigueur de l'interdiction d'importer du GNL russe",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-ue-entr%C3%A9e-en-vigueur-de-l-interdiction-d-importer-du-gnl-russe",
+   "when": "1er janv.",
+   "why": "L'Union européenne a cessé vendredi de se fournir en gaz naturel liquéfié russe, pour priver le Kremlin d'une manne qui finance la guerre en Ukraine.",
+   "lieu": "Union européenne",
+   "pays": "EU",
+   "geo": [
+    50.85,
+    4.35
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "La France secouée par la tempête Eric, « sans précédent », qui prive 550 000 foyers d'électricité",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power",
+   "when": "2 janv.",
+   "why": "Vents violents, fortes pluies et neige balaient le pays ; trois personnes sont blessées, dont deux grièvement.",
+   "lieu": "France",
+   "pays": "FR",
+   "geo": [
+    48.86,
+    2.35
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Angleterre : une association espère réintroduire des castors sauvages dans le Nottinghamshire en 2027",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o",
+   "when": "1er janv.",
+   "why": "Le projet du Nottinghamshire Wildlife Trust avance grâce à un financement décisif.",
+   "lieu": "Nottinghamshire",
+   "pays": "GB",
+   "geo": [
+    53.13,
+    -1.0
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Alertes aux missiles dans toute l’Ukraine après la fin de la trêve du Nouvel An",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+   "when": "1er janv.",
+   "why": "La Russie et l'Ukraine s'accusent mutuellement de milliers de violations du cessez-le-feu négocié par les États-Unis.",
+   "lieu": "Ukraine",
+   "pays": "UA",
+   "geo": [
+    50.45,
+    30.52
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Rubén, contraint enfant d'aller dans une école spécialisée, inspire aujourd'hui des centaines de familles",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://elpais.com/educacion/2027-01-01/ruben-el-joven-obligado-a-matricularse-en-un-colegio-especial-cuando-era-nino-que-inspira-a-cientos-de-familias.html",
+   "when": "1er janv.",
+   "why": "Le jeune homme a reçu un prix des mains de la reine ; ses parents avaient été poursuivis pour avoir refusé sa sortie de l'enseignement ordinaire.",
+   "lieu": "Espagne",
+   "pays": "ES",
+   "geo": [
+    40.42,
+    -3.7
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Un nouveau naufrage en Méditerranée fait au moins 25 disparus parmi les migrants",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://elpais.com/internacional/2027-01-01/un-nuevo-naufragio-en-el-mediterraneo-deja-decenas-de-migrantes-desaparecidos.html",
+   "when": "1er janv.",
+   "why": "L'ONG Sea-Watch critique l'Italie, qui envoie les survivants dans un port situé à plus de 1100 kilomètres du lieu du sauvetage.",
+   "lieu": "Mer Méditerranée",
+   "pays": "IT",
+   "geo": [
+    35.5,
+    13.0
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Le retour du sauvage (aux Canaries)",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://elpais.com/babelia/2027-01-02/el-retorno-de-lo-salvaje-en-canarias.html",
+   "when": "2 janv.",
+   "why": "Des momies guanches à l'anthropophagie brésilienne, une exposition du TEA de Santa Cruz de Tenerife démonte les imaginaires coloniaux.",
+   "lieu": "Santa Cruz de Tenerife",
+   "pays": "ES",
+   "geo": [
+    28.47,
+    -16.25
+   ]
+  },
+  {
+   "source": "Le Temps",
+   "title": "Après cinq ans de guerre, un paysage littéraire russe toujours plus étouffé par la censure",
+   "tone": "neg",
+   "topic": "Culture",
+   "url": "https://www.letemps.ch/monde/europe/apres-cinq-ans-de-guerre-un-paysage-litteraire-russe-toujours-plus-etouffe-par-la-censure",
+   "when": "1er janv.",
+   "why": "Thématiques mises à l'index, auteurs classés « agents de l'étranger » : les interdictions se multiplient, mais la résistance s'organise en ligne et à l'étranger.",
+   "lieu": "Russie",
+   "pays": "RU",
+   "geo": [
+    55.75,
+    37.62
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Une collecte alimentaire née autour de toilettes de chantier abandonnées aide les habitants depuis dix ans",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+   "when": "30 déc.",
+   "why": "Cette tradition de fin d'année du Missouri a réuni plus de 5 tonnes de nourriture pour des personnes dans le besoin.",
+   "lieu": "Missouri",
+   "pays": "US",
+   "geo": [
+    38.91,
+    -94.38
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Haïti : 47 000 personnes déplacées depuis le début des affrontements avec les gangs",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://ici.radio-canada.ca/article/info/2310831/haiti-47000-personnes-deplacees-gangs",
+   "when": "1er janv.",
+   "why": "2500 soldats salvadoriens participent aux offensives contre les groupes criminels.",
+   "lieu": "Haïti",
+   "pays": "HT",
+   "geo": [
+    18.54,
+    -72.34
+   ]
+  },
+  {
+   "source": "Good News Network (titre traduit)",
+   "title": "Autodidacte, un adolescent passionné mène la réparation de l’orgue de 136 ans de l’église de sa ville",
+   "tone": "pos",
+   "topic": "Culture",
+   "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+   "when": "1er janv.",
+   "why": "Grâce à cet élève de 16 ans, une paroisse du Tennessee retrouve la musique qu'elle n'entendait plus aux offices depuis des années.",
+   "lieu": "Tennessee",
+   "pays": "US",
+   "geo": [
+    35.59,
+    -86.41
+   ]
+  },
+  {
+   "source": "RTBF",
+   "title": "L'armée américaine prépare une deuxième attaque contre Cuba, selon le Wall Street Journal",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.rtbf.be/article/l-armee-americaine-prepare-une-deuxieme-attaque-contre-cuba-selon-le-wall-street-journal-11836488",
+   "when": "2 janv.",
+   "why": "Selon le quotidien américain, Donald Trump n'aurait pas encore arrêté sa décision.",
+   "lieu": "Cuba",
+   "pays": "CU",
+   "geo": [
+    23.11,
+    -82.37
+   ]
+  },
+  {
+   "source": "The Japan Times (titre traduit)",
+   "title": "L’économie américaine aborde 2027 sur des bases solides, mais avec de nouveaux risques",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-economy-2027-solid-footing-new-risks/",
+   "when": "1er janv.",
+   "why": "Les derniers chiffres suggèrent que la consommation des ménages, l'un des principaux moteurs de la croissance, a bien résisté fin 2026.",
+   "lieu": "États-Unis",
+   "pays": "US",
+   "geo": [
+    38.9,
+    -77.04
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Colombie : le président annonce un bombardement contre un groupe armé, qui a fait au moins 31 morts à La Guajira",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
+   "when": "2 janv.",
+   "why": "L'opération contre les Autodéfenses conquérantes de la Sierra Nevada a été menée le 1er janvier à 1 h 30, selon le président De la Espriella.",
+   "lieu": "La Guajira",
+   "pays": "CO",
+   "geo": [
+    11.54,
+    -72.91
+   ]
+  },
+  {
+   "source": "The Conversation",
+   "title": "Un des requins les plus rares du monde redécouvert sur YouTube après 100 ans de mystère",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://theconversation.com/un-des-requins-les-plus-rares-du-monde-redecouvert-sur-youtube-apres-100-ans-de-mystere-299703",
+   "when": "1er janv.",
+   "why": "Le requin à pointes noires à dents lisses a été reconnu vivant dans des vidéos de pêcheurs et de plongeurs, tournées à Oman et au Koweït.",
+   "lieu": "Oman et Koweït",
+   "pays": "OM",
+   "geo": [
+    23.59,
+    58.41
+   ]
+  },
+  {
+   "source": "RTS",
+   "title": "Les Etats-Unis et Israël bombardent l'Iran, Téhéran réplique avec intensité",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.rts.ch/info/dossiers/2026/guerre-au-moyen-orient/2027/article/iran-les-etats-unis-et-israel-reprennent-leurs-frappes-29464244.html",
+   "when": "2 janv.",
+   "why": "Les bombardements ont repris tôt samedi, Téhéran riposte dans toute la région et Donald Trump affirme que les frappes pourraient durer.",
+   "lieu": "Iran",
+   "pays": "IR",
+   "geo": [
+    35.69,
+    51.39
+   ]
+  },
+  {
+   "source": "RTBF",
+   "title": "L'Irak affirme détenir trois hauts cadres de l'EI",
+   "tone": "pos",
+   "topic": "Monde",
+   "url": "https://www.rtbf.be/article/l-irak-affirme-detenir-trois-hauts-cadres-de-l-ei-11836454",
+   "when": "1er janv.",
+   "why": "L'organisation avait pris le contrôle de vastes régions de l'Irak en 2014, avant d'y être défaite en 2017.",
+   "lieu": "Irak",
+   "pays": "IQ",
+   "geo": [
+    33.31,
+    44.37
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Gaza : plusieurs attaques israéliennes tuent au moins 20 personnes, dont sept membres d'une même famille",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://elpais.com/internacional/2027-01-01/al-menos-nueve-gazaties-entre-ellos-un-nino-mueren-en-un-bombardeo-israeli.html",
+   "when": "1er janv.",
+   "why": "Selon des sources palestiniennes, c'est le bilan quotidien le plus lourd depuis la nomination du premier ministre Gadi Eisenkot, le 10 décembre.",
+   "lieu": "Gaza",
+   "pays": "PS",
+   "geo": [
+    31.5,
+    34.47
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Mauritanie: 500 licences de pêche attribuées aux pêcheurs sénégalais",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://fr.allafrica.com/stories/202701010045.html",
+   "when": "1er janv.",
+   "why": "Les licences ont été remises aux représentants des pêcheurs sénégalais à Saint-Louis, dans le cadre de l'accord entre les deux pays.",
+   "lieu": "Saint-Louis",
+   "pays": "SN",
+   "geo": [
+    16.02,
+    -16.49
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Mali: Les enseignants-chercheurs achèvent leur dixième semaine de grève sans aucune avancée",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://fr.allafrica.com/stories/202701010044.html",
+   "when": "1er janv.",
+   "why": "Ils réclament une prime de recherche validée par décret en 2017 mais jamais versée ; les autorités n'ouvrent pas la porte aux négociations.",
+   "lieu": "Mali",
+   "pays": "ML",
+   "geo": [
+    12.64,
+    -8.0
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Tunisie: Corail rouge - Le pays fixe de nouvelles limites à son exploitation",
+   "tone": "pos",
+   "topic": "Climat",
+   "url": "https://fr.allafrica.com/stories/202701010235.html",
+   "when": "1er janv.",
+   "why": "Un système de quotas individuels encadre désormais la pêche du corail rouge de Méditerranée.",
+   "lieu": "Tunisie",
+   "pays": "TN",
+   "geo": [
+    36.81,
+    10.18
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Ouganda : des familles du mont Elgon se battent pour garder leurs terres",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land",
+   "when": "2 janv.",
+   "why": "Menacées d'expulsion en raison du risque de glissements de terrain, elles jugent l'aide de l'État trop faible pour repartir de zéro.",
+   "lieu": "Mont Elgon",
+   "pays": "UG",
+   "geo": [
+    1.13,
+    34.53
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "Le Maroc s’ouvre sur la mer avec ses mégaports",
+   "tone": "pos",
+   "topic": "Économie",
+   "url": "https://elpais.com/economia/negocios/carta-del-corresponsal/2027-01-02/marruecos-se-echa-al-mar.html",
+   "when": "2 janv.",
+   "why": "Le pays met en service Nador West Med, prévoit un troisième terminal à Tanger Med et prépare un accès à l'Atlantique pour les pays du Sahel.",
+   "lieu": "Nador",
+   "pays": "MA",
+   "geo": [
+    35.17,
+    -2.93
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Congo-Kinshasa: Ebola à Isiro - Les prestataires du centre de traitement réclament trois mois de primes de risque",
+   "tone": "neg",
+   "topic": "Santé",
+   "url": "https://fr.allafrica.com/stories/202701010061.html",
+   "when": "1er janv.",
+   "why": "Les soignants dénoncent leur exclusion du paiement des primes prises en charge par le gouvernement congolais.",
+   "lieu": "Isiro",
+   "pays": "CD",
+   "geo": [
+    2.77,
+    27.62
+   ]
+  },
+  {
+   "source": "El País (titre traduit)",
+   "title": "« Adashi », le système d’épargne collective des femmes au Nigeria pour faire face à l’inflation",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://elpais.com/planeta-futuro/2027-01-02/adashi-el-sistema-de-ahorro-colectivo-al-que-recurren-las-mujeres-en-nigeria-para-hacer-frente-a-la-inflacion.html",
+   "when": "2 janv.",
+   "why": "Des enseignantes et des fonctionnaires versent chaque mois de l'argent dans un fonds commun remis à tour de rôle ; des impayés mettent toutefois la confiance à l'épreuve.",
+   "lieu": "Nigeria",
+   "pays": "NG",
+   "geo": [
+    9.08,
+    7.4
+   ]
+  },
+  {
+   "source": "AllAfrica",
+   "title": "Congo-Kinshasa: Nord-Kivu - Des milliers de déplacés accueillent le Nouvel An dans la détresse à Walikale",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://fr.allafrica.com/stories/202701010254.html",
+   "when": "1er janv.",
+   "why": "Ces familles ont fui les affrontements de début de semaine entre les rebelles du FRN et l'armée congolaise.",
+   "lieu": "Walikale",
+   "pays": "CD",
+   "geo": [
+    -1.42,
+    28.07
+   ]
+  },
+  {
+   "source": "laRegione (titre traduit)",
+   "title": "Soudeuse au Niger : le défi et l’autonomie de Yande",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.laregione.ch/cantone/luganese/1962400/saldatrice-in-niger-la-sfida-e-l-autonomia-di-yande",
+   "when": "2 janv.",
+   "why": "Originaire de Diffa, la jeune femme a raconté son histoire à Lugano : « Si les hommes peuvent apprendre ce métier, je peux le faire aussi. »",
+   "lieu": "Diffa",
+   "pays": "NE",
+   "geo": [
+    13.32,
+    12.61
+   ]
+  },
+  {
+   "source": "Al Jazeera (titre traduit)",
+   "title": "Le premier ministre éthiopien accuse des « parties extérieures » d’exploiter la guerre au Soudan",
+   "tone": "neg",
+   "topic": "Monde",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war",
+   "when": "1er janv.",
+   "why": "Khartoum accuse l'Éthiopie d'attaquer le Soudan par l'intermédiaire des paramilitaires des FSR, ce qu'Addis-Abeba rejette.",
+   "lieu": "Éthiopie",
+   "pays": "ET",
+   "geo": [
+    9.03,
+    38.74
+   ]
+  },
+  {
+   "source": "BBC (titre traduit)",
+   "title": "Au Cachemire, les habitants viennent en aide aux touristes bloqués par la neige",
+   "tone": "pos",
+   "topic": "Société",
+   "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+   "when": "1er janv.",
+   "why": "Des voyageurs piégés par les fortes chutes de neige racontent la gentillesse et le soutien reçus sur place.",
+   "lieu": "Cachemire indien",
+   "pays": "IN",
+   "geo": [
+    34.08,
+    74.8
+   ]
+  },
+  {
+   "source": "The Japan Times (titre traduit)",
+   "title": "Plus de 12 000 personnes encore en logement provisoire trois ans après le séisme de Noto",
+   "tone": "neg",
+   "topic": "Société",
+   "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/temporary-housing-noto-quake/",
+   "when": "31 déc.",
+   "why": "Environ 3200 logements publics sont prévus, mais le chantier n'avait commencé que pour près de 800 d'entre eux fin novembre.",
+   "lieu": "Péninsule de Noto",
+   "pays": "JP",
+   "geo": [
+    37.39,
+    136.9
+   ]
+  },
+  {
+   "source": "Radio-Canada",
+   "title": "Pékin dévoile un projet de réglementation pour encadrer les « risques extrêmes » de l’IA",
+   "tone": "pos",
+   "topic": "Politique",
+   "url": "https://ici.radio-canada.ca/article/info/2310952/chine-projet-reglementation-ia",
+   "when": "2 janv.",
+   "why": "Le Comité permanent de l'Assemblée populaire nationale a examiné le texte cette semaine.",
+   "lieu": "Pékin",
+   "pays": "CN",
+   "geo": [
+    39.9,
+    116.4
+   ]
+  },
+  {
+   "source": "The Japan Times (titre traduit)",
+   "title": "Corée du Sud : un exportateur de systèmes de vote visé par une enquête après des élections ratées",
+   "tone": "neg",
+   "topic": "Politique",
+   "url": "https://www.japantimes.co.jp/news/2027/01/02/asia-pacific/south-korean-voting-systems-probe/",
+   "when": "1er janv.",
+   "why": "Des procureurs spéciaux enquêtent sur la commission électorale nationale, après la pénurie de bulletins qui a entaché les élections locales de juin.",
+   "lieu": "Corée du Sud",
+   "pays": "KR",
+   "geo": [
+    37.57,
+    126.98
+   ]
+  },
+  {
+   "source": "Futura",
+   "title": "Tous âgés de 70 ans, ils passent une IRM cérébrale : une intelligence artificielle met en lumière des différences liées à leur état de santé",
+   "tone": "pos",
+   "topic": "Santé",
+   "url": "https://www.futura-sciences.com/sante/actualites/cerveau-tous-ages-70-ans-ils-passent-irm-cerebrale-intelligence-artificielle-met-lumiere-differences-liees-leur-etat-sante-120170/",
+   "when": "1er janv.",
+   "why": "Des chercheurs suédois utilisent l'IA pour estimer l'âge biologique du cerveau et établir un lien entre mode de vie et santé cognitive.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "ONU Info",
+   "title": "« Deepfakes » : quand prouver la vérité devient plus difficile que de créer un mensonge",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://news.un.org/feed/view/fr/story/2027/01/1160081",
+   "when": "1er janv.",
+   "why": "Fausses photos sexuelles d'une écolière, faux enlèvement, propos inventés d'un ministre : ce que l'on voit et entend n'est plus forcément une preuve.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "Futura",
+   "title": "Ces mystérieuses périodes de froid ont parfois duré des siècles : on tient enfin une explication !",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://www.futura-sciences.com/planete/actualites/geologie-ces-mysterieuses-periodes-froid-ont-parfois-dure-siecles-on-tient-enfin-explication-140574/",
+   "when": "1er janv.",
+   "why": "En étudiant les archives de la planète, une équipe de géosciences propose une hypothèse sur les longues périodes froides des 12 000 dernières années.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "Vert",
+   "title": "Incendies, sécheresse, inondations… Retrouvez toutes les conséquences d’El Niño sur notre carte du monde interactive",
+   "tone": "neg",
+   "topic": "Climat",
+   "url": "https://vert.eco/climat/incendies-secheresse-inondations-retrouvez-toutes-les-consequences-del-nino-sur-notre-carte-du-monde-interactive/",
+   "when": "1er janv.",
+   "why": "Le phénomène, particulièrement virulent, a marqué 2026 par des catastrophes climatiques et devrait atteindre son pic début 2027.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "Futura",
+   "title": "Un trou noir proche de la Terre, les mystérieux « petits points rouges », 900 millions de galaxies… en 2026, l’Univers nous a réservé d’étonnantes surprises",
+   "tone": "pos",
+   "topic": "Science",
+   "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-trou-noir-proche-terre-mysterieux-petits-points-rouges-900-millions-galaxies-2026-univers-nous-reserve-etonnantes-surprises-140073/",
+   "when": "31 déc.",
+   "why": "Les télescopes Roman et Euclid ont ouvert de nouvelles perspectives en 2026.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  },
+  {
+   "source": "The Japan Times (titre traduit)",
+   "title": "Des pirates se ruent sur des failles d’iOS récemment découvertes, selon des chercheurs",
+   "tone": "neg",
+   "topic": "Technologie",
+   "url": "https://www.japantimes.co.jp/business/2027/01/01/tech/hackers-ios-vulnerabilities/",
+   "when": "1er janv.",
+   "why": "L'une d'elles pourrait permettre de voler des données de navigation et d'accéder à des comptes sans mot de passe.",
+   "lieu": "Monde entier",
+   "pays": "*"
+  }
+ ],
+ "medias": [
+  "RTS",
+  "Le Temps",
+  "Heidi.news",
+  "Tribune de Genève",
+  "24 heures",
+  "Blick",
+  "Berner Zeitung",
+  "Südostschweiz",
+  "RSI",
+  "laRegione",
+  "Tio",
+  "France 24",
+  "Euronews",
+  "RTBF",
+  "Radio-Canada",
+  "Le Devoir",
+  "ONU Info",
+  "Vert",
+  "Futura",
+  "The Conversation",
+  "BBC",
+  "BBC Afrique",
+  "DW",
+  "Al Jazeera",
+  "Good News Network",
+  "El País",
+  "The Japan Times",
+  "AllAfrica"
+ ]
+}
